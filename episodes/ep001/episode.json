@@ -104,6 +104,6 @@
    ]
   }
  ],
- "caption": "폰만으로 인스타툰 계정을 굴릴 수 있을까? 해 보니 처음 설정은 PC가 필요했어요.\n\n실제 순서\n1) 인스타 크리에이터 계정\n2) 페이스북 페이지 연결\n3) Meta 개발자 앱 + 페이지 토큰\n4) GitHub Actions 예약 게시\n5) Cloudflare Pages 이미지 주소\n\n걸린 시간 ○시간 ○분 · 든 돈 ○원 (실제 기록)\n이름 후보는 3번 퇴짜 끝에, 첫 핸들 'solo.inc' 는 이미 쓰이고 있어서 @soloinc.official 로.\n\n쓴 도구: Claude(대본·설정 안내), ○○(그림), Meta Graph API, GitHub Actions, Cloudflare Pages\n핵심 프롬프트 일부: \"simple clean black line art, single accent color warm orange\"\n\n나중에 따라 하실 분은 저장해 두세요.",
+ "caption": "폰만으로 인스타툰 계정을 굴릴 수 있을까? 해 보니 처음 설정은 PC가 필요했어요.\n\n실제 순서\n1) 인스타 크리에이터 계정\n2) 페이스북 페이지 연결\n3) Meta 개발자 앱 + 페이지 토큰\n4) GitHub Actions 예약 게시\n5) Cloudflare Pages 이미지 주소\n\n걸린 시간 ○시간 ○분 · 든 돈 ○원 (실제 기록)\n이름 후보는 두 번 퇴짜 놓고 세 번째에 골랐고, 첫 핸들 'solo.inc' 는 이미 쓰이고 있어서 @soloinc.official 로.\n\n쓴 도구: Claude(대본·설정 안내), ○○(그림), Meta Graph API, GitHub Actions, Cloudflare Pages\n핵심 프롬프트 일부: \"simple clean black line art, single accent color warm orange\"\n\n나중에 따라 하실 분은 저장해 두세요.",
  "hashtags": "#AI부업 #1인기업 #업무자동화 #일상툰"
 }
