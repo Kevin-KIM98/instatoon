@@ -1,7 +1,8 @@
 # solo inc. 릴스 (코드 애니메이션 샘플)
 
 `code-anime-reels` 방식: 그림은 전부 코드(SVG), 음성은 Gemini TTS(한국어), 자막·렌더는 `pipeline/`.
-아직 **샘플 단계** — 게시·예약 작업에 연결하지 않았다. 캐릭터 코드(`characters/me.js`, `moni.js`)는 시안이며 승인 전이다.
+캐릭터 코드(`characters/me.js`, `moni.js`) v2는 2026-11-02 승인(`characters/sheets/approved-v2.png`).
+게시: 렌더한 영상을 `episodes/<id>/out/reel.mp4` 로 커밋하고 대장에 `kind: reel` 로 올린다(아직 Actions 에서 다시 렌더하지 않는다 — 렌더 환경을 Actions 에 붙이면 이 파일은 지운다).
 
 ```bash
 cd reels
