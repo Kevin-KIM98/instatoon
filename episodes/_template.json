@@ -1,0 +1,28 @@
+{
+  "id": "ep000",
+  "season": "시즌 이름",
+  "title": "편 제목",
+  "panels": [
+    {
+      "prompt": "이미지 생성 프롬프트(캐릭터 시트 참조, 4:5 세로, 말풍선·글자 없이)",
+      "texts": [
+        {"type": "narration", "text": "위쪽 네모 칸에 들어가는 설명"},
+        {"type": "speech", "who": "나", "text": "아래쪽 말풍선 대사"}
+      ]
+    },
+    {
+      "prompt": "2컷 프롬프트",
+      "texts": [
+        {"type": "speech", "who": "AI", "text": "AI 비서 대사"}
+      ]
+    },
+    {
+      "prompt": "5컷: 결과 숫자 컷",
+      "texts": [
+        {"type": "big", "text": "걸린 시간 3시간 12분"}
+      ]
+    }
+  ],
+  "caption": "캡션 본문\n\n쓴 도구: …\n저장해 두세요.",
+  "hashtags": "#인스타툰 #AI부업"
+}

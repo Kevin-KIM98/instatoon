@@ -1,0 +1,66 @@
+name: IG publish
+on:
+  # 매일 19:47 KST(10:47 UTC) — 승인된 편 중 가장 먼저 승인된 1편 게시
+  schedule:
+    - cron: "47 10 * * *"
+  # 즉시 게시: tools/ig_queue/<id>.json 푸시(대장에서 '승인' 상태인 편만 올라감)
+  push:
+    branches: [main]
+    paths: ["tools/ig_queue/*.json"]
+  workflow_dispatch:
+    inputs:
+      id: {description: "ledger id (비우면 다음 승인 편)", required: false}
+concurrency: {group: ig-post, cancel-in-progress: false}
+permissions: {contents: write}
+jobs:
+  post:
+    if: github.actor != 'github-actions[bot]'
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+      IG_USER_ID: ${{ secrets.IG_USER_ID }}
+      TZ: Asia/Seoul
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.11"}
+      - name: setup
+        run: |
+          pip install -q pillow
+          sudo apt-get -qq update && sudo apt-get -qq install -y ffmpeg >/dev/null
+          git config user.name "ig-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+      - name: publish
+        run: |
+          push() { for i in 1 2 3; do git pull -q --rebase origin main && git push -q origin HEAD:main && return 0; sleep 5; done; return 1; }
+          Q=tools/ig_queue
+          # 설정이 끝나기 전에는 조용히 건너뜀
+          if [ -z "$IG_ACCESS_TOKEN" ] || [ -z "$IG_USER_ID" ] || grep -q REPLACE tools/ig_config.json; then
+            echo "아직 설정 전(토큰 또는 public_base) — 건너뜀"; exit 0
+          fi
+          if [ -n "${{ github.event.inputs.id }}" ]; then echo "${{ github.event.inputs.id }}" > /tmp/ids
+          elif [ "${{ github.event_name }}" = "push" ]; then ls $Q/*.json 2>/dev/null | xargs -r -n1 basename | sed 's/\.json$//' > /tmp/ids
+          else python3 tools/ig_publish.py next > /tmp/ids; fi
+          if [ ! -s /tmp/ids ] || [ -z "$(tr -d '[:space:]' < /tmp/ids)" ]; then echo "게시할 승인 편 없음"; exit 0; fi
+          failed=0
+          while read -r ID; do
+            [ -z "$ID" ] && continue
+            if [ "$ID" = "check" ]; then
+              python3 tools/ig_publish.py check >> $Q/_log.md 2>&1 || failed=1; rm -f $Q/check.json; continue
+            fi
+            R=$(python3 -c "import json;print(json.load(open('$Q/$ID.json')).get('ratio','4:5'))" 2>/dev/null || echo 4:5)
+            K=$(python3 -c "import json;print(json.load(open('$Q/$ID.json')).get('kind','auto'))" 2>/dev/null || echo auto)
+            if python3 tools/ig_publish.py stage "$ID" --ratio "$R" > /tmp/out 2>&1; then
+              git add -A; git commit -q -m "ig stage $ID" || true; push
+              if python3 tools/ig_publish.py wait "$ID" >> /tmp/out 2>&1 && python3 tools/ig_publish.py post "$ID" --kind "$K" --yes >> /tmp/out 2>&1; then
+                python3 tools/ig_publish.py unstage "$ID" --yes
+                rm -f "$Q/$ID.json" "$Q/$ID.error.txt"
+                echo "- $(date '+%Y-%m-%d %H:%M') · $ID · $(grep -o 'https://www.instagram.com[^ ]*' /tmp/out | tail -1) · AI 레이블 켜기 필요" >> $Q/_log.md
+                cat /tmp/out; continue
+              fi
+            fi
+            cat /tmp/out; tail -5 /tmp/out > "$Q/$ID.error.txt"; failed=1
+          done < /tmp/ids
+          git add -A; git commit -q -m "ig: publish $(tr '\n' ' ' < /tmp/ids)" || true; push
+          exit $failed

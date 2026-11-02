@@ -1,0 +1,3 @@
+{"ledger": "data/posts.json", "stage_dir": "site/ig", "public_base": "https://REPLACE-WITH-CLOUDFLARE-PAGES-ADDRESS/ig",
+ "fixed_tags": ["#인스타툰"], "max_tags": 5, "caption_suffix": "", "done_status": "게시완료", "approved_status": "승인",
+ "default_ratio": "4:5", "ledger_indent": 1, "api_version": "v26.0"}

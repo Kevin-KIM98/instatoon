@@ -1,2 +1,18 @@
 # instatoon-
-한국어 인스타툰 자동 제작·게시
+
+한국어 인스타툰 자동 제작·게시 저장소. 콘셉트: **혼자서 회사 하나** — AI로 1인 회사를 굴리는 창작자의 실제 작업 일지.
+
+PC 없이 돌아간다.
+
+1. Claude 예약 작업(클라우드)이 대본 → 컷 이미지 → 말풍선 합성까지 만든다.
+2. 영주가 폰에서 보고 승인한다.
+3. GitHub Actions 가 매일 정해진 시간에 승인된 편을 인스타그램 캐러셀로 올린다.
+
+작업 규칙과 폴더 설명은 [CLAUDE.md](CLAUDE.md).
+
+## 처음 한 번 설정 (남은 것)
+- [ ] 인스타 계정 생성 → 프로페셔널(크리에이터) 전환 → Facebook 페이지 연결
+- [ ] Meta 개발자 앱에서 페이지 토큰 발급
+- [ ] 저장소 Settings → Secrets and variables → Actions 에 `IG_ACCESS_TOKEN`, `IG_USER_ID` 등록
+- [ ] Cloudflare Pages 에 이 저장소 연결(빌드 출력 폴더 `site`) → 주소를 `tools/ig_config.json` 의 `public_base` 에 기록
+- [ ] `tools/ig_queue/check.json` 푸시로 연결 점검
