@@ -1,0 +1,60 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<link rel="stylesheet" href="scene.css">
+<style>
+  #scene, #subs { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; border: 0; }
+</style>
+</head>
+<body>
+<!-- 렌더 호스트: 장면 iframe 위에 자막 레이어를 겹친다. render.py가 http로 열어서 쓴다. -->
+<iframe id="scene"></iframe>
+<svg id="subs" width="1080" height="1920" viewBox="0 0 1080 1920"></svg>
+<script src="subtitle_layer.js"></script>
+<script>
+  const q = new URLSearchParams(location.search);
+  const EP = "../episodes/" + q.get("ep") + "/";
+  let SUBS, MOUTH, SHOW_EN, META = null, current = null;
+
+  window.init = async (showEnglish) => {
+    SUBS = await (await fetch(EP + "subtitles.json")).json();
+    const em = await fetch(EP + "episode.json");
+    META = em.ok ? await em.json() : null;
+    MOUTH = await (await fetch(EP + "audio/mouth.json")).json();
+    SHOW_EN = showEnglish;
+    await document.fonts.load('700 56px "Pretendard"');
+    return { total: SUBS.total, scenes: SUBS.scenes };
+  };
+
+  function sceneAt(t) {
+    const sc = SUBS.scenes;
+    for (let i = sc.length - 1; i >= 0; i--) if (t >= sc[i].start) return sc[i];
+    return sc[0];
+  }
+
+  async function load(scene) {
+    const f = document.getElementById("scene");
+    await new Promise((res) => { f.onload = res; f.src = EP + "scenes/" + scene.id + ".html"; });
+    await f.contentDocument.fonts.load('800 60px "Pretendard"');
+    current = scene.id;
+  }
+
+  // 전역 시각 t의 한 프레임을 준비한다. subtitles=false면 자막 없이(커버용).
+  window.frame = async (t, subtitles = true) => {
+    const sc = sceneAt(t);
+    if (current !== sc.id) await load(sc);
+    const w = document.getElementById("scene").contentWindow;
+    const fi = Math.min(MOUTH.levels.length - 1, Math.floor(t * MOUTH.fps));
+    w.CTX = {
+      mouth: MOUTH.levels[fi] || 0,
+      dur: sc.end - sc.start,
+      cues: SUBS.cues.filter((c) => c.scene === sc.id).map((c) => ({ id: c.id, start: c.start - sc.start, end: c.end - sc.start })),
+    };
+    w.seek(Math.min(t, sc.end) - sc.start);
+    document.getElementById("subs").innerHTML = subtitles ? SubtitleLayer.title(META, t) + SubtitleLayer.next(META, t, SUBS.total) + SubtitleLayer.svg(SUBS, t, SHOW_EN) : "";
+    return sc.id;
+  };
+</script>
+</body>
+</html>

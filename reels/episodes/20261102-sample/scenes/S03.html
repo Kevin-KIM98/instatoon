@@ -1,0 +1,27 @@
+<!doctype html>
+<html>
+<head><meta charset="utf-8"><link rel="stylesheet" href="../../../pipeline/scene.css"></head>
+<body>
+<svg id="stage" width="1080" height="1920" viewBox="0 0 1080 1920"></svg>
+<script src="../../../characters/me.js"></script>
+<script src="../../../characters/moni.js"></script>
+<script src="../../../characters/world.js"></script>
+<script>
+// S03 | 반전 — 큰 폰 화면에 X(화면 높이 30% 이상), 흔들림. AI는 오류 얼굴.
+window.seek = (t) => {
+  const c = W.ctx();
+  const hit = 0.95;
+  let s = W.room("bgCool", { windowX: null });
+  s += Me.shadow({ x: 210, y: 1150, scale: 1.05 });
+  s += Me.svg({ expression: t > hit ? "surprised" : "neutral", mouth: W.lip(t > hit ? "surprised" : null), arms: t > hit ? "up" : "phone", x: 210, y: 1150, scale: 1.05 });
+  s += Moni.svg({ face: t > hit + 0.2 ? "error" : "neutral", arms: t > hit + 0.2 ? "up" : "down", x: 820, y: 1130, scale: 0.7, bob: t * 0.8 });
+  s += W.bigPhone(560, 700, 1.4, W.seg(t, hit, hit + 0.35), "x");
+  s += W.flash(0.6 * (1 - W.seg(t, hit, hit + 0.25)) * (t >= hit ? 1 : 0));
+  s += W.vignette();
+  const z = 1 + 0.05 * W.easeOut(W.seg(t, hit, c.dur));
+  W.stage(W.camera(s, z, 560, 760, W.shake(t, hit, 16), W.shake(t, hit + 0.05, 10)));
+};
+window.seek(0);
+</script>
+</body>
+</html>

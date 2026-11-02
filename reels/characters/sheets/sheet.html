@@ -1,0 +1,15 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="../../pipeline/scene.css">
+<style>html,body{width:1920px;height:1080px}</style></head><body>
+<svg id="stage" width="1920" height="1080" viewBox="0 0 1920 1080"></svg>
+<script src="../me.js"></script><script src="../world.js"></script><script src="../moni.js"></script>
+<script>
+let s = `<rect width="1920" height="1080" fill="#FAF8F4"/>`;
+s += W.text(960, 70, "solo inc. 캐릭터 시안 (코드 SVG)", 48, "#FFFFFF");
+const ex = Me.EXPRESSIONS, arms = ["down","phone","mug","up","scratch","wave"];
+ex.forEach((e, i) => { s += Me.svg({ expression: e, arms: arms[i], x: 150 + i * 205, y: 560, scale: 0.85 }); s += W.text(150 + i * 205, 610, e + " / " + arms[i], 24, "#1E1E1E", {sw:0}); });
+[0,1,2].forEach((m,i)=>{ s += Me.svg({ expression:"neutral", mouth:m, x: 1420 + i*170, y: 560, scale:0.7}); s += W.text(1420+i*170, 610, "mouth "+m, 24, "#1E1E1E", {sw:0}); });
+const faces = ["neutral","grin","think","error","happy"], marms = ["down","thumb","up","up","wave"];
+faces.forEach((f,i)=>{ s += Moni.svg({ face:f, arms:marms[i], x: 200 + i*300, y: 1000, scale: 0.95 }); s += W.text(200+i*300, 1060, f, 26, "#1E1E1E", {sw:0}); });
+[1,2].forEach((m,i)=>{ s += Moni.svg({ face:"neutral", talk:m, x: 1700, y: 760 + i*0, scale:0.5 }); });
+W.stage(s);
+</script></body></html>

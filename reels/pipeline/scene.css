@@ -1,0 +1,6 @@
+/* 모든 장면·호스트가 쓰는 공통 스타일. 글꼴은 저장소 파일만(나눔스퀘어라운드 Bold, OFL). */
+@font-face { font-family: "Pretendard"; font-weight: 700; src: url("../assets/fonts/font.ttf") format("truetype"); }
+@font-face { font-family: "Pretendard"; font-weight: 800; src: url("../assets/fonts/font.ttf") format("truetype"); }
+html, body { margin: 0; padding: 0; width: 1080px; height: 1920px; overflow: hidden; background: #000; }
+svg { display: block; }
+* { animation: none !important; transition: none !important; }

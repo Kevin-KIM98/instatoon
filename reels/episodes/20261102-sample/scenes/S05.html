@@ -1,0 +1,23 @@
+<!doctype html>
+<html>
+<head><meta charset="utf-8"><link rel="stylesheet" href="../../../pipeline/scene.css"></head>
+<body>
+<svg id="stage" width="1080" height="1920" viewBox="0 0 1080 1920"></svg>
+<script src="../../../characters/me.js"></script>
+<script src="../../../characters/moni.js"></script>
+<script src="../../../characters/world.js"></script>
+<script>
+// S05 | 교훈 — 머그 들고 한숨 돌림, AI는 손 흔들기. 끝 1초는 다음 편 띠 자리라 위쪽 비움.
+window.seek = (t) => {
+  const c = W.ctx();
+  let s = W.room("bgWarm", { windowX: 640 });
+  s += Me.shadow({ x: 380, y: 1150, scale: 1.55 });
+  s += Me.svg({ expression: "proud", mouth: W.lip(null), arms: "mug", x: 380, y: 1150, scale: 1.55 });
+  s += Moni.svg({ face: "happy", arms: Math.floor(t * 3) % 2 ? "wave" : "up", x: 790, y: 1130, scale: 0.85, bob: t * 0.6 });
+  s += W.vignette();
+  W.stage(W.camera(s, 1 + 0.04 * W.seg(t, 0, c.dur)));
+};
+window.seek(0);
+</script>
+</body>
+</html>

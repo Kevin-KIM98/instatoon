@@ -1,0 +1,27 @@
+<!doctype html>
+<html>
+<head><meta charset="utf-8"><link rel="stylesheet" href="../../../pipeline/scene.css"></head>
+<body>
+<svg id="stage" width="1080" height="1920" viewBox="0 0 1080 1920"></svg>
+<script src="../../../characters/me.js"></script>
+<script src="../../../characters/moni.js"></script>
+<script src="../../../characters/world.js"></script>
+<script>
+// S04 | 설정 — 창 다섯 개가 하나씩 뜨고, 숫자 5.
+window.seek = (t) => {
+  const c = W.ctx();
+  let s = W.room("bg", { windowX: null });
+  const wins = [[230, 470, 0], [540, 400, 1], [800, 470, 2], [190, 770, 1], [870, 770, 0]];
+  wins.forEach(([x, y, ic], i) => { s += W.browser(x, y, 280, 190, W.seg(t, 0.25 + i * 0.42, 0.55 + i * 0.42), ic); });
+  s += Me.shadow({ x: 540, y: 1150, scale: 1.2 });
+  s += Me.svg({ expression: "worried", sweat: t > 1.0, mouth: W.lip(null), arms: "down", x: 540, y: 1150, scale: 1.2 });
+  s += Moni.svg({ face: "happy", arms: "scratch", x: 830, y: 1140, scale: 0.6, bob: t * 0.8 });
+  const n = Math.min(5, Math.floor(W.clamp((t - 0.25) / 0.42 + 1, 0, 5)));
+  if (n > 0) s += W.text(540, 290, String(n), 190, "#FF7A3D", { sw: 22 });
+  s += W.vignette();
+  W.stage(W.camera(s, 1.02 - 0.02 * W.seg(t, 0, c.dur)));
+};
+window.seek(0);
+</script>
+</body>
+</html>

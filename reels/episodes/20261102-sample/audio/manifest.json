@@ -1,0 +1,27 @@
+{
+  "engine": "gemini-tts",
+  "model": "gemini-2.5-flash-preview-tts",
+  "voice": "Leda",
+  "files": [
+    {
+      "file": "S01-1.mp3",
+      "seconds": 3.72
+    },
+    {
+      "file": "S02-1.mp3",
+      "seconds": 4.344
+    },
+    {
+      "file": "S03-1.mp3",
+      "seconds": 2.952
+    },
+    {
+      "file": "S04-1.mp3",
+      "seconds": 2.976
+    },
+    {
+      "file": "S05-1.mp3",
+      "seconds": 2.712
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+# solo inc. 릴스(코드 애니메이션) 설정 — 샘플 단계
+account: "@soloinc.official"
+language: ko                 # 음성·자막 모두 한국어
+voice: { engine: gemini-tts, model: gemini-2.5-flash-preview-tts, voice_id: Leda }
+show_english_line_in_subtitle: false
+music: none
+video: { width: 1080, height: 1920, fps: 30 }
+palette: { line: "#1E1E1E", paper: "#FFFFFF", accent: "#FF7A3D", hoodie: "#D9D9D9", jogger: "#4A4A50", screen: "#FFF4D8" }
