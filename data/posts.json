@@ -1,1 +1,21 @@
-[]
+[
+ {
+  "id": "ep001",
+  "title": "PC 없이 인스타툰 계정 하나 만들 수 있을까?",
+  "caption": "폰만으로 인스타툰 계정을 굴릴 수 있을까? 해 보니 처음 설정은 PC가 필요했어요.\n\n실제 순서\n1) 인스타 크리에이터 계정\n2) 페이스북 페이지 연결\n3) Meta 개발자 앱 + 페이지 토큰\n4) GitHub Actions 예약 게시\n5) Cloudflare Pages 이미지 주소\n\n걸린 시간 약 50분 · 추가 비용 0원 (실제 기록, 원래 쓰던 구독은 제외)\n이름 후보는 두 번 퇴짜 놓고 세 번째에 골랐고, 첫 핸들 'solo.inc' 는 이미 쓰이고 있어서 @soloinc.official 로.\n\n쓴 도구: Claude(대본·설정 안내), 무료 이미지 생성 모델(그림), Meta Graph API, GitHub Actions, Cloudflare Pages\n핵심 프롬프트 일부: \"simple clean black line art, single accent color warm orange\"\n\n나중에 따라 하실 분은 저장해 두세요.",
+  "hashtags": "#AI부업 #1인기업 #업무자동화 #일상툰",
+  "files": [
+   "episodes/ep001/out/01.jpg",
+   "episodes/ep001/out/02.jpg",
+   "episodes/ep001/out/03.jpg",
+   "episodes/ep001/out/04.jpg",
+   "episodes/ep001/out/05.jpg",
+   "episodes/ep001/out/06.jpg"
+  ],
+  "kind": "carousel",
+  "status": "승인",
+  "url": "",
+  "approved_at": "2026-11-02 13:35",
+  "approved_note": "2026-11-02 채팅: 영주 '약 50분, 추가 비용 0원, 로고 지우기, 인스타그램 업로드까지 자동으로 진행' 지시"
+ }
+]
