@@ -2,3 +2,4 @@
 {"id": "17841452910051355", "media_count": 0, "username": "soloinc.official"}
 24h 쿼터: [{"quota_usage": 0, "config": {"quota_total": 100, "quota_duration": 86400}}]
 - 2026-11-02 22:37 · ep001 · https://www.instagram.com/p/DfPbgqFjs8k/ · AI 레이블 켜기 필요
+- 2026-11-02 23:24 · ep001-reel · https://www.instagram.com/reel/DfPgz1Mhxqz/ · AI 레이블 켜기 필요
