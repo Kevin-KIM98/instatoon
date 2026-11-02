@@ -9,7 +9,7 @@
 글자 종류(texts[].type)
   narration  위쪽 네모 칸(설명)
   speech     아래쪽 말풍선. who 가 'AI' 면 꼬리가 오른쪽, 그 외 왼쪽
-  big        가운데 큰 글자(결과 숫자 컷)
+  big        가운데 큰 글자(결과 숫자 컷). "y": 0.25 처럼 세로 위치(0~1)를 줄 수 있다
 """
 import argparse, json, sys
 from pathlib import Path
@@ -122,11 +122,12 @@ def speech(d, text, who, bottom):
     return y0 - 70
 
 
-def big(d, text):
+def big(d, text, yc=0.5):
+    """yc: 글자 묶음의 세로 중심(0=맨 위, 1=맨 아래). 인물이 가운데 있으면 0.25 처럼 올린다."""
     f = font(96)
     lines = wrap(d, text, f, W - 2 * M - 40)
     lh = 120
-    y = H // 2 - lh * len(lines) // 2
+    y = int(H * yc) - lh * len(lines) // 2
     for ln in lines:
         x = (W - d.textlength(ln, font=f)) / 2
         d.text((x, y), ln, font=f, fill=PAPER, stroke_width=10, stroke_fill=INK); y += lh
@@ -170,7 +171,7 @@ def compose(eid, use_placeholder):
             bottom = speech(d, t["text"], t.get("who", ""), bottom)
         for t in pn.get("texts", []):
             if t["type"] == "big":
-                big(d, t["text"])
+                big(d, t["text"], t.get("y", 0.5))
         page_no(d, i, len(panels))
         dst = out / f"{i:02d}.jpg"
         im.save(dst, "JPEG", quality=92)
