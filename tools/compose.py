@@ -8,7 +8,8 @@
 
 글자 종류(texts[].type)
   narration  위쪽 네모 칸(설명)
-  speech     아래쪽 말풍선. who 가 'AI' 면 꼬리가 오른쪽, 그 외 왼쪽
+  speech     말풍선. "at":[cx,cy](풍선 중심)·"to":[x,y](꼬리가 가리킬 인물 머리 쪽)를 주면 그림 기준 위치,
+             없으면 아래쪽에 쌓는다. 좌표는 게시용 1080×1350 기준. who 가 'AI' 면 주황 테두리
   big        가운데 큰 글자(결과 숫자 컷). "y": 0.25 처럼 세로 위치(0~1)를 줄 수 있다
 """
 import argparse, json, sys
@@ -122,6 +123,44 @@ def speech(d, text, who, bottom):
     return y0 - 70
 
 
+def speech_at(d, text, who, at, to):
+    """그림 기준 말풍선: at=[cx, cy] 풍선 중심, to=[x, y] 꼬리가 가리킬 곳(말하는 인물의 머리·입 쪽).
+    좌표는 게시용 1080×1350 기준. 꼬리는 목표 쪽 변에서 나와 목표 방향으로 최대 70px 뻗는다."""
+    f = font(44); pad = 30
+    maxw = W - 2 * M - 120
+    lines = wrap(d, text, f, maxw - 2 * pad)
+    lh = 62
+    tw = max(d.textlength(ln, font=f) for ln in lines)
+    bw = int(tw + 2 * pad); bh = pad * 2 + lh * len(lines) - 10
+    x0 = int(min(max(at[0] - bw / 2, M), W - M - bw)); y0 = int(min(max(at[1] - bh / 2, M), H - M - 50 - bh))
+    x1, y1 = x0 + bw, y0 + bh
+    ai = str(who).upper() == "AI"
+    line = AI_LINE if ai else INK
+    lw = 7 if ai else 5
+    tx, ty = to
+    # 꼬리가 나올 변과 밑변 중심
+    if ty < y0:   side, bx, by = "top", min(max(tx, x0 + 60), x1 - 60), y0
+    elif ty > y1: side, bx, by = "bottom", min(max(tx, x0 + 60), x1 - 60), y1
+    elif tx < x0: side, bx, by = "left", x0, min(max(ty, y0 + 45), y1 - 45)
+    else:         side, bx, by = "right", x1, min(max(ty, y0 + 45), y1 - 45)
+    vx, vy = tx - bx, ty - by
+    n = max(1.0, (vx * vx + vy * vy) ** 0.5)
+    ln_ = min(70.0, n * 0.8)
+    px, py = bx + vx / n * ln_, by + vy / n * ln_
+    if side in ("top", "bottom"):
+        a, b = (bx - 24, by), (bx + 24, by)
+    else:
+        a, b = (bx, by - 22), (bx, by + 22)
+    d.polygon([a, b, (px, py)], fill=PAPER, outline=line)
+    d.rounded_rectangle((x0, y0, x1, y1), radius=42, fill=PAPER, outline=line, width=lw)
+    d.line((a[0], a[1], b[0], b[1]), fill=PAPER, width=lw + 4)     # 이음새 지우기
+    d.line((a[0], a[1], px, py), fill=line, width=lw)
+    d.line((b[0], b[1], px, py), fill=line, width=lw)
+    y = y0 + pad - 6
+    for ln in lines:
+        d.text((x0 + pad, y), ln, font=f, fill=INK); y += lh
+
+
 def big(d, text, yc=0.5):
     """yc: 글자 묶음의 세로 중심(0=맨 위, 1=맨 아래). 인물이 가운데 있으면 0.25 처럼 올린다."""
     f = font(96)
@@ -167,7 +206,10 @@ def compose(eid, use_placeholder):
         for t in pn.get("texts", []):
             if t["type"] == "narration":
                 top = narration(d, t["text"], top)
-        for t in reversed([t for t in pn.get("texts", []) if t["type"] == "speech"]):
+        for t in pn.get("texts", []):          # 위치를 준 말풍선은 그림 기준으로
+            if t["type"] == "speech" and "at" in t:
+                speech_at(d, t["text"], t.get("who", ""), t["at"], t.get("to", t["at"]))
+        for t in reversed([t for t in pn.get("texts", []) if t["type"] == "speech" and "at" not in t]):
             bottom = speech(d, t["text"], t.get("who", ""), bottom)
         for t in pn.get("texts", []):
             if t["type"] == "big":
