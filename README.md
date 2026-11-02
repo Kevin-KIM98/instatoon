@@ -15,4 +15,4 @@ PC 없이 돌아간다.
 - [x] Meta 개발자 앱에서 페이지 토큰 발급
 - [x] 저장소 Settings → Secrets and variables → Actions 에 `IG_ACCESS_TOKEN`, `IG_USER_ID` 등록
 - [x] Cloudflare Pages 에 이 저장소 연결(빌드 출력 폴더 `site`) → 주소를 `tools/ig_config.json` 의 `public_base` 에 기록 (`https://soloinc.pages.dev`)
-- [ ] `tools/ig_queue/check.json` 푸시로 연결 점검
+- [x] `tools/ig_queue/check.json` 푸시로 연결 점검 (2026-11-02 통과: soloinc.official, 쿼터 0/100)
