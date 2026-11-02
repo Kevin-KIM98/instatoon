@@ -66,7 +66,7 @@
    "texts": [
     {
      "type": "narration",
-     "text": "인스타 → 페이스북 페이지 → Meta 개발자 앱 → GitHub → Cloudflare"
+     "text": "연결할 곳만 5군데: 계정 → 페이지 → 개발자 앱 → 자동 게시 → 이미지 서버"
     },
     {
      "type": "speech",

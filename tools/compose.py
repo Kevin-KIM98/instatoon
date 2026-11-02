@@ -21,6 +21,7 @@ W, H = 1080, 1350
 M = 40                       # 바깥 여백
 INK = (25, 25, 25)
 PAPER = (255, 255, 255)
+AI_LINE = (255, 122, 61)     # AI 비서 말풍선 테두리(포인트 주황 #FF7A3D) — 위치와 상관없이 누가 말하는지 보이게
 FONT_CANDIDATES = [
     "/usr/share/fonts/opentype/noto/NotoSansCJK-Bold.ttc",
     "/usr/share/fonts/opentype/noto/NotoSansCJK-Black.ttc",
@@ -108,11 +109,13 @@ def speech(d, text, who, bottom):
     y0 = bottom - bh
     # 꼬리(말풍선 위쪽, 인물 쪽을 가리킴)
     tx = x0 + bw - 90 if right else x0 + 90
-    d.polygon([(tx - 26, y0 + 4), (tx + 26, y0 + 4), (tx + (34 if right else -34), y0 - 46)], fill=PAPER, outline=INK)
-    d.rounded_rectangle((x0, y0, x0 + bw, y0 + bh), radius=42, fill=PAPER, outline=INK, width=5)
-    d.line((tx - 22, y0 + 3, tx + 22, y0 + 3), fill=PAPER, width=9)    # 꼬리와 풍선 이음새 지우기
-    d.line((tx - 26, y0 + 4, tx + (34 if right else -34), y0 - 46), fill=INK, width=5)
-    d.line((tx + 26, y0 + 4, tx + (34 if right else -34), y0 - 46), fill=INK, width=5)
+    line = AI_LINE if right else INK
+    lw = 7 if right else 5
+    d.polygon([(tx - 26, y0 + 4), (tx + 26, y0 + 4), (tx + (34 if right else -34), y0 - 46)], fill=PAPER, outline=line)
+    d.rounded_rectangle((x0, y0, x0 + bw, y0 + bh), radius=42, fill=PAPER, outline=line, width=lw)
+    d.line((tx - 22, y0 + 3, tx + 22, y0 + 3), fill=PAPER, width=lw + 4)    # 꼬리와 풍선 이음새 지우기
+    d.line((tx - 26, y0 + 4, tx + (34 if right else -34), y0 - 46), fill=line, width=lw)
+    d.line((tx + 26, y0 + 4, tx + (34 if right else -34), y0 - 46), fill=line, width=lw)
     y = y0 + pad - 6
     for ln in lines:
         d.text((x0 + pad, y), ln, font=f, fill=INK); y += lh
