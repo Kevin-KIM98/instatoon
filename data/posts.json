@@ -13,9 +13,10 @@
    "episodes/ep001/out/06.jpg"
   ],
   "kind": "carousel",
-  "status": "승인",
-  "url": "",
+  "status": "게시완료",
+  "url": "https://www.instagram.com/p/DfPbgqFjs8k/",
   "approved_at": "2026-11-02 13:35",
-  "approved_note": "2026-11-02 채팅: 영주 '약 50분, 추가 비용 0원, 로고 지우기, 인스타그램 업로드까지 자동으로 진행' 지시"
+  "approved_note": "2026-11-02 채팅: 영주 '약 50분, 추가 비용 0원, 로고 지우기, 인스타그램 업로드까지 자동으로 진행' 지시",
+  "memo": "API 게시 2026-11-02 22:37 media_id 18094834799176680"
  }
 ]
