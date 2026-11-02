@@ -21,11 +21,12 @@
     return s;
   }
 
-  const ARMS = { down: [[-128, -96], [128, -96]], up: [[-150, -250], [150, -250]], thumb: [[-128, -96], [150, -200]],
-    wave: [[-128, -96], [156, -230]], scratch: [[-128, -96], [118, -236]] };
+  const ARMS = { down: [[-136, -92], [136, -92]], up: [[-160, -240], [160, -240]], thumb: [[-136, -92], [162, -196]],
+    wave: [[-136, -92], [166, -226]], scratch: [[-136, -92], [132, -250]] };
+  // 짧고 통통한 팔(시트처럼 작은 동그란 손): 외곽선 굵은 선 위에 흰 선
   const hand = (sx, sy, hx, hy) =>
-    `<line x1="${sx}" y1="${sy}" x2="${hx}" y2="${hy}" stroke="${L}" stroke-width="10" stroke-linecap="round"/>` +
-    `<circle cx="${hx}" cy="${hy}" r="20" fill="${COLORS.casing}" stroke="${L}" stroke-width="6"/>`;
+    `<line x1="${sx}" y1="${sy}" x2="${hx}" y2="${hy}" stroke="${L}" stroke-width="34" stroke-linecap="round"/>` +
+    `<line x1="${sx}" y1="${sy}" x2="${hx}" y2="${hy}" stroke="${COLORS.casing}" stroke-width="22" stroke-linecap="round"/>`;
 
   function svg(o = {}) {
     const x = o.x || 0, y = (o.y || 0) + (o.bob === undefined ? 0 : Math.sin(o.bob * Math.PI * 2) * 10), sc = o.scale || 1;
@@ -33,11 +34,13 @@
     let s = "";
     // 떠 있는 움직임 선
     s += `<path d="M-60 24 q-12 8 -24 4 M0 30 q0 6 0 10 M60 24 q12 8 24 4" fill="none" stroke="${L}" stroke-width="5" stroke-linecap="round"/>`;
-    // 받침대
-    s += `<rect x="-26" y="-62" width="52" height="50" fill="${COLORS.casingShade}" stroke="${L}" stroke-width="6"/>`;
-    s += `<rect x="-80" y="-16" width="160" height="22" rx="11" fill="${COLORS.casing}" stroke="${L}" stroke-width="6"/>`;
+    // 받침대(가는 목 + 납작한 발판)
+    s += `<path d="M-20 -64 L-26 -14 L26 -14 L20 -64 Z" fill="${COLORS.casingShade}" stroke="${L}" stroke-width="6" stroke-linejoin="round"/>`;
+    s += `<rect x="-78" y="-18" width="156" height="20" rx="10" fill="${COLORS.casing}" stroke="${L}" stroke-width="6"/>`;
     // 팔(케이스 뒤)
-    s += hand(-112, -130, al[0], al[1]) + hand(112, -130, ar[0], ar[1]);
+    s += hand(-116, -120, al[0], al[1]) + hand(116, -120, ar[0], ar[1]);
+    // 케이스 뒤 두께(레트로 모니터 느낌)
+    s += `<rect x="-104" y="-254" width="244" height="190" rx="40" fill="${COLORS.casingShade}" stroke="${L}" stroke-width="6"/>`;
     // 케이스 + 화면
     s += `<rect x="-122" y="-262" width="244" height="200" rx="40" fill="${COLORS.casing}" stroke="${L}" stroke-width="8"/>`;
     s += `<rect x="-94" y="-236" width="188" height="148" rx="22" fill="${COLORS.screen}" stroke="${L}" stroke-width="6"/>`;
