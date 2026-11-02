@@ -1,0 +1,109 @@
+{
+ "id": "ep001",
+ "season": "시즌 1 — PC 없이 인스타 자동화했더니",
+ "title": "PC 없이 인스타툰 계정 하나 만들 수 있을까?",
+ "status_note": "○ 자리는 영주가 실제 기록으로 채운 뒤 합성한다",
+ "panels": [
+  {
+   "prompt": "Korean Instagram webtoon panel, vertical 4:5. Simple clean smooth single-weight black line art, flat white fill, single accent color warm orange (#FF7A3D) only, very light gray only for small shadows, no gradients, plain white background. Characters: the main character from the reference sheet: early-30s Korean woman, cute chubby proportions about 4 heads tall, chin-length straight black bob with blunt bangs, round thin black glasses, small dot eyes, oversized light gray hoodie with orange drawstrings, dark gray joggers; the AI assistant from the reference sheet: small floating rounded-square retro monitor on a short stand base, white casing with black outline, cream screen with a simple orange face, two tiny round arms on both sides, small motion lines below, about the size of her head, shown from the front or three-quarter view. Scene: The woman sits cross-legged on a floor cushion holding a smartphone in both hands, looking curious and hopeful. A laptop lies closed beside her. The AI assistant floats next to her with a confident wide grin on its screen, one tiny arm raised like a thumbs-up. Keep the top 20% and bottom 25% of the image mostly empty white space for captions and speech bubbles added later. Woman on the left side, AI assistant on the right side. No text, no letters, no numbers, no speech bubbles, no logos, no watermark.",
+   "texts": [
+    {
+     "type": "narration",
+     "text": "폰만 있으면 인스타툰 계정을 혼자 굴릴 수 있을까?"
+    },
+    {
+     "type": "speech",
+     "who": "나",
+     "text": "AI한테 다 맡기면 되겠지?"
+    },
+    {
+     "type": "speech",
+     "who": "AI",
+     "text": "물론이죠! 금방 끝나요!"
+    }
+   ]
+  },
+  {
+   "prompt": "Korean Instagram webtoon panel, vertical 4:5. Simple clean smooth single-weight black line art, flat white fill, single accent color warm orange (#FF7A3D) only, very light gray only for small shadows, no gradients, plain white background. Characters: the main character from the reference sheet: early-30s Korean woman, cute chubby proportions about 4 heads tall, chin-length straight black bob with blunt bangs, round thin black glasses, small dot eyes, oversized light gray hoodie with orange drawstrings, dark gray joggers; the AI assistant from the reference sheet: small floating rounded-square retro monitor on a short stand base, white casing with black outline, cream screen with a simple orange face, two tiny round arms on both sides, small motion lines below, about the size of her head, shown from the front or three-quarter view. Scene: The woman looks at her phone with a flat unimpressed expression, half-closed eyes. The AI assistant floats beside her, its screen showing the thinking face with three orange dots floating above it. A few small blank paper cards float between them like rejected name ideas. Keep the top 20% and bottom 25% of the image mostly empty white space for captions and speech bubbles added later. Woman on the left side, AI assistant on the right side. No text, no letters, no numbers, no speech bubbles, no logos, no watermark.",
+   "texts": [
+    {
+     "type": "narration",
+     "text": "1단계: 계정 이름 정하기"
+    },
+    {
+     "type": "speech",
+     "who": "AI",
+     "text": "이름 후보 5개 드릴게요!"
+    },
+    {
+     "type": "speech",
+     "who": "나",
+     "text": "…너무 식상해. 다시."
+    }
+   ]
+  },
+  {
+   "prompt": "Korean Instagram webtoon panel, vertical 4:5. Simple clean smooth single-weight black line art, flat white fill, single accent color warm orange (#FF7A3D) only, very light gray only for small shadows, no gradients, plain white background. Characters: the main character from the reference sheet: early-30s Korean woman, cute chubby proportions about 4 heads tall, chin-length straight black bob with blunt bangs, round thin black glasses, small dot eyes, oversized light gray hoodie with orange drawstrings, dark gray joggers; the AI assistant from the reference sheet: small floating rounded-square retro monitor on a short stand base, white casing with black outline, cream screen with a simple orange face, two tiny round arms on both sides, small motion lines below, about the size of her head, shown from the front or three-quarter view. Scene: Close-up: the woman is surprised with wide eyes, holding up her phone whose screen shows only a big orange X icon. The AI assistant floats next to her with the error face, orange X X eyes, both tiny arms raised in panic. Keep the top 20% and bottom 25% of the image mostly empty white space for captions and speech bubbles added later. Woman on the left side, AI assistant on the right side. No text, no letters, no numbers, no speech bubbles, no logos, no watermark.",
+   "texts": [
+    {
+     "type": "narration",
+     "text": "세 번째 후보에서 겨우 고른 이름 @solo.inc"
+    },
+    {
+     "type": "speech",
+     "who": "나",
+     "text": "이미 누가 쓰고 있대…"
+    },
+    {
+     "type": "speech",
+     "who": "AI",
+     "text": "대안 5개 준비했어요!"
+    }
+   ]
+  },
+  {
+   "prompt": "Korean Instagram webtoon panel, vertical 4:5. Simple clean smooth single-weight black line art, flat white fill, single accent color warm orange (#FF7A3D) only, very light gray only for small shadows, no gradients, plain white background. Characters: the main character from the reference sheet: early-30s Korean woman, cute chubby proportions about 4 heads tall, chin-length straight black bob with blunt bangs, round thin black glasses, small dot eyes, oversized light gray hoodie with orange drawstrings, dark gray joggers; the AI assistant from the reference sheet: small floating rounded-square retro monitor on a short stand base, white casing with black outline, cream screen with a simple orange face, two tiny round arms on both sides, small motion lines below, about the size of her head, shown from the front or three-quarter view. Scene: The woman sits at a desk in front of a laptop, frustrated with a sweat drop, surrounded by many floating browser-window rectangles with only simple abstract shapes inside (no letters). The AI assistant floats beside the laptop with a slightly guilty smile, one tiny arm scratching the side of its casing. Keep the top 20% and bottom 25% of the image mostly empty white space for captions and speech bubbles added later. Woman on the left side, AI assistant on the right side. No text, no letters, no numbers, no speech bubbles, no logos, no watermark.",
+   "texts": [
+    {
+     "type": "narration",
+     "text": "인스타 → 페이스북 페이지 → Meta 개발자 앱 → GitHub → Cloudflare"
+    },
+    {
+     "type": "speech",
+     "who": "나",
+     "text": "잠깐, 나 지금 PC로 하고 있잖아?"
+    },
+    {
+     "type": "speech",
+     "who": "AI",
+     "text": "…처음 한 번만이에요!"
+    }
+   ]
+  },
+  {
+   "prompt": "Korean Instagram webtoon panel, vertical 4:5. Simple clean smooth single-weight black line art, flat white fill, single accent color warm orange (#FF7A3D) only, very light gray only for small shadows, no gradients, plain white background. Characters: the main character from the reference sheet: early-30s Korean woman, cute chubby proportions about 4 heads tall, chin-length straight black bob with blunt bangs, round thin black glasses, small dot eyes, oversized light gray hoodie with orange drawstrings, dark gray joggers; the AI assistant from the reference sheet: small floating rounded-square retro monitor on a short stand base, white casing with black outline, cream screen with a simple orange face, two tiny round arms on both sides, small motion lines below, about the size of her head, shown from the front or three-quarter view. Scene: Result panel: the woman stands in the center with a proud tired smile, holding her orange mug. The AI assistant floats beside her with the happy ^ ^ face. Leave a large empty area in the middle of the image for big numbers to be added later; characters are smaller and placed in the lower part. Keep the top 20% and bottom 25% of the image mostly empty white space for captions and speech bubbles added later. Woman on the left side, AI assistant on the right side. No text, no letters, no numbers, no speech bubbles, no logos, no watermark.",
+   "texts": [
+    {
+     "type": "big",
+     "text": "설정한 곳 5군데\n걸린 시간 ○시간 ○분\n든 돈 ○원"
+    }
+   ]
+  },
+  {
+   "prompt": "Korean Instagram webtoon panel, vertical 4:5. Simple clean smooth single-weight black line art, flat white fill, single accent color warm orange (#FF7A3D) only, very light gray only for small shadows, no gradients, plain white background. Characters: the main character from the reference sheet: early-30s Korean woman, cute chubby proportions about 4 heads tall, chin-length straight black bob with blunt bangs, round thin black glasses, small dot eyes, oversized light gray hoodie with orange drawstrings, dark gray joggers; the AI assistant from the reference sheet: small floating rounded-square retro monitor on a short stand base, white casing with black outline, cream screen with a simple orange face, two tiny round arms on both sides, small motion lines below, about the size of her head, shown from the front or three-quarter view. Scene: The woman sits relaxed, leaning back, holding her phone, a small content smile. The AI assistant floats nearby with the happy ^ ^ face, giving a tiny wave. On the floor next to them, the closed laptop. Keep the top 20% and bottom 25% of the image mostly empty white space for captions and speech bubbles added later. Woman on the left side, AI assistant on the right side. No text, no letters, no numbers, no speech bubbles, no logos, no watermark.",
+   "texts": [
+    {
+     "type": "narration",
+     "text": "교훈: 자동화도 처음 한 번은 손으로 한다. 이제 매일 19:47 자동 게시."
+    },
+    {
+     "type": "speech",
+     "who": "나",
+     "text": "다음 편: 그림 못 그리는 내가 캐릭터 정한 법"
+    }
+   ]
+  }
+ ],
+ "caption": "폰만으로 인스타툰 계정을 굴릴 수 있을까? 해 보니 처음 설정은 PC가 필요했어요.\n\n실제 순서\n1) 인스타 크리에이터 계정\n2) 페이스북 페이지 연결\n3) Meta 개발자 앱 + 페이지 토큰\n4) GitHub Actions 예약 게시\n5) Cloudflare Pages 이미지 주소\n\n걸린 시간 ○시간 ○분 · 든 돈 ○원 (실제 기록)\n이름 후보는 3번 퇴짜 끝에, 첫 핸들 @solo.inc 는 이미 쓰이고 있어서 @soloinc.official 로.\n\n쓴 도구: Claude(대본·설정 안내), ○○(그림), Meta Graph API, GitHub Actions, Cloudflare Pages\n핵심 프롬프트 일부: \"simple clean black line art, single accent color warm orange\"\n\n나중에 따라 하실 분은 저장해 두세요.",
+ "hashtags": "#AI부업 #1인기업 #업무자동화 #일상툰"
+}
