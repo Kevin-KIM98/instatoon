@@ -1,0 +1,15 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="../../pipeline/scene.css">
+<style>html,body{width:1920px;height:1080px}</style></head><body>
+<svg id="stage" width="1920" height="1080" viewBox="0 0 1920 1080"></svg>
+<script src="../world.js"></script><script src="../bori.js"></script><script src="../kkae.js"></script>
+<script>
+document.fonts.load('800 40px "Pretendard"').then(() => {
+let s = `<rect width="1920" height="1080" fill="#FAF8F4"/>`;
+s += W.text(960, 64, "보리(강아지) · 깨(고양이) — 코드 캐릭터 시안 v1", 44, "#1E1E1E", {sw:0});
+const be = Bori.EXPRESSIONS, bp = ["down","down","down","down","down","wave"];
+be.forEach((e,i)=>{ s += Bori.svg({ expression:e, paw:bp[i], wag:0.2*i, x: 170 + i*318, y: 470, scale: 0.95 }); s += W.text(170+i*318, 515, e, 26, "#1E1E1E", {sw:0}); });
+const ke = Kkae.EXPRESSIONS, kp = ["down","down","down","swipe","down","up"];
+ke.forEach((e,i)=>{ s += Kkae.svg({ expression:e, paw:kp[i], tail:0.15*i, x: 170 + i*318, y: 990, scale: 0.95 }); s += W.text(170+i*318, 1040, e, 26, "#1E1E1E", {sw:0}); });
+W.stage(s);
+});
+</script></body></html>
