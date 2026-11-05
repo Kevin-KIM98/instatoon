@@ -5,15 +5,15 @@
 
 | 캐릭터 | 역할·성격 | 그림 시트 | 코드 | 상태 |
 | --- | --- | --- | --- | --- |
-| 보리 (강아지) | 크림색 복슬 강아지(말티푸 느낌, 4개월). 해맑고 먹보, 눈치 없음 | `bori-face.png`·`bori-sheet.png`·`bori-motion.png` | `bori.js` | 시안 — 승인 대기 |
-| 깨 (고양이) | 검은 턱시도 고양이(1살). 시크하고 계산적, 사실은 보리를 챙긴다 | `kkae-face.png`·`kkae-sheet.png`·`kkae-motion.png` | `kkae.js` | 시안 — 승인 대기 |
+| 보리 (강아지) | 크림색 포메라니안 아기(곰돌이컷). 해맑고 먹보, 눈치 없음 | `bori-face.png`·`bori-sheet.png`·`bori-motion.png` | `bori.js` | 시안 — 승인 대기 |
+| 깨 (고양이) | 골든 브리티시숏헤어 아기 고양이(5개월). 시크하고 계산적, 사실은 보리를 챙긴다 | `kkae-face.png`·`kkae-sheet.png`·`kkae-motion.png` | `kkae.js` | 시안 — 승인 대기 |
 | 집사 | 둘의 주인. 손·발·목소리만 나온다(얼굴 없음) | — | — | — |
 
 ## 화풍
-- 리얼포토 반려동물 사진 느낌: 실제 털 질감, 부드러운 창가 빛, 밝은 회색·실내 배경. 포인트 색 주황(보리 목줄·깨 방울).
+- 리얼포토, 폰으로 찍은 생활 사진 느낌(인기 펫 릴스 참고 2026-11-05): 집 바닥·베이지 러그·연한 나무 바닥, 창가 자연광, 위에서 내려다보는 클로즈업, 큰 머리·큰 눈. 포인트 색 주황(보리 목줄·깨 방울).
 - 그림 안에는 글자를 넣지 않는다(대사는 `tools/compose.py` 가 얹는다).
 
 ## 고정 외모 (컷 프롬프트에 그대로 붙여 쓴다 — 앵커는 바꾸지 않는다)
-- **보리**: Bori, an adorable 4-month-old cream-white fluffy maltipoo-like puppy with a light caramel-tan patch around its RIGHT eye, a small curly tuft on top of the head, floppy ears with caramel tips, big round dark brown eyes, black button nose, thin orange collar with ONE round yellow tag
-- **깨**: Kkae, an adorable 1-year-old black-and-white tuxedo cat with a thin white stripe up the nose bridge, a white bow-tie chest bib, white front paws, a taller white sock on the LEFT HIND leg, amber-gold eyes, thin orange collar with ONE round orange bell
-- **공통 사진 톤**: photorealistic professional pet photography, real fur texture, soft natural window light, cozy bright home interior, no plastic, no CGI, no cartoon, no text, no logos
+- **보리**: Bori, an adorable cream-white Pomeranian puppy with a round teddy-bear haircut, a perfectly round fluffy cotton-ball face, tiny rounded ears half hidden in fluff, small dark round eyes, black button nose, the tip of a tiny pink tongue always peeking out, ear tips a slightly deeper apricot shade, thin orange collar with ONE round yellow tag
+- **깨**: Kkae, an adorable 5-month-old golden-shaded British Shorthair kitten, plush golden-cream coat with grey-tipped shading on the back, very round face with chubby cheeks, huge round dark glossy eyes, pale pink ears, a faint darker "M" stripe on the forehead, white chin and chest bib, white sock on the LEFT front paw only, thin orange collar with ONE tiny orange bell
+- **공통 사진 톤**: candid smartphone pet photo, photorealistic real fur, soft natural window daylight, cozy bright Korean apartment with light wood floor and beige mat, shallow depth of field, no studio lighting, no plastic, no CGI, no cartoon, no text, no logos
