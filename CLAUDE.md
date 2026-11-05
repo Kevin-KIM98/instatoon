@@ -8,8 +8,8 @@
 - 계정: 기존 계정(@soloinc.official)을 동물 콘셉트로 바꾼다. **새 표시 이름·핸들: 미정**(정해지면 이 줄을 고친다). 이름·핸들·소개·프로필 사진은 영주가 앱에서 바꾼다.
 - 주인공: 가상 캐릭터 보리(강아지)·깨(고양이). 설정은 `characters/README.md`. 집사(주인)는 손·발·목소리만 나오고 얼굴은 그리지 않는다.
 - 이야기: 강아지·고양이 일상 개그. 소재 목록은 `content/ideas.md`.
-- 인스타툰 이미지: (나) 영주가 무료 모델로 컷을 생성해 `episodes/<id>/raw/` 에 업로드. Claude 는 컷별 프롬프트만 쓰고 이미지를 생성하지 않는다.
-- 숏폼(릴스): 코드 애니메이션(`reels/`). 그림은 전부 코드(SVG), 음성·자막은 한국어. 캐릭터 코드 `reels/characters/bori.js`·`kkae.js` — **승인 전**(시트 `reels/characters/sheets/pets.html`).
+- 인스타툰 이미지: **리얼포토**(2026-11-05). 영주가 Higgsfield에서 컷을 생성해 `episodes/<id>/raw/` 에 올린다. Claude 는 컷별 프롬프트만 쓰고 이미지를 생성하지 않는다. 캐릭터 시트(얼굴 앵커·3패널·모션)는 `characters/sheet_prompts.md`.
+- 숏폼(릴스): 방식 **재결정 대기** — 리얼포토 시트가 나오면 (a) 시트 이미지를 영상으로 움직이기(Higgsfield 영상, 크레딧) / (b) 기존 코드 애니메이션(`reels/`, 선화 캐릭터 `bori.js`·`kkae.js`, 승인 전) 중에서 정한다.
 - 게시 시간: 기본 매일 19:47(KST), 바꾸려면 `.github/workflows/ig-post.yml` 의 cron
 
 ## 반드시 지킬 것
