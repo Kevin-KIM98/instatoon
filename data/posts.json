@@ -34,5 +34,24 @@
   "approved_at": "2026-11-02 14:20",
   "approved_note": "2026-11-02 채팅: 영주 '캐릭터 시안 승인, 릴스도 자동 게시해줘' 지시",
   "memo": "API 게시 2026-11-02 23:24 media_id 18145591831609186"
+ },
+ {
+  "id": "tn001",
+  "title": "간식 봉지 소리",
+  "caption": "바스락 한 번에 0.1초 만에 달려오는 보리, 관심 없는 척하던 버터는… 이미 봉지 위에 😼\n\n우리 집 아이는 보리파인가요, 버터파인가요? 댓글로 알려 주세요!",
+  "hashtags": "#강아지 #고양이 #포메라니안 #브리티시숏헤어",
+  "files": [
+   "episodes/tn001/out/01.jpg",
+   "episodes/tn001/out/02.jpg",
+   "episodes/tn001/out/03.jpg",
+   "episodes/tn001/out/04.jpg",
+   "episodes/tn001/out/05.jpg",
+   "episodes/tn001/out/06.jpg"
+  ],
+  "kind": "carousel",
+  "status": "승인",
+  "url": "",
+  "approved_at": "2026-11-05 17:12",
+  "approved_note": "2026-11-05 채팅: 영주가 6컷 업로드, 자동 게시 지시(2026-11-02)에 따라 Claude 승인"
  }
 ]
