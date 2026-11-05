@@ -123,7 +123,7 @@ def speech(d, text, who, bottom):
     return y0 - 70
 
 
-def speech_at(d, text, who, at, to):
+def speech_at(d, text, who, at, to, min_w=0, min_h=0):
     """그림 기준 말풍선: at=[cx, cy] 풍선 중심, to=[x, y] 꼬리가 가리킬 곳(말하는 인물의 머리·입 쪽).
     좌표는 게시용 1080×1350 기준. 꼬리는 목표 쪽 변에서 나와 목표 방향으로 최대 70px 뻗는다."""
     f = font(44); pad = 30
@@ -132,6 +132,7 @@ def speech_at(d, text, who, at, to):
     lh = 62
     tw = max(d.textlength(ln, font=f) for ln in lines)
     bw = int(tw + 2 * pad); bh = pad * 2 + lh * len(lines) - 10
+    bw, bh = max(bw, min_w), max(bh, min_h)        # 원본에 생긴 빈 말풍선 등을 덮을 때 최소 크기
     x0 = int(min(max(at[0] - bw / 2, M), W - M - bw)); y0 = int(min(max(at[1] - bh / 2, M), H - M - 50 - bh))
     x1, y1 = x0 + bw, y0 + bh
     ai = str(who).upper() == "AI"
@@ -156,9 +157,9 @@ def speech_at(d, text, who, at, to):
     d.line((a[0], a[1], b[0], b[1]), fill=PAPER, width=lw + 4)     # 이음새 지우기
     d.line((a[0], a[1], px, py), fill=line, width=lw)
     d.line((b[0], b[1], px, py), fill=line, width=lw)
-    y = y0 + pad - 6
+    y = y0 + (bh - (lh * len(lines) - 10)) / 2 - 6
     for ln in lines:
-        d.text((x0 + pad, y), ln, font=f, fill=INK); y += lh
+        d.text((x0 + (bw - d.textlength(ln, font=f)) / 2, y), ln, font=f, fill=INK); y += lh
 
 
 def big(d, text, yc=0.5):
@@ -208,7 +209,7 @@ def compose(eid, use_placeholder):
                 top = narration(d, t["text"], top)
         for t in pn.get("texts", []):          # 위치를 준 말풍선은 그림 기준으로
             if t["type"] == "speech" and "at" in t:
-                speech_at(d, t["text"], t.get("who", ""), t["at"], t.get("to", t["at"]))
+                speech_at(d, t["text"], t.get("who", ""), t["at"], t.get("to", t["at"]), t.get("min_w", 0), t.get("min_h", 0))
         for t in reversed([t for t in pn.get("texts", []) if t["type"] == "speech" and "at" not in t]):
             bottom = speech(d, t["text"], t.get("who", ""), bottom)
         for t in pn.get("texts", []):
