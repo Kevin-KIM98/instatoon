@@ -49,9 +49,10 @@
    "episodes/tn001/out/06.jpg"
   ],
   "kind": "carousel",
-  "status": "승인",
-  "url": "",
+  "status": "게시완료",
+  "url": "https://www.instagram.com/p/DfXi9EdjUjx/",
   "approved_at": "2026-11-05 17:12",
-  "approved_note": "2026-11-05 채팅: 영주가 6컷 업로드, 자동 게시 지시(2026-11-02)에 따라 Claude 승인"
+  "approved_note": "2026-11-05 채팅: 영주가 6컷 업로드, 자동 게시 지시(2026-11-02)에 따라 Claude 승인",
+  "memo": "API 게시 2026-11-06 02:16 media_id 18090170435506446"
  }
 ]
