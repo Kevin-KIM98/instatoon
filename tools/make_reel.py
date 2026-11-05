@@ -17,7 +17,7 @@ ROOT = Path(__file__).resolve().parent.parent
 API = "https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash-preview-tts:generateContent"
 # 화자 → (Gemini 목소리, 음높이 배율). 음높이를 살짝 올려 아기 동물 느낌을 낸다(속도는 유지).
 VOICES = {
-    "보리": ("Puck", 1.18),      # 강아지 · 남자 · 해맑고 신난
+    "보리": ("Fenrir", 1.05),    # 강아지 · 남자 · 해맑고 신난 (Puck+음높이 1.18 은 발음이 뭉개진다는 영주 의견 → 교체, 음높이도 낮춤)
     "버터": ("Leda", 1.10),      # 고양이 · 여자 · 시크하고 새침한
     "집사": ("Achird", 1.0),     # 집사 · 다정한
     "narration": ("Kore", 1.0),  # 설명 칸
