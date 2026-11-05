@@ -1,0 +1,82 @@
+{
+ "id": "tn001",
+ "season": "작은 이웃들 시즌 1",
+ "title": "간식 봉지 소리",
+ "panels": [
+  {
+   "prompt": "Candid smartphone photo for a Korean Instagram pet comic, vertical 4:5. Photorealistic real animals, ultra detailed real fur, soft natural window daylight, cozy bright Korean apartment with light wood floor and a soft beige round pet mat, shallow depth of field — authentic Instagram pet-reel look, no studio lighting, no plastic, no plush-toy look, no CGI, no cartoon. Use the attached reference sheets for exact identity. Characters: only the owner's hand (no face, no body). Scene: Close-up in a bright kitchen: an adult's hand gently shaking a small plain kraft-paper pet treat pouch above the counter edge, a few tiny motion lines feeling of a crinkle sound, warm afternoon light. Keep the top 18% of the frame calm and uncluttered for a caption box, and leave some empty space around the animals' heads for speech bubbles added later. No text, no letters, no logos, no brand labels anywhere (the snack pouch is plain unprinted kraft paper). Pet treats only — no human food.",
+   "texts": [
+    {
+     "type": "narration",
+     "text": "오후 3시, 부엌에서 들린 '바스락' 한 번."
+    }
+   ]
+  },
+  {
+   "prompt": "Candid smartphone photo for a Korean Instagram pet comic, vertical 4:5. Photorealistic real animals, ultra detailed real fur, soft natural window daylight, cozy bright Korean apartment with light wood floor and a soft beige round pet mat, shallow depth of field — authentic Instagram pet-reel look, no studio lighting, no plastic, no plush-toy look, no CGI, no cartoon. Use the attached reference sheets for exact identity. Characters: Bori, an adorable cream-white Pomeranian puppy with a round teddy-bear haircut, a perfectly round fluffy cotton-ball face, tiny rounded ears with slightly deeper apricot tips, small dark round eyes, black button nose, the tip of a tiny pink tongue peeking out, thin orange collar with ONE round yellow tag. Scene: Bori sprinting at full speed across the light wood floor straight toward the camera, ears flying back, fluffy fur bouncing, mouth open with excitement, slight motion blur on the paws, low camera angle near the floor. Keep the top 18% of the frame calm and uncluttered for a caption box, and leave some empty space around the animals' heads for speech bubbles added later. No text, no letters, no logos, no brand labels anywhere (the snack pouch is plain unprinted kraft paper). Pet treats only — no human food.",
+   "texts": [
+    {
+     "type": "speech",
+     "who": "보리",
+     "text": "간식이다!!"
+    }
+   ]
+  },
+  {
+   "prompt": "Candid smartphone photo for a Korean Instagram pet comic, vertical 4:5. Photorealistic real animals, ultra detailed real fur, soft natural window daylight, cozy bright Korean apartment with light wood floor and a soft beige round pet mat, shallow depth of field — authentic Instagram pet-reel look, no studio lighting, no plastic, no plush-toy look, no CGI, no cartoon. Use the attached reference sheets for exact identity. Characters: Butter, an adorable golden-shaded British Shorthair kitten, plush golden-cream coat with grey-tipped tabby shading on the back, very round face with chubby cheeks, huge round dark glossy eyes, pale pink ears, faint darker M stripes on the forehead, white chin and chest bib, white sock on the RIGHT front paw only, thin orange collar with ONE tiny orange bell. Scene: Butter lying curled on the beige round mat in the living room pretending to sleep, eyes closed except one eye opened just a tiny slit toward the kitchen, ears slightly turned, calm smug face. Keep the top 18% of the frame calm and uncluttered for a caption box, and leave some empty space around the animals' heads for speech bubbles added later. No text, no letters, no logos, no brand labels anywhere (the snack pouch is plain unprinted kraft paper). Pet treats only — no human food.",
+   "texts": [
+    {
+     "type": "narration",
+     "text": "버터는 관심 없는 척."
+    },
+    {
+     "type": "speech",
+     "who": "버터",
+     "text": "…시끄러워."
+    }
+   ]
+  },
+  {
+   "prompt": "Candid smartphone photo for a Korean Instagram pet comic, vertical 4:5. Photorealistic real animals, ultra detailed real fur, soft natural window daylight, cozy bright Korean apartment with light wood floor and a soft beige round pet mat, shallow depth of field — authentic Instagram pet-reel look, no studio lighting, no plastic, no plush-toy look, no CGI, no cartoon. Use the attached reference sheets for exact identity. Characters: Bori, an adorable cream-white Pomeranian puppy with a round teddy-bear haircut, a perfectly round fluffy cotton-ball face, tiny rounded ears with slightly deeper apricot tips, small dark round eyes, black button nose, the tip of a tiny pink tongue peeking out, thin orange collar with ONE round yellow tag; the owner's hand from the top of the frame holding the plain kraft pouch (no face). Scene: Bori sitting up on its hind legs begging at the owner's feet on the kitchen floor, front paws together in the air, big pleading eyes looking up at the pouch, tongue tip out, high-angle shot looking down. Keep the top 18% of the frame calm and uncluttered for a caption box, and leave some empty space around the animals' heads for speech bubbles added later. No text, no letters, no logos, no brand labels anywhere (the snack pouch is plain unprinted kraft paper). Pet treats only — no human food.",
+   "texts": [
+    {
+     "type": "speech",
+     "who": "보리",
+     "text": "나 착하게 앉았어! 봐 봐!"
+    },
+    {
+     "type": "speech",
+     "who": "집사",
+     "text": "버터는 안 먹어?"
+    }
+   ]
+  },
+  {
+   "prompt": "Candid smartphone photo for a Korean Instagram pet comic, vertical 4:5. Photorealistic real animals, ultra detailed real fur, soft natural window daylight, cozy bright Korean apartment with light wood floor and a soft beige round pet mat, shallow depth of field — authentic Instagram pet-reel look, no studio lighting, no plastic, no plush-toy look, no CGI, no cartoon. Use the attached reference sheets for exact identity. Characters: Bori, an adorable cream-white Pomeranian puppy with a round teddy-bear haircut, a perfectly round fluffy cotton-ball face, tiny rounded ears with slightly deeper apricot tips, small dark round eyes, black button nose, the tip of a tiny pink tongue peeking out, thin orange collar with ONE round yellow tag; Butter, an adorable golden-shaded British Shorthair kitten, plush golden-cream coat with grey-tipped tabby shading on the back, very round face with chubby cheeks, huge round dark glossy eyes, pale pink ears, faint darker M stripes on the forehead, white chin and chest bib, white sock on the RIGHT front paw only, thin orange collar with ONE tiny orange bell. Scene: The twist, wide shot on the kitchen floor: Butter is already sitting squarely on top of a second plain kraft treat pouch, paws tucked, looking at the camera with a calm smug half-lidded face; Bori stands next to it frozen in shock with wide eyes and ears up. Butter is the clear focus, large in the frame. Keep the top 18% of the frame calm and uncluttered for a caption box, and leave some empty space around the animals' heads for speech bubbles added later. No text, no letters, no logos, no brand labels anywhere (the snack pouch is plain unprinted kraft paper). Pet treats only — no human food.",
+   "texts": [
+    {
+     "type": "speech",
+     "who": "버터",
+     "text": "…내 거."
+    }
+   ]
+  },
+  {
+   "prompt": "Candid smartphone photo for a Korean Instagram pet comic, vertical 4:5. Photorealistic real animals, ultra detailed real fur, soft natural window daylight, cozy bright Korean apartment with light wood floor and a soft beige round pet mat, shallow depth of field — authentic Instagram pet-reel look, no studio lighting, no plastic, no plush-toy look, no CGI, no cartoon. Use the attached reference sheets for exact identity. Characters: Bori, an adorable cream-white Pomeranian puppy with a round teddy-bear haircut, a perfectly round fluffy cotton-ball face, tiny rounded ears with slightly deeper apricot tips, small dark round eyes, black button nose, the tip of a tiny pink tongue peeking out, thin orange collar with ONE round yellow tag; Butter, an adorable golden-shaded British Shorthair kitten, plush golden-cream coat with grey-tipped tabby shading on the back, very round face with chubby cheeks, huge round dark glossy eyes, pale pink ears, faint darker M stripes on the forehead, white chin and chest bib, white sock on the RIGHT front paw only, thin orange collar with ONE tiny orange bell; the owner's open palm (no face). Scene: Bori and Butter side by side on the beige mat, each nibbling one tiny pet treat from the owner's open palm, Bori happily wagging, Butter with eyes closed in contentment, warm soft light. Keep the top 18% of the frame calm and uncluttered for a caption box, and leave some empty space around the animals' heads for speech bubbles added later. No text, no letters, no logos, no brand labels anywhere (the snack pouch is plain unprinted kraft paper). Pet treats only — no human food.",
+   "texts": [
+    {
+     "type": "narration",
+     "text": "결국 사이좋게 하나씩."
+    },
+    {
+     "type": "speech",
+     "who": "보리",
+     "text": "역시 버터 최고!"
+    }
+   ]
+  }
+ ],
+ "caption": "바스락 한 번에 0.1초 만에 달려오는 보리, 관심 없는 척하던 버터는… 이미 봉지 위에 😼\n\n우리 집 아이는 보리파인가요, 버터파인가요? 댓글로 알려 주세요!",
+ "hashtags": "#강아지 #고양이 #포메라니안 #브리티시숏헤어",
+ "note": "반려동물 전용 간식만 등장. 집사는 손만 나온다."
+}
