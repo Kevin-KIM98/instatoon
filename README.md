@@ -1,6 +1,6 @@
 # instatoon
 
-한국어 인스타툰·숏폼 자동 제작·게시 저장소. 콘셉트(2026-11-05~): **강아지 보리 · 고양이 버터 일상 개그**. 계정 @soloinc.official 을 새 이름으로 바꿀 예정. 이전 콘셉트 solo inc. 는 `archive/solo-inc/`.
+한국어 인스타툰·숏폼 자동 제작·게시 저장소. 콘셉트(2026-11-05~): **강아지 보리 · 고양이 버터 일상 개그**. 계정: **작은 이웃들** (@tiny.neighbors, @soloinc.official 에서 변경 예정). 이전 콘셉트 solo inc. 는 `archive/solo-inc/`.
 
 PC 없이 돌아간다.
 
