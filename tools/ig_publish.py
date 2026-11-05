@@ -41,7 +41,11 @@ def env():
     return tok, uid
 
 
-def api(method, path, tok, **p):
+class ApiError(Exception):
+    pass
+
+
+def api(method, path, tok, _raise=False, **p):
     p["access_token"] = tok
     q = urllib.parse.urlencode(p)
     url = f"{API}/{path}" + (f"?{q}" if method == "GET" else "")
@@ -50,7 +54,10 @@ def api(method, path, tok, **p):
         with urllib.request.urlopen(req, timeout=60) as r:
             return json.loads(r.read().decode())
     except urllib.error.HTTPError as ex:
-        sys.exit(f"API 오류 {ex.code} {path}: {ex.read().decode(errors='replace')}")
+        msg = f"API 오류 {ex.code} {path}: {ex.read().decode(errors='replace')}"
+        if _raise:
+            raise ApiError(msg)
+        sys.exit(msg)
 
 
 def items():
@@ -201,7 +208,14 @@ def post(pid, kind, yes):
     else:
         sys.exit("kind: auto/image/reel/story/carousel")
     ready(c["id"], tok)
-    mid = api("POST", f"{uid}/media_publish", tok, creation_id=c["id"])["id"]
+    for attempt in range(8):   # 캐러셀은 FINISHED 직후에도 9007(아직 준비 안 됨)이 잠깐 나온다 → 기다렸다 다시
+        try:
+            mid = api("POST", f"{uid}/media_publish", tok, _raise=True, creation_id=c["id"])["id"]
+            break
+        except ApiError as e:
+            if '"code":9007' not in str(e) or attempt == 7:
+                sys.exit(str(e))
+            print(f"  게시 준비 대기(9007) — {15 * (attempt + 1)}초 뒤 다시"); time.sleep(15 * (attempt + 1))
     link = api("GET", mid, tok, fields="permalink").get("permalink", "")
     xs = items(); it = find(xs, pid)
     it["status"], it["url"] = DONE, link
