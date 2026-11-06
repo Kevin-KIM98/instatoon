@@ -54,5 +54,24 @@
   "approved_at": "2026-11-05 17:12",
   "approved_note": "2026-11-05 채팅: 영주가 6컷 업로드, 자동 게시 지시(2026-11-02)에 따라 Claude 승인",
   "memo": "API 게시 2026-11-06 02:16 media_id 18090170435506446"
+ },
+ {
+  "id": "tn002",
+  "title": "비싼 침대 vs 택배 상자",
+  "caption": "큰맘 먹고 새 침대를 사 줬더니… 둘 다 택배 상자로 출근 📦\n\n우리 집 아이도 비싼 장난감보다 상자파인가요? 댓글로 알려 주세요!",
+  "hashtags": "#강아지 #고양이 #포메라니안 #브리티시숏헤어",
+  "files": [
+   "episodes/tn002/out/01.jpg",
+   "episodes/tn002/out/02.jpg",
+   "episodes/tn002/out/03.jpg",
+   "episodes/tn002/out/04.jpg",
+   "episodes/tn002/out/05.jpg",
+   "episodes/tn002/out/06.jpg"
+  ],
+  "kind": "carousel",
+  "status": "승인",
+  "url": "",
+  "approved_at": "2026-11-06 02:21",
+  "approved_note": "2026-11-06 자동 제작(라이브러리 A 방식), 자동 게시 지시(2026-11-02)에 따라 Claude 승인 — 19:47 예약 게시"
  }
 ]
