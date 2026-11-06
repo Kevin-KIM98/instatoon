@@ -69,10 +69,11 @@
    "episodes/tn002/out/06.jpg"
   ],
   "kind": "carousel",
-  "status": "승인",
-  "url": "",
+  "status": "게시완료",
+  "url": "https://www.instagram.com/p/DfaK1K5l0vj/",
   "approved_at": "2026-11-06 02:21",
-  "approved_note": "2026-11-06 자동 제작(라이브러리 A 방식), 자동 게시 지시(2026-11-02)에 따라 Claude 승인 — 19:47 예약 게시"
+  "approved_note": "2026-11-06 자동 제작(라이브러리 A 방식), 자동 게시 지시(2026-11-02)에 따라 Claude 승인 — 19:47 예약 게시",
+  "memo": "API 게시 2026-11-07 02:42 media_id 18120250352078878"
  },
  {
   "id": "tn003",
