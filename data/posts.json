@@ -73,5 +73,24 @@
   "url": "",
   "approved_at": "2026-11-06 02:21",
   "approved_note": "2026-11-06 자동 제작(라이브러리 A 방식), 자동 게시 지시(2026-11-02)에 따라 Claude 승인 — 19:47 예약 게시"
+ },
+ {
+  "id": "tn003",
+  "title": "\"산…\"까지만 말했는데",
+  "caption": "\"산…\" 한 글자에 현관까지 0.1초 🐶 그런데 창밖엔 비가… ☔\n\n우리 집 아이도 '산책' 단어 금지인가요? 댓글로 알려 주세요!",
+  "hashtags": "#강아지 #고양이 #포메라니안 #브리티시숏헤어",
+  "files": [
+   "episodes/tn003/out/01.jpg",
+   "episodes/tn003/out/02.jpg",
+   "episodes/tn003/out/03.jpg",
+   "episodes/tn003/out/04.jpg",
+   "episodes/tn003/out/05.jpg",
+   "episodes/tn003/out/06.jpg"
+  ],
+  "kind": "carousel",
+  "status": "승인",
+  "url": "",
+  "approved_at": "2026-11-06 02:42",
+  "approved_note": "2026-11-06 채팅: 영주 '3편도 사진 묶음으로' — 자동 게시 지시(2026-11-02)에 따라 Claude 승인, 예약 게시"
  }
 ]
