@@ -5,3 +5,4 @@
 - 2026-11-02 23:24 · ep001-reel · https://www.instagram.com/reel/DfPgz1Mhxqz/ · AI 레이블 켜기 필요
 - 2026-11-03 06:00 · ep001 · https://www.instagram.com/p/DfQOPCFmV55/ · AI 레이블 켜기 필요
 - 2026-11-06 02:16 · tn001 · https://www.instagram.com/p/DfXi9EdjUjx/ · AI 레이블 켜기 필요
+- 2026-11-06 11:40 · tn001 · https://www.instagram.com/p/DfYjjiUDqPm/ · AI 레이블 켜기 필요
