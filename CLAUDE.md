@@ -9,6 +9,7 @@
 - 주인공: 가상 캐릭터 보리(강아지)·버터(고양이, 2026-11-05 '깨'에서 이름 변경). 설정은 `characters/README.md`. 집사(주인)는 손·발·목소리만 나오고 얼굴은 그리지 않는다.
 - 이야기: 강아지·고양이 일상 개그. 소재 목록은 `content/ideas.md`.
 - 인스타툰 이미지: **리얼포토 + 포즈 사진 묶음(A 방식, 2026-11-05)**. 영주가 Higgsfield에서 한 번 만든 고화질 사진 묶음(`characters/library/`, 프롬프트 `characters/library_prompts.md`)에서 Claude 가 매일 컷을 골라 대본·말풍선·게시까지 자동으로 만든다. 묶음에 없는 장면이 꼭 필요하면 영주에게 그 사진만 추가 요청한다. Claude 는 이미지를 생성하지 않는다. 캐릭터 시트는 `characters/sheet_prompts.md`.
+- 그림체·틀: **만화풍 + 만화 틀 v2**(2026-11-06 영주 결정). episode.json 에 `"style": "v2", "toon": true, "number": <회차>` 를 넣는다. 사진 묶음을 `tools/toonify.py`(무료, OpenCV)로 만화풍으로 바꾸고, `tools/comic_v2.py` 가 둥근 글꼴·캐릭터 색 말풍선+이름표·크림색 설명 칸·첫 장 회차 배지+제목·둥근 테두리·브랜드/쪽 점을 그린다. 필요 패키지: `pip install opencv-python-headless`.
 - 숏폼(릴스): **당분간 만들지 않는다**(2026-11-05 영주 결정 — 먼저 만화(캐러셀) 형식으로 운영하고 영상은 나중에). 영상을 시작하면 **(b) 방식**(영주 선택): 그 편의 컷 사진에 줌·이동·자막·효과음을 코드로 입혀 세로 영상으로 만든다(무료, 생김새 그대로). Higgsfield 영상(크레딧)이나 기존 선화 코드 애니메이션(`reels/` 의 bori.js·kkae.js)은 쓰지 않는다. 목소리(`tools/make_reel.py`): 보리=남자(Fenrir), 버터=여자(Leda), 집사·설명=다정한/차분한 목소리 — Gemini TTS 무료 등급(분당 3회·하루 한도).
 - 게시 시간: 기본 매일 19:47(KST), 바꾸려면 `.github/workflows/ig-post.yml` 의 cron
 

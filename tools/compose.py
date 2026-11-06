@@ -17,6 +17,7 @@ from pathlib import Path
 from PIL import Image, ImageDraw, ImageFont
 
 ROOT = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(Path(__file__).resolve().parent))
 LEDGER = ROOT / "data" / "posts.json"
 W, H = 1080, 1350
 M = 40                       # 바깥 여백
@@ -197,11 +198,22 @@ def compose(eid, use_placeholder):
     for i, pn in enumerate(panels, 1):
         src = find_raw(ep_dir, i)
         if src:
-            im = cover(Image.open(src))
+            im = Image.open(src)
+            if ep.get("toon"):                 # 만화풍 그림체(무료, 코드)
+                import numpy as np, cv2
+                from toonify import toon
+                im = Image.fromarray(cv2.cvtColor(toon(cv2.cvtColor(np.array(im.convert("RGB")), cv2.COLOR_RGB2BGR)), cv2.COLOR_BGR2RGB))
+            im = cover(im)
         elif use_placeholder:
             im = placeholder(i, pn.get("prompt", ""))
         else:
             sys.exit(f"원본 컷 없음: episodes/{eid}/raw/{i:02d}.png (미리보기는 --placeholder)")
+        if ep.get("style") == "v2":             # 만화 틀 v2(tools/comic_v2.py)
+            import comic_v2
+            im = comic_v2.draw_panel(im, pn, ep, i, len(panels))
+            dst = out / f"{i:02d}.jpg"; im.save(dst, "JPEG", quality=92)
+            files.append(str(dst.relative_to(ROOT))); print(f"  {dst.relative_to(ROOT)}")
+            continue
         d = ImageDraw.Draw(im)
         top, bottom = M, H - M - 50
         for t in pn.get("texts", []):
