@@ -89,10 +89,11 @@
    "episodes/tn003/out/06.jpg"
   ],
   "kind": "carousel",
-  "status": "승인",
-  "url": "",
+  "status": "게시완료",
+  "url": "https://www.instagram.com/p/DfcoeIdk1xm/",
   "approved_at": "2026-11-06 02:42",
-  "approved_note": "2026-11-06 채팅: 영주 '3편도 사진 묶음으로' — 자동 게시 지시(2026-11-02)에 따라 Claude 승인, 예약 게시"
+  "approved_note": "2026-11-06 채팅: 영주 '3편도 사진 묶음으로' — 자동 게시 지시(2026-11-02)에 따라 Claude 승인, 예약 게시",
+  "memo": "API 게시 2026-11-08 01:40 media_id 18183719077425969"
  },
  {
   "id": "tn004",
