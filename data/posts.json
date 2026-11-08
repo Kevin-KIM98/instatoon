@@ -109,10 +109,11 @@
    "episodes/tn004/out/06.jpg"
   ],
   "kind": "carousel",
-  "status": "승인",
-  "url": "",
+  "status": "게시완료",
+  "url": "https://www.instagram.com/p/DffON_ZDy4R/",
   "approved_at": "2026-11-06 04:15",
-  "approved_note": "2026-11-06 채팅: 영주 '조합을 활용하여 미리 최대한 많이 생성' — 자동 게시 지시(2026-11-02)에 따라 Claude 승인, 하루 1편 예약 게시"
+  "approved_note": "2026-11-06 채팅: 영주 '조합을 활용하여 미리 최대한 많이 생성' — 자동 게시 지시(2026-11-02)에 따라 Claude 승인, 하루 1편 예약 게시",
+  "memo": "API 게시 2026-11-09 01:48 media_id 18356230393268127"
  },
  {
   "id": "tn005",
