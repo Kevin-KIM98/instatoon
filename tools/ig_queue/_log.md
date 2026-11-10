@@ -10,3 +10,4 @@
 - 2026-11-08 01:40 · tn003 · https://www.instagram.com/p/DfcoeIdk1xm/ · AI 레이블 켜기 필요
 - 2026-11-09 01:48 · tn004 · https://www.instagram.com/p/DffON_ZDy4R/ · AI 레이블 켜기 필요
 - 2026-11-10 06:16 · tn005 · https://www.instagram.com/p/DfiRqMUly2u/ · AI 레이블 켜기 필요
+- 2026-11-11 03:19 · tn006 · https://www.instagram.com/p/DfkiMNuDaov/ · AI 레이블 켜기 필요
