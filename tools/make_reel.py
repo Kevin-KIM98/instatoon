@@ -6,7 +6,8 @@
   python3 tools/make_reel.py <id> --voices   음성만 다시 만들기(이미 있으면 건너뜀, --force 로 강제)
 
 - 컷마다 episode.json 의 texts 를 순서대로 읽는다(narration·speech). 화자별 목소리는 VOICES.
-- 컷 길이 = 그 컷 대사 길이 합 + 쉼, 최소 2.2초. 컷 안에서 천천히 확대(Ken Burns), 위아래는 흐린 같은 그림.
+- 컷 길이 = 그 컷 대사 길이 합 + 쉼, 최소 2.2초. 컷 안에서 천천히 확대(Ken Burns), 아래는 흐린 같은 그림.
+- 위쪽 370px 는 훅 제목 띠(노란 배지 + episode.json 의 hook 두 줄 + hook_en). 컷은 첫 장 제목 없이 말풍선만.
 - 음성: Gemini TTS(키는 파일·채팅에 쓰지 않는다 — 환경변수 GEMINI_API_KEY 또는 작업 환경 프록시).
 - 영상 파일(reel.mp4)은 게시 때만 커밋한다.
 """
@@ -98,6 +99,29 @@ def make_voices(ep, d, force):
         print(f"  {mp3.name} [{ln['who']}·{voice}] {seconds(mp3):.2f}s  {ln['text']}")
 
 
+TOP = 370   # 위쪽 훅 제목 띠 높이. 컷(1080×1350)은 그 아래에 놓인다.
+
+
+def frames_and_band(ep, eid, tmp):
+    """릴스용 컷(첫 장 제목 없이 말풍선만)과 위쪽 훅 제목 띠(투명 PNG)를 만든다."""
+    sys.path.insert(0, str(ROOT / "tools"))
+    from PIL import Image, ImageDraw
+    import compose, comic_v2
+    ed = ROOT / "episodes" / eid
+    ep2 = dict(ep, no_title=True)
+    n = len(ep["panels"]); out = []
+    for i, pn in enumerate(ep["panels"], 1):
+        src = compose.find_raw(ed, i)
+        im = comic_v2.draw_panel(compose.cover(Image.open(src)), pn, ep2, i, n)
+        f = tmp / f"f{i:02d}.png"; im.save(f); out.append(f)
+    band = Image.new("RGBA", (1080, 1920), (0, 0, 0, 0))
+    ImageDraw.Draw(band).rectangle([0, 0, 1080, TOP], fill=(18, 15, 22, 255))
+    comic_v2.hook_block(band, ep, top=50)
+    ImageDraw.Draw(band).rectangle([0, TOP, 1080, TOP + 4], fill=(255, 210, 63, 255))
+    band.save(tmp / "band.png")
+    return out, tmp / "band.png"
+
+
 def render(ep, eid):
     ed = ROOT / "episodes" / eid
     vd, rd = ed / "reel" / "voice", ed / "reel"
@@ -106,6 +130,7 @@ def render(ep, eid):
     clips, audio_parts, t = [], [], 0.0
     with tempfile.TemporaryDirectory() as tmp:
         tmp = Path(tmp)
+        imgs, band = frames_and_band(ep, eid, tmp)
         for i in range(1, n + 1):
             cl = [x for x in ls if x["cut"] == i]
             dur, cursor = 0.35, 0.35
@@ -114,14 +139,14 @@ def render(ep, eid):
                 audio_parts.append((vd / f"{x['id']}.mp3", t + cursor))
                 cursor += s + GAP
             dur = max(MIN_CUT, cursor - GAP + TAIL)
-            img = ed / "out" / f"{i:02d}.jpg"
+            img = imgs[i - 1]
             frames = int(round(dur * FPS))
             # 9:16 화면: 뒤는 흐린 같은 그림, 앞은 4:5 컷이 천천히 확대(1.00→1.05)
             vf = (f"[0:v]scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,boxblur=30:3,eq=brightness=-0.06[bg];"
                   f"[0:v]scale=2160:2700,zoompan=z='1+0.05*on/{frames}':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d={frames}:s=1080x1350:fps={FPS}[fg];"
-                  f"[bg][fg]overlay=0:285,format=yuv420p[v]")
+                  f"[bg][fg]overlay=0:{TOP}[x];[x][1:v]overlay=0:0,format=yuv420p[v]")
             out = tmp / f"c{i}.mp4"
-            run(["ffmpeg", "-y", "-loglevel", "error", "-loop", "1", "-framerate", str(FPS), "-t", f"{dur:.3f}", "-i", str(img),
+            run(["ffmpeg", "-y", "-loglevel", "error", "-loop", "1", "-framerate", str(FPS), "-t", f"{dur:.3f}", "-i", str(img), "-i", str(band),
                  "-filter_complex", vf, "-map", "[v]", "-frames:v", str(frames), "-c:v", "libx264", "-preset", "veryfast", "-crf", "19", "-r", str(FPS), str(out)])
             clips.append(out); t += frames / FPS
         lst = tmp / "list.txt"; lst.write_text("".join(f"file '{c}'\n" for c in clips))
@@ -138,6 +163,24 @@ def render(ep, eid):
     print(f"{rd / 'reel.mp4'}  {t:.1f}s")
 
 
+def register(ep, eid):
+    """대장에 <id>-reel 항목을 '검토대기'로 올린다(이미 승인·게시된 항목은 건드리지 않는다)."""
+    led = ROOT / "data" / "posts.json"
+    xs = json.loads(led.read_text(encoding="utf-8"))
+    rid = f"{eid}-reel"
+    it = next((x for x in xs if x.get("id") == rid), None)
+    if it and it.get("status") in ("승인", "게시완료"):
+        print(f"대장의 {rid} 는 이미 '{it['status']}'"); return
+    if not it:
+        it = {"id": rid}; xs.append(it)
+    hook = " ".join(ep.get("hook") or [ep.get("title", "")])
+    cap = ep.get("reel_caption") or f"{hook} 🔊 소리 켜고 보세요!\n\n{ep.get('caption', '')}"
+    it.update({"title": f"{ep.get('title', '')} (릴스)", "caption": cap, "hashtags": ep.get("hashtags", ""),
+               "files": [f"episodes/{eid}/reel/reel.mp4"], "kind": "reel", "status": "검토대기", "url": ""})
+    led.write_text(json.dumps(xs, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    print(f"대장 등록: {rid} → 검토대기")
+
+
 if __name__ == "__main__":
     ap = argparse.ArgumentParser(); ap.add_argument("id"); ap.add_argument("--voices", action="store_true"); ap.add_argument("--force", action="store_true")
     a = ap.parse_args()
@@ -145,3 +188,4 @@ if __name__ == "__main__":
     make_voices(ep, ROOT / "episodes" / a.id / "reel" / "voice", a.force)
     if not a.voices:
         render(ep, a.id)
+        register(ep, a.id)

@@ -103,8 +103,27 @@ def approve(pid, note):
     print(f"{pid} → {APPROVED}")
 
 
-def next_id():
-    xs = [x for x in items() if x.get("status") == APPROVED]
+def _posted_ts(x):
+    """게시 시각(초). posted_at 이 없으면 memo 의 'API 게시 YYYY-MM-DD HH:MM' 에서 읽는다."""
+    import re
+    v = x.get("posted_at") or ""
+    m = re.findall(r"API 게시 (\d{4}-\d{2}-\d{2} \d{2}:\d{2})", x.get("memo", ""))
+    v = v or (m[-1] if m else "")
+    try:
+        return time.mktime(time.strptime(v, "%Y-%m-%d %H:%M"))
+    except ValueError:
+        return 0
+
+
+def next_id(kind=None, min_gap_hours=0):
+    """다음에 올릴 '승인' 편 id(가장 먼저 승인된 것). kind 로 종류를 좁힌다.
+    min_gap_hours: 같은 종류가 그 시간 안에 이미 게시됐으면 빈 값(예약 보조 실행이 하루 두 번 올리지 않게)."""
+    allx = [x for x in items() if not kind or x.get("kind") == kind]
+    if min_gap_hours:
+        last = max([_posted_ts(x) for x in allx if x.get("status") == DONE] or [0])
+        if time.time() - last < min_gap_hours * 3600:
+            print(""); return
+    xs = [x for x in allx if x.get("status") == APPROVED]
     xs.sort(key=lambda x: x.get("approved_at", ""))
     print(xs[0]["id"] if xs else "")
 
@@ -219,6 +238,7 @@ def post(pid, kind, yes):
     link = api("GET", mid, tok, fields="permalink").get("permalink", "")
     xs = items(); it = find(xs, pid)
     it["status"], it["url"] = DONE, link
+    it["posted_at"] = time.strftime("%Y-%m-%d %H:%M")
     it["memo"] = (it.get("memo", "") + f" / API 게시 {time.strftime('%Y-%m-%d %H:%M')} media_id {mid}").strip(" /")
     save(xs)
     print(f"게시 완료: {link}\n→ 앱에서 게시물 ⋯ → 수정 → AI 레이블 켜기")
@@ -239,13 +259,13 @@ def check():
 if __name__ == "__main__":
     ap = argparse.ArgumentParser(); sp = ap.add_subparsers(dest="c", required=True)
     sp.add_parser("check")
-    sp.add_parser("next")
+    nx = sp.add_parser("next"); nx.add_argument("--kind", default=None); nx.add_argument("--min-gap-hours", type=float, default=0)
     ap_ = sp.add_parser("approve"); ap_.add_argument("id"); ap_.add_argument("--note", default="")
     s = sp.add_parser("stage"); s.add_argument("id"); s.add_argument("--ratio", default=CFG.get("default_ratio", "4:5"))
     w = sp.add_parser("wait"); w.add_argument("id")
     p = sp.add_parser("post"); p.add_argument("id"); p.add_argument("--kind", default="auto"); p.add_argument("--yes", action="store_true")
     u = sp.add_parser("unstage"); u.add_argument("id"); u.add_argument("--yes", action="store_true")
     a = ap.parse_args()
-    {"check": check, "next": next_id, "approve": lambda: approve(a.id, a.note),
+    {"check": check, "next": lambda: next_id(a.kind, a.min_gap_hours), "approve": lambda: approve(a.id, a.note),
      "stage": lambda: stage(a.id, None if a.ratio == "none" else a.ratio), "wait": lambda: wait(a.id),
      "post": lambda: post(a.id, a.kind, a.yes), "unstage": lambda: unstage(a.id, a.yes)}[a.c]()

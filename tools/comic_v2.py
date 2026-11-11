@@ -88,16 +88,40 @@ def speech(im, text, who, at, to, min_w=0, min_h=0):
         d.text((x0 + 36, y0 - 16), who, font=nf, fill=(255, 255, 255))
 
 
-def title_band(im, number, title):
+YELLOW = (255, 210, 63)
+
+
+def hook_block(im, ep, top=M + 26, width=W):
+    """첫 장 훅: 노란 배지 + 큰 두 줄 제목(첫 줄 노랑, 둘째 줄 흰색) + 영어 한 줄. 위쪽 어두운 그라데이션 위에 그린다.
+    ep: number, title, hook(["첫 줄", "둘째 줄"], 없으면 title), hook_en(선택). 그린 뒤 아래쪽 y 를 돌려준다."""
+    lines = ep.get("hook") or [ep.get("title", "")]
+    en = ep.get("hook_en", "")
+    hh = 150 + 86 * len(lines) + (50 if en else 0)
+    grad = Image.new("RGBA", im.size, (0, 0, 0, 0)); gd = ImageDraw.Draw(grad)
+    for y in range(top - 60, top + hh + 60):
+        k = 1 - max(0, (y - (top + hh - 40))) / 100
+        gd.line([(0, y), (width, y)], fill=(20, 16, 24, int(175 * max(0, min(1, k)))))
+    im.alpha_composite(grad)
     d = ImageDraw.Draw(im)
-    bf, tf = F(30), F(58)
-    tw = d.textlength(title, font=tf)
-    y = H - M - 210
-    badge = f"EP.{number}"
-    bw = d.textlength(badge, font=bf) + 36
-    d.rounded_rectangle([M + 10, y, M + 10 + bw, y + 46], 23, fill=ORANGE)
-    d.text((M + 28, y + 6), badge, font=bf, fill=(255, 255, 255))
-    d.text((M + 10, y + 62), title, font=tf, fill=(255, 255, 255), stroke_width=10, stroke_fill=INK)
+    bf = F(34); badge = f"{BRAND} · EP.{ep['number']}" if ep.get("number") else BRAND
+    bw = d.textlength(badge, font=bf) + 48
+    y = top + 14
+    d.rounded_rectangle([(width - bw) / 2, y, (width + bw) / 2, y + 56], 28, fill=YELLOW)
+    d.text(((width - bw) / 2 + 24, y + 9), badge, font=bf, fill=(40, 30, 20))
+    y += 78
+    for i, ln in enumerate(lines):
+        size = 76
+        f = F(size)
+        while d.textlength(ln, font=f) > width - 2 * M - 40 and size > 44:
+            size -= 4; f = F(size)
+        d.text(((width - d.textlength(ln, font=f)) / 2, y), ln, font=f, fill=YELLOW if i == 0 and len(lines) > 1 else (255, 255, 255),
+               stroke_width=8, stroke_fill=(30, 26, 34))
+        y += 86
+    if en:
+        ef = F(32)
+        d.text(((width - d.textlength(en, font=ef)) / 2, y + 2), en, font=ef, fill=(255, 255, 255), stroke_width=5, stroke_fill=(30, 26, 34))
+        y += 50
+    return y + 16
 
 
 def frame(im, i, n):
@@ -125,12 +149,23 @@ def frame(im, i, n):
 def draw_panel(im, pn, ep, i, n):
     im = im.convert("RGBA")
     top = M + 20
-    for t in pn.get("texts", []):
-        if t["type"] == "narration":
+    first = i == 1 and ep.get("number") and not ep.get("no_title")
+    nar = [t for t in pn.get("texts", []) if t["type"] == "narration"]
+    if first:                              # 첫 장: 위에 훅 제목, 설명 칸은 아래로
+        hook_block(im, ep)
+        d = ImageDraw.Draw(im)
+        y = H - M - 70
+        for t in reversed(nar):
+            f = F(40); lines = wrap(d, t["text"], f, W - 2 * M - 2 * 28 - 14)
+            h = 56 + 54 * len(lines) - 6
+            narration(im, t["text"], y - h); y -= h + 18
+    else:
+        for t in nar:
             top = narration(im, t["text"], top)
     for t in pn.get("texts", []):
         if t["type"] == "speech":
-            speech(im, t["text"], t.get("who", ""), t.get("at", [W // 2, H - 300]), t.get("to", [W // 2, H]), t.get("min_w", 0), t.get("min_h", 0))
-    if i == 1 and ep.get("number"):
-        title_band(im, ep["number"], ep.get("title", ""))
+            at = list(t.get("at", [W // 2, H - 300]))
+            if first:
+                at[1] = max(at[1], 520)       # 첫 장 말풍선은 훅 제목 아래로
+            speech(im, t["text"], t.get("who", ""), at, t.get("to", [W // 2, H]), t.get("min_w", 0), t.get("min_h", 0))
     return frame(im, i, n).convert("RGB")
