@@ -221,9 +221,11 @@
    "episodes/tn004/reel/reel.mp4"
   ],
   "kind": "reel",
-  "status": "승인",
-  "url": "",
+  "status": "게시완료",
+  "url": "https://www.instagram.com/reel/DfmAnTdSL4k/",
   "approved_at": "2026-11-11 08:02",
-  "approved_note": "2026-11-11 채팅: 영주 '전부'(릴스 병행·훅 제목·게시 시간 수정) — 자동 게시 지시에 따라 Claude 승인"
+  "approved_note": "2026-11-11 채팅: 영주 '전부'(릴스 병행·훅 제목·게시 시간 수정) — 자동 게시 지시에 따라 Claude 승인",
+  "posted_at": "2026-11-11 17:04",
+  "memo": "API 게시 2026-11-11 17:04 media_id 17896971642615478"
  }
 ]
