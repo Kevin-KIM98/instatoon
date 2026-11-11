@@ -229,5 +229,24 @@
   "approved_note": "2026-11-11 채팅: 영주 '전부'(릴스 병행·훅 제목·게시 시간 수정) — 자동 게시 지시에 따라 Claude 승인",
   "posted_at": "2026-11-11 17:04",
   "memo": "API 게시 2026-11-11 17:04 media_id 17896971642615478"
+ },
+ {
+  "id": "tn010",
+  "title": "집사 나간 지 5분",
+  "caption": "집사가 나간 지 5분, 보리는 벌써 세상이 끝났고 버터는 '지나가던 길'이래요 🚪\n\n우리 집 아이는 외출하면 어디서 기다리나요? 댓글로 알려 주세요!",
+  "hashtags": "#강아지 #고양이 #포메라니안 #브리티시숏헤어",
+  "files": [
+   "episodes/tn010/out/01.jpg",
+   "episodes/tn010/out/02.jpg",
+   "episodes/tn010/out/03.jpg",
+   "episodes/tn010/out/04.jpg",
+   "episodes/tn010/out/05.jpg",
+   "episodes/tn010/out/06.jpg"
+  ],
+  "kind": "carousel",
+  "status": "승인",
+  "url": "",
+  "approved_at": "2026-11-11 10:44",
+  "approved_note": "2026-11-11 예약 작업 5단계(승인 2편 이하 → 사진 묶음으로 다음 편 제작), 자동 게시 지시에 따라 Claude 승인"
  }
 ]
