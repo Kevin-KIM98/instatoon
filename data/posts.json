@@ -266,5 +266,24 @@
   "approved_note": "2026-11-12 예약 작업 — 영주 2026-11-11 '전부'(릴스 병행), 자동 게시 지시에 따라 Claude 승인",
   "posted_at": "2026-11-12 19:48",
   "memo": "API 게시 2026-11-12 19:48 media_id 18122411029965868"
+ },
+ {
+  "id": "tn011",
+  "title": "버터 경비대",
+  "caption": "오후 2시, 버터 경비대 순찰 시간 🚨 수상한 솜뭉치는 검문 대상입니다\n\n우리 집 경비 담당은 누구인가요? 댓글로 알려 주세요!",
+  "hashtags": "#강아지 #고양이 #포메라니안 #브리티시숏헤어",
+  "files": [
+   "episodes/tn011/out/01.jpg",
+   "episodes/tn011/out/02.jpg",
+   "episodes/tn011/out/03.jpg",
+   "episodes/tn011/out/04.jpg",
+   "episodes/tn011/out/05.jpg",
+   "episodes/tn011/out/06.jpg"
+  ],
+  "kind": "carousel",
+  "status": "승인",
+  "url": "",
+  "approved_at": "2026-11-12 10:49",
+  "approved_note": "2026-11-12 예약 작업 5단계(승인 2편 이하 → 사진 묶음으로 다음 편 제작), 자동 게시 지시에 따라 Claude 승인"
  }
 ]
