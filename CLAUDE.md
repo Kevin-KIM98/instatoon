@@ -50,7 +50,7 @@
 ## 매일 예약 작업이 하는 일 (19:40 KST)
 1. `git pull origin main`.
 2. 캐러셀: `python3 tools/ig_publish.py next --kind carousel` 로 나온 편의 `tools/ig_queue/<id>.json`(`{"id","kind":"carousel","ratio":"4:5"}`)을 만들어 main 에 푸시 → 바로 게시된다.
-3. 릴스: 아직 릴스가 없는 가장 앞 편(tn004 부터 순서대로)을 `make_reel.py` 로 만들고 프레임을 확인한 뒤 승인, `tools/ig_queue/<id>-reel.json`(`{"id","kind":"reel","ratio":"none"}`)을 main 에 푸시. TTS 한도에 걸리면 그날 릴스는 건너뛰고 다음 날 이어서 만든다(이미 만든 음성은 남는다).
+3. 릴스: 아직 릴스가 없는 가장 앞 편(tn004 부터 순서대로)을 `make_reel.py` 로 만들고 프레임을 확인한 뒤 승인, `tools/ig_queue/<id>-reel.json`(`{"id","kind":"reel","ratio":"none"}`)을 main 에 푸시. TTS 한도에 걸리면 그날 릴스는 건너뛰고 다음 날 이어서 만든다(이미 만든 음성은 남는다). 하루 한도는 대사 8~10개쯤이라 대사가 9개 넘는 편은 이틀에 걸친다 — 릴스를 올린 날 한도가 남으면 `python3 tools/make_reel.py <다음 id> --voices` 로 다음 편 음성을 미리 만들어 둔다.
 4. `_log.md` 에 링크가 찍혔는지 확인(실패하면 `<id>.error.txt`). 영주에게 짧게 보고: 올라간 링크, AI 레이블 켜기.
 5. 승인된 캐러셀이 2편 이하로 남으면 사진 묶음으로 다음 편을 만들어 승인해 둔다(최근 사용 기록을 보고 사진 반복을 피한다). 묶음으로 더 만들기 어려우면 영주에게 새 사진을 요청한다.
 
