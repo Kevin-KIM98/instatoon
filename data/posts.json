@@ -287,5 +287,24 @@
   "url": "",
   "approved_at": "2026-11-12 10:49",
   "approved_note": "2026-11-12 예약 작업 5단계(승인 2편 이하 → 사진 묶음으로 다음 편 제작), 자동 게시 지시에 따라 Claude 승인"
+ },
+ {
+  "id": "tn012",
+  "title": "목욕하는 날",
+  "caption": "'목욕' 한마디에 보리는 신나고, 버터는 상자 속으로 증발 🛁📦\n\n우리 집 아이는 목욕을 좋아하나요, 도망가나요? 댓글로 알려 주세요!",
+  "hashtags": "#강아지 #고양이 #포메라니안 #브리티시숏헤어",
+  "files": [
+   "episodes/tn012/out/01.jpg",
+   "episodes/tn012/out/02.jpg",
+   "episodes/tn012/out/03.jpg",
+   "episodes/tn012/out/04.jpg",
+   "episodes/tn012/out/05.jpg",
+   "episodes/tn012/out/06.jpg"
+  ],
+  "kind": "carousel",
+  "status": "승인",
+  "url": "",
+  "approved_at": "2026-11-13 10:50",
+  "approved_note": "2026-11-13 예약 작업 5단계(승인 2편 이하 → 사진 묶음으로 다음 편 제작), 자동 게시 지시에 따라 Claude 승인"
  }
 ]
