@@ -248,10 +248,12 @@
    "episodes/tn010/out/06.jpg"
   ],
   "kind": "carousel",
-  "status": "승인",
-  "url": "",
+  "status": "게시완료",
+  "url": "https://www.instagram.com/p/DfuBSjlDXsz/",
   "approved_at": "2026-11-11 10:44",
-  "approved_note": "2026-11-11 예약 작업 5단계(승인 2편 이하 → 사진 묶음으로 다음 편 제작), 자동 게시 지시에 따라 Claude 승인"
+  "approved_note": "2026-11-11 예약 작업 5단계(승인 2편 이하 → 사진 묶음으로 다음 편 제작), 자동 게시 지시에 따라 Claude 승인",
+  "posted_at": "2026-11-14 19:44",
+  "memo": "API 게시 2026-11-14 19:44 media_id 18131639431860610"
  },
  {
   "id": "tn005-reel",
