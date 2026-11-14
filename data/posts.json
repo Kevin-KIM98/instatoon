@@ -324,5 +324,24 @@
   "approved_note": "2026-11-14 예약 작업 — 영주 2026-11-11 '전부'(릴스 병행), 자동 게시 지시에 따라 Claude 승인",
   "posted_at": "2026-11-14 19:47",
   "memo": "API 게시 2026-11-14 19:47 media_id 17998669356022883"
+ },
+ {
+  "id": "tn013",
+  "title": "집사 깨우기 작전",
+  "caption": "아침 6시 집사 깨우기 작전 ⏰ 그런데 깨우던 둘이 먼저 잠들었어요\n\n우리 집 아이는 아침에 어떻게 깨우나요? 댓글로 알려 주세요!",
+  "hashtags": "#강아지 #고양이 #포메라니안 #브리티시숏헤어",
+  "files": [
+   "episodes/tn013/out/01.jpg",
+   "episodes/tn013/out/02.jpg",
+   "episodes/tn013/out/03.jpg",
+   "episodes/tn013/out/04.jpg",
+   "episodes/tn013/out/05.jpg",
+   "episodes/tn013/out/06.jpg"
+  ],
+  "kind": "carousel",
+  "status": "승인",
+  "url": "",
+  "approved_at": "2026-11-14 10:48",
+  "approved_note": "2026-11-14 예약 작업 5단계(승인 2편 이하 → 사진 묶음으로 다음 편 제작), 자동 게시 지시에 따라 Claude 승인"
  }
 ]
