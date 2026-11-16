@@ -118,6 +118,8 @@ def _posted_ts(x):
 def next_id(kind=None, min_gap_hours=0):
     """다음에 올릴 '승인' 편 id(가장 먼저 승인된 것). kind 로 종류를 좁힌다.
     min_gap_hours: 같은 종류가 그 시간 안에 이미 게시됐으면 빈 값(예약 보조 실행이 하루 두 번 올리지 않게)."""
+    if kind == "carousel" and (HERE / "ig_queue" / "CAROUSEL_PAUSED").exists():
+        print(""); return      # 캐러셀 게시 일시 중지(파일을 지우면 다시 올린다)
     allx = [x for x in items() if not kind or x.get("kind") == kind]
     if min_gap_hours:
         last = max([_posted_ts(x) for x in allx if x.get("status") == DONE] or [0])
