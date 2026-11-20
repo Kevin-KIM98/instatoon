@@ -440,5 +440,24 @@
   "approved_note": "2026-11-20 예약 작업 — 영주 2026-11-11 '전부'(릴스 병행), 자동 게시 지시에 따라 Claude 승인",
   "posted_at": "2026-11-20 19:46",
   "memo": "API 게시 2026-11-20 19:46 media_id 17986537763901061"
+ },
+ {
+  "id": "tn014",
+  "title": "택배 왔다",
+  "caption": "택배가 오면 제일 바쁜 건 보리와 버터 📦 그런데 안에 든 건…\n\n우리 집 아이는 상자와 내용물 중 뭘 더 좋아하나요? 댓글로 알려 주세요!",
+  "hashtags": "#택배왔다 #강아지고양이 #상자냥이 #멍냥일상",
+  "files": [
+   "episodes/tn014/out/01.jpg",
+   "episodes/tn014/out/02.jpg",
+   "episodes/tn014/out/03.jpg",
+   "episodes/tn014/out/04.jpg",
+   "episodes/tn014/out/05.jpg",
+   "episodes/tn014/out/06.jpg"
+  ],
+  "kind": "carousel",
+  "status": "승인",
+  "url": "",
+  "approved_at": "2026-11-20 10:47",
+  "approved_note": "2026-11-20 예약 작업 — 릴스를 이어 가려고 사진 묶음으로 다음 편 제작(캐러셀은 일시 중지 중이라 대기), 자동 게시 지시에 따라 Claude 승인"
  }
 ]
