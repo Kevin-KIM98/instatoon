@@ -475,5 +475,24 @@
   "approved_note": "2026-11-21 예약 작업 — 영주 2026-11-11 '전부'(릴스 병행), 자동 게시 지시에 따라 Claude 승인",
   "posted_at": "2026-11-21 19:45",
   "memo": "API 게시 2026-11-21 19:45 media_id 17914143927305679"
+ },
+ {
+  "id": "tn015",
+  "title": "보리의 소원",
+  "caption": "캣타워에 올라가고 싶은 보리, 그리고 결국 내려와 준 버터 🐾\n\n우리 집 아이들은 어디서 같이 쉬나요? 댓글로 알려 주세요!",
+  "hashtags": "#캣타워 #강아지고양이 #멍냥이 #반려동물일상",
+  "files": [
+   "episodes/tn015/out/01.jpg",
+   "episodes/tn015/out/02.jpg",
+   "episodes/tn015/out/03.jpg",
+   "episodes/tn015/out/04.jpg",
+   "episodes/tn015/out/05.jpg",
+   "episodes/tn015/out/06.jpg"
+  ],
+  "kind": "carousel",
+  "status": "승인",
+  "url": "",
+  "approved_at": "2026-11-21 10:46",
+  "approved_note": "2026-11-21 예약 작업 — 릴스를 이어 가려고 사진 묶음으로 다음 편 제작(캐러셀은 일시 중지 중이라 대기), 자동 게시 지시에 따라 Claude 승인"
  }
 ]
