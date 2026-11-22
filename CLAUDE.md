@@ -11,7 +11,8 @@
 - 인스타툰 이미지: **리얼포토 + 포즈 사진 묶음(A 방식, 2026-11-05)**. 영주가 Higgsfield에서 한 번 만든 고화질 사진 묶음(`characters/library/`, 프롬프트 `characters/library_prompts.md`)에서 Claude 가 매일 컷을 골라 대본·말풍선·게시까지 자동으로 만든다. 묶음에 없는 장면이 꼭 필요하면 영주에게 그 사진만 추가 요청한다. Claude 는 이미지를 생성하지 않는다. 캐릭터 시트는 `characters/sheet_prompts.md`.
 - 그림체·틀: **리얼포토 + 만화 틀 v2**(2026-11-06 영주 결정 — 만화풍 변환은 쓰지 않는다). episode.json 에 `"style": "v2", "number": <회차>` 를 넣고 `toon` 은 넣지 않는다(false). `tools/comic_v2.py` 가 둥근 글꼴·캐릭터 색 말풍선+이름표·크림색 설명 칸·첫 장 회차 배지+제목·둥근 테두리·브랜드/쪽 점을 그린다. `tools/toonify.py` 는 보관용. 첫 장은 위쪽에 **훅 제목**(노란 배지 `작은 이웃들 · EP.n` + `hook` 두 줄(첫 줄 노랑) + 영어 한 줄 `hook_en`)을 넣고 설명 칸은 아래로 내린다 — 모든 편의 episode.json 에 `hook`, `hook_en` 을 쓴다.
 - 숏폼(릴스): **캐러셀과 함께 올린다**(2026-11-11 영주 결정 — 인기 릴스 분석 뒤 '전부'). 그 편의 컷에 줌·목소리를 입힌 세로 영상(`python3 tools/make_reel.py <id>` → `episodes/<id>/reel/reel.mp4` + 대장 `<id>-reel` 등록). 위쪽에 훅 제목 띠(노란 배지 + `hook` 두 줄 + `hook_en`). 목소리: 보리=남자(Fenrir), 버터=여자(Leda), 집사=Achird, 설명=Kore — Gemini TTS 무료 등급(분당 3회·하루 한도가 작아 **하루 한 편만**). 유명 영화·노래·캐릭터는 쓰지 않는다. Higgsfield 영상(크레딧)이나 선화 코드 애니메이션(`reels/`)은 쓰지 않는다.
-- 게시 시간: 매일 저녁 19:40~20:00(KST). **Claude 예약 작업(매일 19:40 KST, 이 세션으로 들어온다)** 이 `tools/ig_queue/<id>.json` 을 main 에 푸시해 즉시 게시한다 — GitHub 예약 실행은 6~10시간씩 밀려 새벽에 올라갔기 때문(2026-11-06~11). `.github/workflows/ig-post.yml` 의 cron(21:17 KST)은 보조용으로, 최근 20시간 안에 캐러셀이 올라갔으면 아무것도 하지 않는다.
+- **지금은 자동 게시가 모두 멈춰 있다(2026-11-23 영주 '예약 작업 멈춰').** Claude 예약 작업(매일 19:40 KST, trig_01GtdddWGjJ34ifqQ8Jxx7Mq)은 꺼 두었고, 캐러셀은 `tools/ig_queue/CAROUSEL_PAUSED` 로 막혀 있어 GitHub 보조 예약도 아무것도 올리지 않는다. 영주가 다시 시작하라고 하기 전에는 새 편을 만들거나 게시하지 않는다.
+- 게시 시간(다시 시작할 때): 매일 저녁 19:40~20:00(KST). **Claude 예약 작업(매일 19:40 KST, 이 세션으로 들어온다)** 이 `tools/ig_queue/<id>.json` 을 main 에 푸시해 즉시 게시한다 — GitHub 예약 실행은 6~10시간씩 밀려 새벽에 올라갔기 때문(2026-11-06~11). `.github/workflows/ig-post.yml` 의 cron(21:17 KST)은 보조용으로, 최근 20시간 안에 캐러셀이 올라갔으면 아무것도 하지 않는다.
 
 ## 반드시 지킬 것
 - **자동 게시(2026-11-02 영주 지시: "인스타그램 업로드까지 자동으로, 나는 인스타그램에서 확인")**: 완성한 편은 Claude가 대장(`data/posts.json`) 상태를 `승인`으로 바꾸고(근거 메모에 이 지시를 적는다) 게시까지 진행한다. 영주는 인스타에서 확인하고, 문제가 있으면 알려 준다. 영주가 멈추라고 하면 즉시 '영주 승인 후 게시' 방식으로 돌아간다.
@@ -47,7 +48,7 @@
 6. 게시: 매일 정해진 시간에 GitHub Actions 가 `승인` 중 가장 오래된 편 1개를 게시 → `게시완료` + 링크 기록. 바로 올릴 때는 `tools/ig_queue/<id>.json` 을 main 에 푸시.
 7. 게시 뒤 영주가 앱에서 AI 레이블을 켠다(API로 못 켬).
 
-## 매일 예약 작업이 하는 일 (19:40 KST)
+## 매일 예약 작업이 하는 일 (19:40 KST) — 2026-11-23부터 중지, 다시 켜면 이 순서
 1. `git pull origin main`.
 2. 캐러셀: `python3 tools/ig_publish.py next --kind carousel` 로 나온 편의 `tools/ig_queue/<id>.json`(`{"id","kind":"carousel","ratio":"4:5"}`)을 만들어 main 에 푸시 → 바로 게시된다.
 3. 릴스: 아직 릴스가 없는 가장 앞 편(tn004 부터 순서대로)을 `make_reel.py` 로 만들고 프레임을 확인한 뒤 승인, `tools/ig_queue/<id>-reel.json`(`{"id","kind":"reel","ratio":"none"}`)을 main 에 푸시. TTS 한도에 걸리면 그날 릴스는 건너뛰고 다음 날 이어서 만든다(이미 만든 음성은 남는다). 하루 한도는 대사 8~10개쯤이라 대사가 9개 넘는 편은 이틀에 걸친다 — 릴스를 올린 날 한도가 남으면 `python3 tools/make_reel.py <다음 id> --voices` 로 다음 편 음성을 미리 만들어 둔다.
