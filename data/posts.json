@@ -504,9 +504,11 @@
    "episodes/tn015/reel/reel.mp4"
   ],
   "kind": "reel",
-  "status": "승인",
-  "url": "",
+  "status": "게시완료",
+  "url": "https://www.instagram.com/reel/DgCn0ODKvQO/",
   "approved_at": "2026-11-22 10:43",
-  "approved_note": "2026-11-22 예약 작업 — 영주 2026-11-11 '전부'(릴스 병행), 자동 게시 지시에 따라 Claude 승인"
+  "approved_note": "2026-11-22 예약 작업 — 영주 2026-11-11 '전부'(릴스 병행), 자동 게시 지시에 따라 Claude 승인",
+  "posted_at": "2026-11-22 19:46",
+  "memo": "API 게시 2026-11-22 19:46 media_id 18122196409961128"
  }
 ]
