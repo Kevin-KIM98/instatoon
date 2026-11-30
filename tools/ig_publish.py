@@ -78,7 +78,8 @@ def find(xs, pid):
 def caption(it):
     cap = (it.get("caption") or "").strip()
     tags, seen = [], set()
-    for t in CFG.get("fixed_tags", []) + (it.get("hashtags") or "").split():
+    fixed = [] if it.get("no_fixed_tags") else CFG.get("fixed_tags", [])   # 생활 퀴즈 등 만화가 아닌 편은 #인스타툰 을 붙이지 않는다
+    for t in fixed + (it.get("hashtags") or "").split():
         if t.startswith("#") and t.lower() not in seen:
             seen.add(t.lower()); tags.append(t)
     mx = CFG.get("max_tags", 5)

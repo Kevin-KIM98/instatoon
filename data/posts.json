@@ -529,5 +529,36 @@
   "url": "",
   "approved_at": "2026-11-22 10:47",
   "approved_note": "2026-11-22 예약 작업 — 릴스를 이어 가려고 사진 묶음으로 다음 편 제작(캐러셀은 일시 중지 중이라 대기), 자동 게시 지시에 따라 Claude 승인"
+ },
+ {
+  "id": "q001-reel",
+  "title": "바나나 냉장 보관 (릴스)",
+  "caption": "바나나, 냉장고에 넣으면 빨리 상할까? 🔊 3초 안에 맞혀 보세요!\n\n알고 있었다면 O, 처음 알았다면 X — 댓글로 알려 주세요!",
+  "hashtags": "#생활꿀팁 #OX퀴즈 #바나나보관 #살림팁",
+  "files": [
+   "episodes/q001/reel/reel.mp4"
+  ],
+  "kind": "reel",
+  "no_fixed_tags": true,
+  "status": "검토대기",
+  "url": ""
+ },
+ {
+  "id": "q001",
+  "title": "바나나 냉장 보관",
+  "caption": "바나나를 냉장고에 넣으면 빨리 상할까요? 🍌 정답과 이유는 넘겨서 확인!\n\n알고 있었다면 O, 처음 알았다면 X — 댓글로 알려 주세요!",
+  "hashtags": "#생활꿀팁 #OX퀴즈 #바나나보관 #살림팁",
+  "files": [
+   "episodes/q001/out/01.jpg",
+   "episodes/q001/out/02.jpg",
+   "episodes/q001/out/03.jpg",
+   "episodes/q001/out/04.jpg",
+   "episodes/q001/out/05.jpg",
+   "episodes/q001/out/06.jpg"
+  ],
+  "kind": "carousel",
+  "no_fixed_tags": true,
+  "status": "검토대기",
+  "url": ""
  }
 ]
