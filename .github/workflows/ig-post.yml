@@ -1,10 +1,10 @@
 name: IG publish
 on:
-  # 보조 예약(12:17 UTC = 21:17 KST). 평소 게시는 Claude 예약 작업이 19:40 KST 에 tools/ig_queue/<id>.json 을 푸시해서 한다
+  # 보조 예약(00:17 UTC = 09:17 KST). 평소 게시는 Claude 예약 작업이 07:52 KST 에 tools/ig_queue/<id>.json 을 푸시해서 한다
   # (GitHub 예약 실행은 몇 시간씩 밀려서 새벽에 올라갔다, 2026-11-06~11). 이 보조 실행은 최근 20시간 안에
   # 캐러셀이 이미 올라갔으면 아무것도 하지 않는다.
   schedule:
-    - cron: "17 12 * * *"
+    - cron: "17 0 * * *"
   # 즉시 게시: tools/ig_queue/<id>.json 푸시(대장에서 '승인' 상태인 편만 올라감)
   push:
     branches: [main]
