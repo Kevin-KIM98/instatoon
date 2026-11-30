@@ -26,3 +26,4 @@
 - 2026-11-20 19:46 · tn013-reel · https://www.instagram.com/reel/Df9ePGXBQEl/ · AI 레이블 켜기 필요
 - 2026-11-21 19:45 · tn014-reel · https://www.instagram.com/reel/DgAC730RmRe/ · AI 레이블 켜기 필요
 - 2026-11-22 19:46 · tn015-reel · https://www.instagram.com/reel/DgCn0ODKvQO/ · AI 레이블 켜기 필요
+- 2026-12-01 08:18 · q001-reel · https://www.instagram.com/reel/DgYkS9KMhg_/ · AI 레이블 켜기 필요
