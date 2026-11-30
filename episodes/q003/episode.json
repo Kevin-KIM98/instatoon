@@ -1,0 +1,110 @@
+{
+ "id": "q003",
+ "series": "quiz",
+ "number": 3,
+ "title": "양파 눈물",
+ "emoji": "🧅",
+ "hook": [
+  "양파 썰 때 눈물,",
+  "차갑게 하면 줄어들까?"
+ ],
+ "hook_en": "Do chilled onions make you cry less?",
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "주방 상식 O/X",
+   "q": [
+    "양파를 차갑게 해서",
+    "썰면 눈물이",
+    "덜 난다?"
+   ],
+   "mark": "덜 난다"
+  },
+  {
+   "type": "choices",
+   "title": "여러분의 선택은?",
+   "o": "차가우면 매운 가스가\n덜 나와서 눈물이 줄어든다",
+   "x": "온도와는 상관없이\n눈물은 똑같이 난다"
+  },
+  {
+   "type": "answer",
+   "ans": "O",
+   "line": "차갑게 해서 썰면\n눈물이 덜 나요"
+  },
+  {
+   "type": "explain",
+   "title": "왜 눈물이 날까?",
+   "points": [
+    "양파를 썰면 세포가 터지면서\n효소가 나와요",
+    "효소가 양파 성분을\n눈을 따갑게 하는 가스로 바꿔요",
+    "차가우면 이 가스가 덜 날아올라\n눈에 덜 닿아요"
+   ],
+   "source": "참고: 미국 의회도서관 · 미국화학회(ACS) · NPR · 브리태니커"
+  },
+  {
+   "type": "tips",
+   "title": "이렇게 해 보세요",
+   "items": [
+    [
+     "썰기 전에",
+     "냉장고에 넣어 차갑게"
+    ],
+    [
+     "칼은",
+     "잘 드는 칼로 깔끔하게"
+    ],
+    [
+     "성냥 켜기 등",
+     "효과는 크지 않아요"
+    ]
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "알고 있었나요?",
+   "o": "알고 있었다",
+   "x": "처음 알았다",
+   "line": "댓글로 O / X 남겨 주세요!",
+   "sub": "요리하기 전에 저장해 두세요",
+   "next": "내일도 생활 퀴즈 하나!"
+  }
+ ],
+ "reel": [
+  {
+   "slide": 1,
+   "say": "양파를 차갑게 해서 썰면 눈물이 덜 날까요? O일까요, X일까요?"
+  },
+  {
+   "slide": 2,
+   "say": "차가우면 덜 맵다? 아니면 온도와는 상관없다?",
+   "countdown": 3
+  },
+  {
+   "slide": 3,
+   "say": "정답은 O! 차갑게 해서 썰면 눈물이 덜 나요."
+  },
+  {
+   "slide": 4,
+   "say": "양파를 썰면 효소가 눈을 자극하는 가스를 만드는데, 차가우면 이 가스가 덜 날아올라요."
+  },
+  {
+   "slide": 5,
+   "say": "썰기 전에 냉장고에 넣어 두고, 잘 드는 칼로 썰어 보세요."
+  },
+  {
+   "slide": 6,
+   "say": "알고 있었다면 O, 처음 알았다면 X! 댓글로 남겨 주세요."
+  }
+ ],
+ "caption": "양파 썰 때마다 눈물 펑펑 😭 차갑게 해서 썰면 덜할까요? 정답과 이유는 넘겨서 확인!\n\n여러분만의 눈물 안 나는 비법이 있다면 댓글로 알려 주세요!",
+ "reel_caption": "양파 썰 때 눈물, 차갑게 하면 줄어들까? 🔊 3초 안에 맞혀 보세요!\n\n알고 있었다면 O, 처음 알았다면 X — 댓글로 알려 주세요!",
+ "hashtags": "#주방꿀팁 #요리상식 #양파손질 #자취요리",
+ "sources": [
+  "https://www.loc.gov/everyday-mysteries/food-and-nutrition/item/why-does-chopping-an-onion-make-you-cry/",
+  "https://www.acs.org/molecule-of-the-week/archive/p/syn-propanethial-s-oxide.html",
+  "https://www.npr.org/sections/thesalt/2016/06/22/482032913/the-science-of-why-onions-make-us-cry",
+  "https://www.chm.bris.ac.uk/motm/pso/psoh.htm",
+  "https://www.britannica.com/story/why-do-onions-make-you-cry"
+ ],
+ "verified": "2026-12-01 검색 확인: 효소(lachrymatory-factor synthase)가 눈 자극 가스 syn-propanethial-S-oxide 를 만든다(LOC·ACS). 차갑게 하면 덜 휘발해 도움이 된다(NPR). 잘 드는 칼은 세포 손상을 줄인다(Bristol). 성냥·입으로 숨쉬기 등은 효과가 훨씬 적거나 없다(Britannica)."
+}
