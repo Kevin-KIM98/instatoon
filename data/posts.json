@@ -622,9 +622,11 @@
   ],
   "kind": "reel",
   "no_fixed_tags": true,
-  "status": "승인",
-  "url": "",
+  "status": "게시완료",
+  "url": "https://www.instagram.com/reel/DgbGurwRfhT/",
   "approved_at": "2026-12-01 22:54",
-  "approved_note": "2026-12-02 아침 예약 작업 — 프레임·음성 확인, 자동 게시 지시(2026-11-02)·영주 '퀴즈 게시 시작'(2026-12-01)에 따라 Claude 승인"
+  "approved_note": "2026-12-02 아침 예약 작업 — 프레임·음성 확인, 자동 게시 지시(2026-11-02)·영주 '퀴즈 게시 시작'(2026-12-01)에 따라 Claude 승인",
+  "posted_at": "2026-12-02 07:58",
+  "memo": "API 게시 2026-12-02 07:58 media_id 18223690705348835"
  }
 ]
