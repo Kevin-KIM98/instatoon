@@ -54,7 +54,7 @@
 2. 캐러셀: `python3 tools/ig_publish.py next --kind carousel --min-gap-hours 12` 로 나온 편의 `tools/ig_queue/<id>.json`(`{"id","kind":"carousel","ratio":"4:5"}`)을 main 에 푸시 → 바로 게시된다.
 3. 릴스: `next --kind reel` 로 승인된 릴스가 있으면 `tools/ig_queue/<id>.json`(`{"id","kind":"reel","ratio":"none"}`)을 푸시. 없으면 릴스가 없는 가장 앞 퀴즈 편을 `python3 tools/quiz_reel.py <id>` 로 만들고(대표 프레임·음성 확인) 승인 후 푸시. TTS 한도에 걸리면 그날 릴스는 건너뛰고 다음 날 이어서 만든다(만든 음성은 남는다). 한도가 남으면 다음 편 음성을 `--voices` 로 미리 만든다.
 4. `_log.md` 에 링크가 찍혔는지 확인(실패하면 `<id>.error.txt`). 2207051 은 한 번만 다시 시도하고, 계속 막히면 그날은 멈추고 보고한다.
-5. 승인된 퀴즈 캐러셀이 2편 이하로 남으면 다음 편을 만든다: `content/quiz_ideas.md` 에서 소재 → 출처로 사실 확인(법령은 law.go.kr 원문) → `episodes/qNNN/episode.json`(sources·verified 기록, 해시태그는 편마다 다른 조합) → `python3 tools/cardnews.py qNNN` → 6장을 직접 보고 글자 넘침·줄바꿈 확인 → 자동 게시 지시에 따라 승인. 확인이 안 되는 소재는 건너뛴다.
+5. 승인된 퀴즈 캐러셀이 2편 이하로 남거나 **릴스를 아직 안 만든 퀴즈 편이 1편 이하로 남으면**(캐러셀이 멈춰 있어도 릴스 재료가 떨어지지 않게 — 2026-12-02) 다음 편을 만든다: `content/quiz_ideas.md` 에서 소재 → 출처로 사실 확인(법령은 law.go.kr 원문) → `episodes/qNNN/episode.json`(sources·verified 기록, 해시태그는 편마다 다른 조합) → `python3 tools/cardnews.py qNNN` → 6장을 직접 보고 글자 넘침·줄바꿈 확인 → 자동 게시 지시에 따라 승인. 확인이 안 되는 소재는 건너뛴다.
 6. 영주에게 짧게 보고: 올라간 링크, 남은 승인 편 수, 문제가 있었으면 그 내용.
 
 ## 한 편의 구조 (캐러셀 6장, 4:5)

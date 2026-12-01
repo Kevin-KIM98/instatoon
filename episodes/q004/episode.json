@@ -1,0 +1,108 @@
+{
+ "id": "q004",
+ "series": "quiz",
+ "number": 4,
+ "title": "얼음과 소금",
+ "emoji": "🧊",
+ "hook": [
+  "얼음에 소금을 뿌리면",
+  "더 차가워질까?"
+ ],
+ "hook_en": "Does salt make ice colder?",
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "과학 상식 O/X",
+   "q": [
+    "얼음에 소금을 뿌리면",
+    "더 차가워진다?"
+   ],
+   "mark": "더 차가워진다"
+  },
+  {
+   "type": "choices",
+   "title": "여러분의 선택은?",
+   "o": "얼음이 녹으면서\n0℃보다 더 차가워진다",
+   "x": "소금이 얼음을 녹이니까\n오히려 덜 차가워진다"
+  },
+  {
+   "type": "answer",
+   "ans": "O",
+   "line": "소금 뿌린 얼음물은\n0℃보다 더 차가워져요"
+  },
+  {
+   "type": "explain",
+   "title": "어떻게 더 차가워질까?",
+   "points": [
+    "소금이 녹은 물은\n0℃보다 낮은 온도에서 얼어요\n(어는점 내림)",
+    "그래서 얼음이 0℃ 아래에서도\n계속 녹아요",
+    "얼음이 녹으면서 주변의 열을 빼앗아\n온도가 0℃ 아래로 내려가요"
+   ],
+   "source": "참고: 브리태니커 · 사이언티픽 아메리칸 · 일리노이대 물리학과 Q&A"
+  },
+  {
+   "type": "tips",
+   "title": "이렇게 써 보세요",
+   "items": [
+    [
+     "음료를 빨리 차게",
+     "소금 얼음물에 담그기"
+    ],
+    [
+     "아이스크림 만들기",
+     "소금 얼음으로 감싸기"
+    ],
+    [
+     "주의",
+     "피부에 직접 대지 않기"
+    ]
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "맞히셨나요?",
+   "o": "맞혔다",
+   "x": "틀렸다",
+   "line": "댓글로 O / X 남겨 주세요!",
+   "sub": "신기했다면 저장해 두세요",
+   "next": "내일도 생활 퀴즈 하나!"
+  }
+ ],
+ "reel": [
+  {
+   "slide": 1,
+   "say": "얼음에 소금을 뿌리면 더 차가워질까요? O일까요, X일까요?"
+  },
+  {
+   "slide": 2,
+   "say": "녹으니까 덜 차갑다? 아니면 오히려 더 차가워진다?",
+   "countdown": 3
+  },
+  {
+   "slide": 3,
+   "say": "정답은 O! 소금 뿌린 얼음물은 0도보다 더 차가워져요."
+  },
+  {
+   "slide": 4,
+   "say": "소금물은 0도보다 낮은 온도에서 얼어서, 얼음이 계속 녹으며 주변의 열을 빼앗아요."
+  },
+  {
+   "slide": 5,
+   "say": "아주 차가우니까 피부에 직접 대지는 마세요."
+  },
+  {
+   "slide": 6,
+   "say": "맞혔다면 O, 틀렸다면 X! 댓글로 남겨 주세요."
+  }
+ ],
+ "caption": "얼음에 소금을 뿌리면 더 차가워질까요, 덜 차가워질까요? 🧊 정답과 원리는 넘겨서 확인!\n\n맞히셨다면 O, 틀리셨다면 X — 댓글로 알려 주세요!",
+ "reel_caption": "얼음에 소금을 뿌리면 더 차가워질까? 🔊 3초 안에 맞혀 보세요!\n\n맞히셨다면 O, 틀리셨다면 X — 댓글로 알려 주세요!",
+ "hashtags": "#과학퀴즈 #상식퀴즈 #생활과학 #얼음",
+ "sources": [
+  "https://www.britannica.com/story/why-does-salt-melt-ice",
+  "https://www.scientificamerican.com/article/salt-doesnt-melt-ice-heres-how-it-makes-winter-streets-safer/",
+  "https://van.physics.illinois.edu/qa/listing.php?id=1580",
+  "https://antoine.frostburg.edu/chem/senese/101/solutions/faq/why-salt-melts-ice.shtml"
+ ],
+ "verified": "2026-12-02 검색 확인: 소금은 물의 어는점을 낮춘다(어는점 내림). 얼음에 닿은 소금물이 얼음을 계속 녹인다(Scientific American, 포화 소금물은 약 -18℃). 아이스크림을 얼리는 소금 얼음물은 0℃보다 훨씬 차갑다. 숫자(온도)는 카드에 쓰지 않았다."
+}
