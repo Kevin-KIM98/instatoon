@@ -680,5 +680,25 @@
   "url": "",
   "approved_at": "2026-12-02 22:58",
   "approved_note": "2026-11-02 영주 자동 게시 지시 + 2026-12-01 '3.퀴즈 게시 시작' — 대표 프레임·음성 크기 확인(받아쓰기 검사는 Gemini 503으로 생략)"
+ },
+ {
+  "id": "q005",
+  "title": "수건 쉰내",
+  "caption": "빨았는데도 수건에서 쉰내가 난다면, 범인은 누구일까요? 🧺 정답과 예방법은 넘겨서 확인!\n\n맞히셨다면 O, 틀리셨다면 X — 댓글로 알려 주세요!",
+  "hashtags": "#수건쉰내 #빨래꿀팁 #살림상식 #생활퀴즈",
+  "files": [
+   "episodes/q005/out/01.jpg",
+   "episodes/q005/out/02.jpg",
+   "episodes/q005/out/03.jpg",
+   "episodes/q005/out/04.jpg",
+   "episodes/q005/out/05.jpg",
+   "episodes/q005/out/06.jpg"
+  ],
+  "kind": "carousel",
+  "no_fixed_tags": true,
+  "status": "승인",
+  "url": "",
+  "approved_at": "2026-12-02 23:00",
+  "approved_note": "2026-11-02 영주 자동 게시 지시 + 2026-12-01 '3.퀴즈 게시 시작' — 6장 직접 확인, 출처 확인(sources·verified)"
  }
 ]
