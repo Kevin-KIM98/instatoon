@@ -676,10 +676,12 @@
   ],
   "kind": "reel",
   "no_fixed_tags": true,
-  "status": "승인",
-  "url": "",
+  "status": "게시완료",
+  "url": "https://www.instagram.com/reel/DggQHNsSMyJ/",
   "approved_at": "2026-12-02 22:58",
-  "approved_note": "2026-11-02 영주 자동 게시 지시 + 2026-12-01 '3.퀴즈 게시 시작' — 대표 프레임·음성 크기 확인(받아쓰기 검사는 Gemini 503으로 생략)"
+  "approved_note": "2026-11-02 영주 자동 게시 지시 + 2026-12-01 '3.퀴즈 게시 시작' — 대표 프레임·음성 크기 확인(받아쓰기 검사는 Gemini 503으로 생략)",
+  "posted_at": "2026-12-04 07:56",
+  "memo": "API 게시 2026-12-04 07:56 media_id 17922095823549744"
  },
  {
   "id": "q005",
