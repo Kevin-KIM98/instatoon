@@ -1,0 +1,108 @@
+{
+ "id": "q006",
+ "series": "quiz",
+ "number": 6,
+ "title": "냉동실 얼음",
+ "emoji": "🧊",
+ "hook": [
+  "냉동실에 오래 둔 얼음,",
+  "그대로일까?"
+ ],
+ "hook_en": "Does old freezer ice stay the same?",
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "주방 상식 O/X",
+   "q": [
+    "오래 둔 냉동실 얼음,",
+    "그대로다?"
+   ],
+   "mark": "그대로다"
+  },
+  {
+   "type": "choices",
+   "title": "여러분의 선택은?",
+   "o": "녹지만 않으면\n얼음은 그대로다",
+   "x": "안 녹아도 변한다\n냄새가 배고 작아진다"
+  },
+  {
+   "type": "answer",
+   "ans": "X",
+   "line": "오래 둔 얼음은\n냄새가 배고 조금씩 작아져요"
+  },
+  {
+   "type": "explain",
+   "title": "얼음이 어떻게 변할까?",
+   "points": [
+    "냉동실 속 냄새를 빨아들여\n맛이 이상해질 수 있어요",
+    "녹지 않고 바로 수증기로 날아가\n(승화) 조금씩 작아져요",
+    "성에가 안 끼는 냉동실에서는\n이렇게 줄어드는 게 더 빨라요"
+   ],
+   "source": "참고: 아메리카스 테스트 키친 · 인디애나 공영방송 외"
+  },
+  {
+   "type": "tips",
+   "title": "이렇게 해 보세요",
+   "items": [
+    [
+     "얼음 보관",
+     "뚜껑 있는 통·지퍼백에"
+    ],
+    [
+     "얼음틀",
+     "냄새 강한 음식과 멀리"
+    ],
+    [
+     "오래된 얼음",
+     "새로 얼려서 바꾸기"
+    ]
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "맞히셨나요?",
+   "o": "맞혔다",
+   "x": "틀렸다",
+   "line": "댓글로 O / X 남겨 주세요!",
+   "sub": "냉동실 정리할 때 보게 저장해 두세요",
+   "next": "내일도 생활 퀴즈 하나!"
+  }
+ ],
+ "reel": [
+  {
+   "slide": 1,
+   "say": "오래 둔 냉동실 얼음, 안 녹았으니까 그대로다? O일까요, X일까요?"
+  },
+  {
+   "slide": 2,
+   "say": "녹지만 않으면 그대로다? 아니면 안 녹아도 변한다?",
+   "countdown": 3
+  },
+  {
+   "slide": 3,
+   "say": "정답은 X! 오래 둔 얼음은 냄새가 배고 조금씩 작아져요."
+  },
+  {
+   "slide": 4,
+   "say": "냉동실 냄새를 빨아들이고, 녹지 않은 채 바로 수증기로 날아가거든요."
+  },
+  {
+   "slide": 5,
+   "say": "얼음은 뚜껑 있는 통에 담고, 오래됐다면 새로 얼려 주세요."
+  },
+  {
+   "slide": 6,
+   "say": "맞혔다면 O, 틀렸다면 X! 댓글로 남겨 주세요."
+  }
+ ],
+ "caption": "냉동실에 오래 둔 얼음, 안 녹았으니 그대로일까요? 🧊 정답과 이유는 넘겨서 확인!\n\n맞히셨다면 O, 틀리셨다면 X — 댓글로 알려 주세요!",
+ "reel_caption": "냉동실에 오래 둔 얼음, 그대로일까? 🔊 3초 안에 맞혀 보세요!\n\n맞히셨다면 O, 틀리셨다면 X — 댓글로 알려 주세요!",
+ "hashtags": "#얼음보관 #냉동실정리 #주방상식 #퀴즈타임",
+ "sources": [
+  "https://www.americastestkitchen.com/articles/why-does-my-ice-taste-bad",
+  "https://indianapublicmedia.org/amomentofscience/frost-free-freeze-physics.php",
+  "https://www.ipm.org/show/amomentofscience/2019-09-16/frostfree-freezers-sublimation",
+  "https://www.sciencefocus.com/science/what-is-freezer-burn"
+ ],
+ "verified": "2026-12-04 검색 확인(원문 사이트는 이 환경에서 막혀 검색 요약으로 확인): 얼음은 주변 냄새를 빨아들여 음료 맛을 바꿀 수 있다(America's Test Kitchen 등). 건조한 냉동실 공기에서 얼음은 녹지 않고 바로 수증기가 되어(승화) 오래 두면 작아진다, 자동 성에 제거(frost-free) 냉동실에서 더 빠르다(Indiana Public Media 'A Moment of Science'). 밀폐 용기·지퍼백 보관이 냄새와 승화를 줄인다. 안전성 주장과 숫자(기간)는 카드에 쓰지 않았다."
+}
