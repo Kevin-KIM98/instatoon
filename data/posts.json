@@ -754,5 +754,40 @@
   "url": "",
   "approved_at": "2026-12-03 23:00",
   "approved_note": "2026-11-02 영주 자동 게시 지시 + 2026-12-01 '3.퀴즈 게시 시작' — 대표 프레임·음성 크기 확인(받아쓰기 검사는 Gemini 503으로 생략)"
+ },
+ {
+  "id": "q007",
+  "title": "김 서린 안경",
+  "caption": "추운 밖에서 들어오자마자 뿌옇게 되는 안경, 이유가 뭘까요? 👓 정답과 해결법은 넘겨서 확인!\n\n맞히셨다면 O, 틀리셨다면 X — 댓글로 알려 주세요!",
+  "hashtags": "#안경김서림 #겨울꿀팁 #과학상식 #안경",
+  "files": [
+   "episodes/q007/out/01.jpg",
+   "episodes/q007/out/02.jpg",
+   "episodes/q007/out/03.jpg",
+   "episodes/q007/out/04.jpg",
+   "episodes/q007/out/05.jpg",
+   "episodes/q007/out/06.jpg"
+  ],
+  "kind": "carousel",
+  "no_fixed_tags": true,
+  "status": "승인",
+  "url": "",
+  "approved_at": "2026-12-04 22:55",
+  "approved_note": "2026-11-02 영주 자동 게시 지시 + 2026-12-01 '3.퀴즈 게시 시작' — 6장 직접 확인, 출처 확인(sources·verified)"
+ },
+ {
+  "id": "q007-reel",
+  "title": "김 서린 안경 (릴스)",
+  "caption": "안경에 김이 서리는 건 렌즈가 차가워서일까? 🔊 3초 안에 맞혀 보세요!\n\n맞히셨다면 O, 틀리셨다면 X — 댓글로 알려 주세요!",
+  "hashtags": "#안경김서림 #겨울꿀팁 #과학상식 #안경",
+  "files": [
+   "episodes/q007/reel/reel.mp4"
+  ],
+  "kind": "reel",
+  "no_fixed_tags": true,
+  "status": "승인",
+  "url": "",
+  "approved_at": "2026-12-04 22:57",
+  "approved_note": "2026-11-02 영주 자동 게시 지시 + 2026-12-04 '릴스만' — 대표 프레임 확인, 음성 받아쓰기 대본과 일치"
  }
 ]

@@ -1,0 +1,108 @@
+{
+ "id": "q007",
+ "series": "quiz",
+ "number": 7,
+ "title": "김 서린 안경",
+ "emoji": "👓",
+ "hook": [
+  "들어오자마자 안경에 김이!",
+  "렌즈가 차가워서일까?"
+ ],
+ "hook_en": "Why do glasses fog up indoors?",
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "겨울 상식 O/X",
+   "q": [
+    "안경에 김이 서리는 건",
+    "렌즈가 차가워서다?"
+   ],
+   "mark": "렌즈가 차가워서다"
+  },
+  {
+   "type": "choices",
+   "title": "여러분의 선택은?",
+   "o": "차가운 렌즈에\n따뜻한 김이 맺힌 것",
+   "x": "렌즈가 따뜻해서\n김이 생긴 것"
+  },
+  {
+   "type": "answer",
+   "ans": "O",
+   "line": "차가운 렌즈에 닿은 습한 공기가\n물방울로 맺혀요"
+  },
+  {
+   "type": "explain",
+   "title": "왜 김이 서릴까?",
+   "points": [
+    "밖에서 차가워진 렌즈에\n따뜻하고 습한 공기가 닿아요",
+    "공기가 식으면서 수증기가\n작은 물방울로 맺혀요",
+    "마스크를 쓰면 입김이 위로 올라가\n김이 더 잘 서려요"
+   ],
+   "source": "참고: 미국 지질조사국(USGS) 물 과학 · 영국 왕립외과학회지(2011)"
+  },
+  {
+   "type": "tips",
+   "title": "이렇게 해 보세요",
+   "items": [
+    [
+     "들어오면",
+     "잠깐 기다리면 맑아져요"
+    ],
+    [
+     "마스크",
+     "코 부분을 꼭 맞게"
+    ],
+    [
+     "렌즈",
+     "비눗물로 헹구고 말리기"
+    ]
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "맞히셨나요?",
+   "o": "맞혔다",
+   "x": "틀렸다",
+   "line": "댓글로 O / X 남겨 주세요!",
+   "sub": "안경 쓰는 친구에게 공유해 주세요",
+   "next": "내일도 생활 퀴즈 하나!"
+  }
+ ],
+ "reel": [
+  {
+   "slide": 1,
+   "say": "안경에 김이 서리는 건 렌즈가 차가워서다? O일까요, X일까요?"
+  },
+  {
+   "slide": 2,
+   "say": "차가운 렌즈 때문이다? 아니면 렌즈가 따뜻해서다?",
+   "countdown": 3
+  },
+  {
+   "slide": 3,
+   "say": "정답은 O! 차가운 렌즈에 닿은 따뜻하고 습한 공기가 물방울로 맺혀요."
+  },
+  {
+   "slide": 4,
+   "say": "마스크를 쓰면 입김이 위로 올라가서 김이 더 잘 서려요."
+  },
+  {
+   "slide": 5,
+   "say": "마스크 코 부분을 꼭 맞추고, 렌즈를 비눗물로 헹궈 말려 보세요."
+  },
+  {
+   "slide": 6,
+   "say": "맞혔다면 O, 틀렸다면 X! 댓글로 남겨 주세요."
+  }
+ ],
+ "caption": "추운 밖에서 들어오자마자 뿌옇게 되는 안경, 이유가 뭘까요? 👓 정답과 해결법은 넘겨서 확인!\n\n맞히셨다면 O, 틀리셨다면 X — 댓글로 알려 주세요!",
+ "reel_caption": "안경에 김이 서리는 건 렌즈가 차가워서일까? 🔊 3초 안에 맞혀 보세요!\n\n맞히셨다면 O, 틀리셨다면 X — 댓글로 알려 주세요!",
+ "hashtags": "#안경김서림 #겨울꿀팁 #과학상식 #안경",
+ "sources": [
+  "https://www.usgs.gov/media/images/water-condensing-chilled-eye-glasses-can-be-annoying",
+  "https://www.usgs.gov/water-science-school/science/condensation-and-water-cycle",
+  "https://www.iflscience.com/health-and-medicine/face-mask-fogging-up-your-glasses-here-s-what-you-can-do-about-it/",
+  "https://www.accuweather.com/en/accuweather-ready/how-do-you-stop-glasses-from-fogging-up-while-wearing-a-mask/870965"
+ ],
+ "verified": "2026-12-05 검색 확인(원문 사이트는 이 환경에서 막혀 검색 요약으로 확인): 김 서림은 따뜻하고 습한 공기가 차가운 렌즈에 닿아 이슬점 아래로 식으며 물방울로 맺히는 응결(USGS 물 과학 학교 — 차가워진 안경에 맺히는 물). 마스크를 쓰면 입김이 위로 새어 김이 서리고, 코 부분을 잘 맞추면 줄어든다(AccuWeather 등). 마스크 쓰기 직전 비눗물로 렌즈를 씻고 말리면 김 서림이 줄었다는 보고(영국 왕립외과학회지 2011, IFLScience 등 보도). 효과 지속 시간 같은 숫자는 카드에 쓰지 않았다."
+}
