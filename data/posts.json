@@ -791,5 +791,40 @@
   "url": "",
   "approved_at": "2026-12-04 22:57",
   "approved_note": "2026-11-02 영주 자동 게시 지시 + 2026-12-04 '릴스만' — 대표 프레임 확인, 음성 받아쓰기 대본과 일치"
+ },
+ {
+  "id": "q008",
+  "title": "겨울 정전기",
+  "caption": "문고리만 잡으면 찌릿! 겨울 정전기는 추워서 생길까요? ⚡ 정답과 줄이는 방법은 넘겨서 확인!\n\n맞히셨다면 O, 틀리셨다면 X — 댓글로 알려 주세요!",
+  "hashtags": "#정전기 #겨울철꿀팁 #생활과학 #오엑스퀴즈",
+  "files": [
+   "episodes/q008/out/01.jpg",
+   "episodes/q008/out/02.jpg",
+   "episodes/q008/out/03.jpg",
+   "episodes/q008/out/04.jpg",
+   "episodes/q008/out/05.jpg",
+   "episodes/q008/out/06.jpg"
+  ],
+  "kind": "carousel",
+  "no_fixed_tags": true,
+  "status": "승인",
+  "url": "",
+  "approved_at": "2026-12-05 22:56",
+  "approved_note": "2026-11-02 영주 자동 게시 지시 + 2026-12-04 '릴스만' — 6장 직접 확인, 출처 확인(sources·verified)"
+ },
+ {
+  "id": "q008-reel",
+  "title": "겨울 정전기 (릴스)",
+  "caption": "겨울 정전기, 추워서 생길까? 🔊 3초 안에 맞혀 보세요!\n\n맞히셨다면 O, 틀리셨다면 X — 댓글로 알려 주세요!",
+  "hashtags": "#정전기 #겨울철꿀팁 #생활과학 #오엑스퀴즈",
+  "files": [
+   "episodes/q008/reel/reel.mp4"
+  ],
+  "kind": "reel",
+  "no_fixed_tags": true,
+  "status": "승인",
+  "url": "",
+  "approved_at": "2026-12-05 23:00",
+  "approved_note": "2026-11-02 영주 자동 게시 지시 + 2026-12-04 '릴스만' — 대표 프레임 확인, 음성 받아쓰기 대본과 일치"
  }
 ]

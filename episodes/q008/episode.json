@@ -1,0 +1,43 @@
+{
+ "id": "q008",
+ "series": "quiz",
+ "number": 8,
+ "title": "겨울 정전기",
+ "emoji": "⚡",
+ "hook": ["문고리 잡을 때마다 찌릿!", "추워서 그런 걸까?"],
+ "hook_en": "Why are static shocks worse in winter?",
+ "slides": [
+  {"type": "cover", "kicker": "겨울 상식 O/X", "q": ["겨울에 정전기가 심한 건", "날씨가 추워서다?"], "mark": "추워서다"},
+  {"type": "choices", "title": "여러분의 선택은?", "o": "기온이 낮아서\n정전기가 심해진다", "x": "추위보다\n건조한 공기 때문이다"},
+  {"type": "answer", "ans": "X", "line": "범인은 추위보다\n건조한 공기예요"},
+  {"type": "explain", "title": "왜 겨울에 찌릿할까?", "points": [
+    "차가운 공기는 수증기를 적게 담고\n난방하면 실내가 더 건조해져요",
+    "습한 공기는 몸에 쌓인 전기를\n조금씩 흘려보내 줘요",
+    "건조하면 전기가 계속 쌓였다가\n문고리에 닿는 순간 한 번에 찌릿!"
+   ], "source": "참고: 맥길대 과학과사회실 · 알래스카대 지구물리연구소 · 노스이스턴대"},
+  {"type": "tips", "title": "이렇게 해 보세요", "items": [
+    ["실내", "가습기로 습도 올리기"],
+    ["문고리", "열쇠 같은 금속으로 먼저"],
+    ["옷", "합성섬유 대신 면 옷"]
+   ]},
+  {"type": "cta", "title": "맞히셨나요?", "o": "맞혔다", "x": "틀렸다", "line": "댓글로 O / X 남겨 주세요!", "sub": "찌릿한 친구에게 공유해 주세요", "next": "내일도 생활 퀴즈 하나!"}
+ ],
+ "reel": [
+  {"slide": 1, "say": "겨울에 정전기가 심한 건 날씨가 추워서다? O일까요, X일까요?"},
+  {"slide": 2, "say": "추워서 그렇다? 아니면 다른 이유가 있다?", "countdown": 3},
+  {"slide": 3, "say": "정답은 X! 범인은 추위보다 건조한 공기예요."},
+  {"slide": 4, "say": "습한 공기는 몸에 쌓인 전기를 흘려보내 주는데, 건조하면 쌓였다가 한 번에 찌릿해요."},
+  {"slide": 5, "say": "가습기로 습도를 올리고, 문고리는 열쇠 같은 금속으로 먼저 대 보세요."},
+  {"slide": 6, "say": "맞혔다면 O, 틀렸다면 X! 댓글로 남겨 주세요."}
+ ],
+ "caption": "문고리만 잡으면 찌릿! 겨울 정전기는 추워서 생길까요? ⚡ 정답과 줄이는 방법은 넘겨서 확인!\n\n맞히셨다면 O, 틀리셨다면 X — 댓글로 알려 주세요!",
+ "reel_caption": "겨울 정전기, 추워서 생길까? 🔊 3초 안에 맞혀 보세요!\n\n맞히셨다면 O, 틀리셨다면 X — 댓글로 알려 주세요!",
+ "hashtags": "#정전기 #겨울철꿀팁 #생활과학 #오엑스퀴즈",
+ "sources": [
+  "https://www.mcgill.ca/oss/article/environment-general-science/how-can-i-stop-getting-static-shocks",
+  "https://www.gi.alaska.edu/alaska-science-forum/electrical-season",
+  "https://news.northeastern.edu/2025/01/24/get-rid-of-static-tips/",
+  "https://www.mentalfloss.com/science/why-static-worse-cold"
+ ],
+ "verified": "2026-12-06 검색 확인(원문 사이트는 이 환경에서 막혀 검색 요약으로 확인): 정전기 횟수에 가장 큰 영향을 주는 것은 습도(McGill OSS). 차가운 공기는 수증기를 적게 담고, 난방은 수분을 더하지 않아 실내 상대습도가 낮아진다(McGill). 건조한 공기는 전기를 잘 못 흘려 몸에 쌓인 전하가 빠지지 못한다(알래스카대 지구물리연구소 Alaska Science Forum, 노스이스턴대 물리학 교수 인터뷰). 온도 자체보다 습도가 중요(Mental Floss). 가습기, 열쇠 같은 금속으로 먼저 대기, 합성섬유 옷이 정전기를 늘린다는 점은 여러 안내 글의 공통 권고. 숫자(습도·전압)는 카드에 쓰지 않았다."
+}
