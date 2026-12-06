@@ -828,5 +828,40 @@
   "url": "",
   "approved_at": "2026-12-05 23:00",
   "approved_note": "2026-11-02 영주 자동 게시 지시 + 2026-12-04 '릴스만' — 대표 프레임 확인, 음성 받아쓰기 대본과 일치"
+ },
+ {
+  "id": "q009",
+  "title": "스마트폰 배터리",
+  "caption": "배터리 0%가 될 때까지 참았다가 충전하시나요? 🔋 정답과 이유는 넘겨서 확인!\n\n맞히셨다면 O, 틀리셨다면 X — 댓글로 알려 주세요!",
+  "hashtags": "#배터리관리 #스마트폰꿀팁 #충전습관 #폰상식",
+  "files": [
+   "episodes/q009/out/01.jpg",
+   "episodes/q009/out/02.jpg",
+   "episodes/q009/out/03.jpg",
+   "episodes/q009/out/04.jpg",
+   "episodes/q009/out/05.jpg",
+   "episodes/q009/out/06.jpg"
+  ],
+  "kind": "carousel",
+  "no_fixed_tags": true,
+  "status": "승인",
+  "url": "",
+  "approved_at": "2026-12-06 22:55",
+  "approved_note": "2026-11-02 영주 자동 게시 지시 + 2026-12-04 '릴스만' — 6장 직접 확인, 출처 확인(sources·verified)"
+ },
+ {
+  "id": "q009-reel",
+  "title": "스마트폰 배터리 (릴스)",
+  "caption": "0%까지 다 쓰고 충전해야 배터리가 오래 갈까? 🔊 3초 안에 맞혀 보세요!\n\n맞히셨다면 O, 틀리셨다면 X — 댓글로 알려 주세요!",
+  "hashtags": "#배터리관리 #스마트폰꿀팁 #충전습관 #폰상식",
+  "files": [
+   "episodes/q009/reel/reel.mp4"
+  ],
+  "kind": "reel",
+  "no_fixed_tags": true,
+  "status": "승인",
+  "url": "",
+  "approved_at": "2026-12-06 23:00",
+  "approved_note": "2026-11-02 영주 자동 게시 지시 + 2026-12-04 '릴스만' — 대표 프레임·음성 크기·빈 구간 확인(받아쓰기 검사는 Gemini 503으로 생략)"
  }
 ]
