@@ -861,10 +861,12 @@
   ],
   "kind": "reel",
   "no_fixed_tags": true,
-  "status": "승인",
-  "url": "",
+  "status": "게시완료",
+  "url": "https://www.instagram.com/reel/DgtIGeHIIls/",
   "approved_at": "2026-12-06 23:00",
-  "approved_note": "2026-11-02 영주 자동 게시 지시 + 2026-12-04 '릴스만' — 대표 프레임·음성 크기·빈 구간 확인(받아쓰기 검사는 Gemini 503으로 생략)"
+  "approved_note": "2026-11-02 영주 자동 게시 지시 + 2026-12-04 '릴스만' — 대표 프레임·음성 크기·빈 구간 확인(받아쓰기 검사는 Gemini 503으로 생략)",
+  "posted_at": "2026-12-09 07:56",
+  "memo": "API 게시 2026-12-09 07:56 media_id 18083732993401181"
  },
  {
   "id": "q010",
