@@ -939,5 +939,40 @@
   "url": "",
   "approved_at": "2026-12-08 22:59",
   "approved_note": "2026-11-02 영주 자동 게시 지시 + 2026-12-04 '릴스만' — 대표 프레임 확인, 음성 받아쓰기 대본과 일치"
+ },
+ {
+  "id": "q012",
+  "title": "수도관 동파 예방",
+  "caption": "한파에 수도꼭지를 조금 틀어 두는 거, 효과 있을까요? 🚰 정답과 동파 예방법은 넘겨서 확인!\n\n맞히셨다면 O, 틀리셨다면 X — 댓글로 알려 주세요!",
+  "hashtags": "#동파예방 #한파대비 #겨울살림 #생활정보",
+  "files": [
+   "episodes/q012/out/01.jpg",
+   "episodes/q012/out/02.jpg",
+   "episodes/q012/out/03.jpg",
+   "episodes/q012/out/04.jpg",
+   "episodes/q012/out/05.jpg",
+   "episodes/q012/out/06.jpg"
+  ],
+  "kind": "carousel",
+  "no_fixed_tags": true,
+  "status": "승인",
+  "url": "",
+  "approved_at": "2026-12-09 22:56",
+  "approved_note": "2026-11-02 영주 자동 게시 지시 + 2026-12-04 '릴스만' — 6장 직접 확인, 출처 확인(sources·verified)"
+ },
+ {
+  "id": "q012-reel",
+  "title": "수도관 동파 예방 (릴스)",
+  "caption": "한파에 물 틀어 두기, 동파 예방일까 물 낭비일까? 🔊 3초 안에 맞혀 보세요!\n\n맞히셨다면 O, 틀리셨다면 X — 댓글로 알려 주세요!",
+  "hashtags": "#동파예방 #한파대비 #겨울살림 #생활정보",
+  "files": [
+   "episodes/q012/reel/reel.mp4"
+  ],
+  "kind": "reel",
+  "no_fixed_tags": true,
+  "status": "승인",
+  "url": "",
+  "approved_at": "2026-12-09 23:00",
+  "approved_note": "2026-11-02 영주 자동 게시 지시 + 2026-12-04 '릴스만' — 대표 프레임 확인, 음성 받아쓰기 대본과 일치"
  }
 ]
