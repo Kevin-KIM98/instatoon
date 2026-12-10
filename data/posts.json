@@ -976,5 +976,40 @@
   "url": "",
   "approved_at": "2026-12-09 23:00",
   "approved_note": "2026-11-02 영주 자동 게시 지시 + 2026-12-04 '릴스만' — 대표 프레임 확인, 음성 받아쓰기 대본과 일치"
+ },
+ {
+  "id": "q013",
+  "title": "금테 접시와 전자레인지",
+  "caption": "금테 두른 예쁜 접시, 전자레인지에 그대로 돌려도 될까요? 🍽️ 정답과 그릇 고르는 법은 넘겨서 확인!\n\n맞히셨다면 O, 틀리셨다면 X — 댓글로 알려 주세요!",
+  "hashtags": "#전자레인지 #그릇상식 #부엌꿀팁 #퀴즈한판",
+  "files": [
+   "episodes/q013/out/01.jpg",
+   "episodes/q013/out/02.jpg",
+   "episodes/q013/out/03.jpg",
+   "episodes/q013/out/04.jpg",
+   "episodes/q013/out/05.jpg",
+   "episodes/q013/out/06.jpg"
+  ],
+  "kind": "carousel",
+  "no_fixed_tags": true,
+  "status": "승인",
+  "url": "",
+  "approved_at": "2026-12-10 22:57",
+  "approved_note": "2026-11-02 영주 자동 게시 지시 — 6장 직접 확인(첫 장 줄바꿈 수정), 출처 확인(FDA·USDA·삼성·LG 검색 요약). 캐러셀은 중지 중이라 릴스 재료용"
+ },
+ {
+  "id": "q013-reel",
+  "title": "금테 접시와 전자레인지 (릴스)",
+  "caption": "금테 접시, 전자레인지에 돌려도 될까? 🔊 3초 안에 맞혀 보세요!\n\n맞히셨다면 O, 틀리셨다면 X — 댓글로 알려 주세요!",
+  "hashtags": "#전자레인지 #그릇상식 #부엌꿀팁 #퀴즈한판",
+  "files": [
+   "episodes/q013/reel/reel.mp4"
+  ],
+  "kind": "reel",
+  "no_fixed_tags": true,
+  "status": "승인",
+  "url": "",
+  "approved_at": "2026-12-10 23:00",
+  "approved_note": "2026-11-02 영주 자동 게시 지시 — 대표 프레임 4장·무음 구간(끝 여백만)·음량(-15.3dB)·받아쓰기 대본 일치 확인"
  }
 ]
