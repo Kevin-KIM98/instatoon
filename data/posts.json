@@ -972,10 +972,12 @@
   ],
   "kind": "reel",
   "no_fixed_tags": true,
-  "status": "승인",
-  "url": "",
+  "status": "게시완료",
+  "url": "https://www.instagram.com/reel/Dg02Yr6BpsA/",
   "approved_at": "2026-12-09 23:00",
-  "approved_note": "2026-11-02 영주 자동 게시 지시 + 2026-12-04 '릴스만' — 대표 프레임 확인, 음성 받아쓰기 대본과 일치"
+  "approved_note": "2026-11-02 영주 자동 게시 지시 + 2026-12-04 '릴스만' — 대표 프레임 확인, 음성 받아쓰기 대본과 일치",
+  "posted_at": "2026-12-12 07:55",
+  "memo": "API 게시 2026-12-12 07:55 media_id 17908343835362301"
  },
  {
   "id": "q013",
