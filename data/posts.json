@@ -1013,5 +1013,40 @@
   "url": "",
   "approved_at": "2026-12-10 23:00",
   "approved_note": "2026-11-02 영주 자동 게시 지시 — 대표 프레임 4장·무음 구간(끝 여백만)·음량(-15.3dB)·받아쓰기 대본 일치 확인"
+ },
+ {
+  "id": "q014",
+  "title": "기름에 붙은 불",
+  "caption": "프라이팬 기름에 불이 붙으면, 물부터 부어도 될까요? 🍳 정답과 대처법은 넘겨서 확인!\n\n맞히셨다면 O, 틀리셨다면 X — 댓글로 알려 주세요!",
+  "hashtags": "#주방안전 #화재예방 #기름화재 #안전상식",
+  "files": [
+   "episodes/q014/out/01.jpg",
+   "episodes/q014/out/02.jpg",
+   "episodes/q014/out/03.jpg",
+   "episodes/q014/out/04.jpg",
+   "episodes/q014/out/05.jpg",
+   "episodes/q014/out/06.jpg"
+  ],
+  "kind": "carousel",
+  "no_fixed_tags": true,
+  "status": "승인",
+  "url": "",
+  "approved_at": "2026-12-11 22:55",
+  "approved_note": "2026-11-02 영주 자동 게시 지시 — 6장 직접 확인, 출처 확인(경기도·광주 소방·케임브리지 소방서 등 검색 요약). 캐러셀은 중지 중이라 릴스 재료용"
+ },
+ {
+  "id": "q014-reel",
+  "title": "기름에 붙은 불 (릴스)",
+  "caption": "기름에 붙은 불, 물로 끄면 될까? 🔊 3초 안에 맞혀 보세요!\n\n맞히셨다면 O, 틀리셨다면 X — 댓글로 알려 주세요!",
+  "hashtags": "#주방안전 #화재예방 #기름화재 #안전상식",
+  "files": [
+   "episodes/q014/reel/reel.mp4"
+  ],
+  "kind": "reel",
+  "no_fixed_tags": true,
+  "status": "승인",
+  "url": "",
+  "approved_at": "2026-12-11 22:58",
+  "approved_note": "2026-11-02 영주 자동 게시 지시 — 대표 프레임 4장·1.2초 넘는 무음 없음·음량(-14.5dB)·받아쓰기 대본 일치 확인"
  }
 ]
