@@ -259,9 +259,44 @@ def check():
     print("24h 쿼터:", json.dumps(api("GET", f"{uid}/content_publishing_limit", tok, fields="quota_usage,config").get("data"), ensure_ascii=False))
 
 
+def stats(limit=40):
+    """우리 계정 최근 게시물의 실제 반응 숫자를 data/insights.json 에 적는다(소재 분석용).
+    인사이트 권한이 없으면 좋아요·댓글 수만 남긴다. 숫자는 API 가 준 값 그대로."""
+    tok, uid = env()
+    url2id = {x.get("url", "").rstrip("/"): x["id"] for x in items() if x.get("url")}
+    media = api("GET", f"{uid}/media", tok, limit=limit,
+                fields="id,media_type,media_product_type,permalink,timestamp,like_count,comments_count,caption").get("data", [])
+    metrics = ["views", "reach", "saved", "shares", "total_interactions"]
+    out, note = [], ""
+    for m in media:
+        row = {"ledger_id": url2id.get((m.get("permalink") or "").rstrip("/"), ""), "permalink": m.get("permalink"),
+               "type": m.get("media_product_type") or m.get("media_type"), "timestamp": m.get("timestamp"),
+               "likes": m.get("like_count"), "comments": m.get("comments_count"),
+               "caption_head": (m.get("caption") or "").split("\n")[0][:60]}
+        try:
+            r = api("GET", f"{m['id']}/insights", tok, _raise=True, metric=",".join(metrics))
+            for d in r.get("data", []):
+                v = d.get("values") or [{}]
+                row[d["name"]] = v[0].get("value", d.get("total_value", {}).get("value"))
+        except ApiError:
+            for k in metrics:  # 한꺼번에 안 되면 하나씩(지원 안 하는 지표는 건너뜀)
+                try:
+                    r = api("GET", f"{m['id']}/insights", tok, _raise=True, metric=k)
+                    for d in r.get("data", []):
+                        v = d.get("values") or [{}]
+                        row[d["name"]] = v[0].get("value", d.get("total_value", {}).get("value"))
+                except ApiError as ex:
+                    note = note or str(ex)[:200]
+        out.append(row)
+    f = ROOT / "data" / "insights.json"
+    f.write_text(json.dumps({"fetched_at": time.strftime("%Y-%m-%d %H:%M"), "note": note, "media": out},
+                            ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    print(f"{f.relative_to(ROOT)}: {len(out)}개" + (f" (인사이트 일부 없음: {note})" if note else ""))
+
+
 if __name__ == "__main__":
     ap = argparse.ArgumentParser(); sp = ap.add_subparsers(dest="c", required=True)
-    sp.add_parser("check")
+    sp.add_parser("check"); sp.add_parser("stats")
     nx = sp.add_parser("next"); nx.add_argument("--kind", default=None); nx.add_argument("--min-gap-hours", type=float, default=0)
     ap_ = sp.add_parser("approve"); ap_.add_argument("id"); ap_.add_argument("--note", default="")
     s = sp.add_parser("stage"); s.add_argument("id"); s.add_argument("--ratio", default=CFG.get("default_ratio", "4:5"))
@@ -269,6 +304,6 @@ if __name__ == "__main__":
     p = sp.add_parser("post"); p.add_argument("id"); p.add_argument("--kind", default="auto"); p.add_argument("--yes", action="store_true")
     u = sp.add_parser("unstage"); u.add_argument("id"); u.add_argument("--yes", action="store_true")
     a = ap.parse_args()
-    {"check": check, "next": lambda: next_id(a.kind, a.min_gap_hours), "approve": lambda: approve(a.id, a.note),
+    {"check": check, "stats": stats, "next": lambda: next_id(a.kind, a.min_gap_hours), "approve": lambda: approve(a.id, a.note),
      "stage": lambda: stage(a.id, None if a.ratio == "none" else a.ratio), "wait": lambda: wait(a.id),
      "post": lambda: post(a.id, a.kind, a.yes), "unstage": lambda: unstage(a.id, a.yes)}[a.c]()
