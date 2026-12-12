@@ -54,6 +54,13 @@ jobs:
             fi
             # 반응 숫자만 새로 받기(tools/ig_queue/stats.json 푸시) — 실제 수집은 아래에서 매번 한 번 한다
             if [ "$ID" = "stats" ]; then rm -f $Q/stats.json; continue; fi
+            # 댓글만 새로 받기(tools/ig_queue/comments.json 푸시) — 실제 수집은 아래에서 매번 한 번 한다
+            if [ "$ID" = "comments" ]; then rm -f $Q/comments.json; continue; fi
+            # 댓글 답글 달기(Claude 가 쓴 tools/ig_queue/replies.json) — 결과 한 줄을 _log.md 에
+            if [ "$ID" = "replies" ]; then
+              python3 tools/ig_publish.py reply $Q/replies.json > /tmp/rep 2>&1 || failed=1
+              cat /tmp/rep; tail -1 /tmp/rep >> $Q/_log.md; rm -f $Q/replies.json; continue
+            fi
             R=$(python3 -c "import json;print(json.load(open('$Q/$ID.json')).get('ratio','4:5'))" 2>/dev/null || echo 4:5)
             K=$(python3 -c "import json;print(json.load(open('$Q/$ID.json')).get('kind','auto'))" 2>/dev/null || echo auto)
             if [ "$K" = "carousel" ] && [ -f "$Q/CAROUSEL_PAUSED" ]; then echo "$ID: 캐러셀 일시 중지(CAROUSEL_PAUSED) — 건너뜀"; continue; fi
@@ -70,5 +77,7 @@ jobs:
           done 3< /tmp/ids
           # 우리 계정 최근 게시물의 실제 반응 숫자(data/insights.json) — 소재 분석용. 실패해도 게시 결과에는 영향 없음
           python3 tools/ig_publish.py stats || echo "stats 실패(무시)"
+          # 새 댓글을 data/comments.json 에 '대기'로 적는다(답글은 Claude 가 replies.json 으로). 실패해도 무시
+          python3 tools/ig_publish.py comments || echo "comments 실패(무시)"
           git add -A; git commit -q -m "ig: publish $(tr '\n' ' ' < /tmp/ids)" || true; push
           exit $failed

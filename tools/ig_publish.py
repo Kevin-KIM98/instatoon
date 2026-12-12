@@ -9,6 +9,10 @@
   wait <id>                     공개 URL 이 열릴 때까지 대기(최대 20분)
   post <id> [--kind auto] [--yes]   게시 → 대장에 done_status + 링크 기록
   unstage <id> [--yes]          게시 끝난 공개 파일 삭제
+  stats / report                반응 숫자 수집(data/insights.json) / 올린 릴스 관리표
+  comments                      새 댓글을 data/comments.json 에 '대기'로 적기(게시 실행마다 자동)
+  pending                       답글 대기 댓글 보기(편 제목·정답 함께)
+  reply <file>                  tools/ig_queue/replies.json 의 답글 달기(게시 실행이 처리)
 
 설정: tools/ig_config.json  /  비밀: 환경변수 IG_ACCESS_TOKEN·IG_USER_ID 또는 tools/.ig_env(.gitignore)
 """
@@ -347,9 +351,139 @@ def report(last=10):
     d1f.write_text(json.dumps(day1, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
 
 
+# ── 댓글 자동 답변(2026-12-12 영주 '댓글 자동 답변 붙여주세요') ─────────────────────────
+# 토큰은 GitHub Secrets 에만 있으므로 흐름은 셋으로 나뉜다.
+#   1) 게시 실행(Actions)이 끝날 때마다 `comments` 가 새 댓글을 data/comments.json 에 '대기'로 적는다.
+#   2) Claude 가 `pending` 으로 대기 댓글을 보고 답글을 써서 tools/ig_queue/replies.json 을 푸시한다.
+#   3) 게시 실행이 `reply` 로 답글을 달고 상태를 '답함'으로 바꾼다.
+# 저장소가 공개라서 댓글 단 사람의 아이디는 저장하지 않고, 댓글 내용은 처리(답함·건너뜀)하면 지운다.
+CMT = ROOT / "data" / "comments.json"
+REPLY_MAX = 20          # 한 번에 다는 답글 수 상한(스팸 차단 2207051 예방)
+REPLY_GAP = 8           # 답글 사이 간격(초)
+
+
+def _ts(s):
+    import calendar
+    return calendar.timegm(time.strptime(s[:19], "%Y-%m-%dT%H:%M:%S"))
+
+
+def _cload():
+    return json.loads(CMT.read_text(encoding="utf-8")) if CMT.exists() else {"items": {}}
+
+
+def _csave(st):
+    st["fetched_at"] = time.strftime("%Y-%m-%d %H:%M")
+    CMT.write_text(json.dumps(st, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+
+
+def comments(days=30, stale_days=7):
+    """최근 게시물의 댓글을 받아 새 댓글을 '대기'로 적는다. 우리 계정 댓글은 빼고,
+    우리가 이미 답한 댓글(앱에서 직접 단 답글 포함)은 '답함', 처음 볼 때 7일이 지난 댓글은 '건너뜀'."""
+    tok, uid = env()
+    st = _cload(); its = st.setdefault("items", {})
+    me = api("GET", uid, tok, fields="username").get("username", "")
+    url2id = {x.get("url", "").rstrip("/"): x["id"] for x in items() if x.get("url")}
+    media = api("GET", f"{uid}/media", tok, limit=30, fields="id,permalink,timestamp,comments_count").get("data", [])
+    now, note, new = time.time(), "", 0
+    for m in media:
+        if now - _ts(m["timestamp"]) > days * 86400 or not m.get("comments_count"):
+            continue
+        try:
+            cs = api("GET", f"{m['id']}/comments", tok, _raise=True, limit=50,
+                     fields="id,text,username,timestamp,replies{id,text,username,timestamp}").get("data", [])
+        except ApiError as ex:
+            note = note or str(ex)[:200]; continue
+        lid = url2id.get((m.get("permalink") or "").rstrip("/"), "")
+        for c in cs:
+            msgs = [c] + sorted((c.get("replies") or {}).get("data", []), key=lambda x: _ts(x["timestamp"]))
+            last_me = max((_ts(x["timestamp"]) for x in msgs if x.get("username") == me), default=0)
+            for x in msgs:
+                if x.get("username") == me:
+                    continue
+                t, cur = _ts(x["timestamp"]), its.get(x["id"])
+                if cur:
+                    if cur["status"] == "대기" and last_me > t:   # 그사이 앱에서 직접 답했다
+                        cur.update(status="답함", text="", reason="앱에서 직접 답함")
+                    continue
+                row = {"ledger_id": lid, "permalink": m.get("permalink"), "thread": c["id"], "in_thread": x is not c,
+                       "timestamp": x["timestamp"], "text": (x.get("text") or "")[:300], "status": "대기"}
+                if last_me > t:
+                    row.update(status="답함", text="", reason="이미 답글 있음")
+                elif now - t > stale_days * 86400:
+                    row.update(status="건너뜀", text="", reason=f"{stale_days}일 지난 댓글")
+                else:
+                    new += 1
+                its[x["id"]] = row
+    st["note"] = note
+    _csave(st)
+    wait_n = sum(1 for v in its.values() if v["status"] == "대기")
+    print(f"댓글: 새 댓글 {new}개, 답글 대기 {wait_n}개" + (f" (일부 못 읽음: {note[:120]})" if note else ""))
+
+
+def pending():
+    """답글 대기 댓글을 편 제목·정답과 함께 보여 준다(답글을 쓸 때 근거로 쓴다)."""
+    st = _cload()
+    led = {x["id"]: x for x in items()}
+    rows = [(k, v) for k, v in st.get("items", {}).items() if v["status"] == "대기"]
+    print(f"수집 {st.get('fetched_at', '-')} · 대기 {len(rows)}개" + (f" · 주의: {st['note'][:100]}" if st.get("note") else ""))
+    for k, v in sorted(rows, key=lambda kv: kv[1]["timestamp"]):
+        lid = v.get("ledger_id", ""); ep = lid.replace("-reel", "")
+        ans = ""
+        f = ROOT / "episodes" / ep / "episode.json"
+        if f.exists():
+            e = json.loads(f.read_text(encoding="utf-8"))
+            a_ = next((x for x in e.get("slides", []) if x.get("type") == "answer"), {})
+            ans = (a_.get("ans", "") + " " + a_.get("line", "").replace("\n", " ")).strip()
+        title = (led.get(lid) or {}).get("title", "")
+        print(f"- {k} · {lid or '(대장 밖)'} {title[:20]} · 정답 {ans or '-'}{' · 답글 안의 댓글' if v.get('in_thread') else ''}\n    {v['text']}")
+
+
+def reply(path, limit=REPLY_MAX):
+    """tools/ig_queue/replies.json 을 읽어 답글을 단다.
+    형식: {"replies": [{"comment_id": "...", "message": "..."}], "skip": [{"comment_id": "...", "reason": "..."}]}
+    '대기' 상태인 댓글에만 단다(두 번 달지 않는다). 링크·해시태그·@ 언급·300자 초과·같은 문장 반복은 막는다.
+    2207051(행동 차단)이 나오면 그날 남은 답글은 멈춘다."""
+    tok, _ = env()
+    st = _cload(); its = st.setdefault("items", {})
+    q = json.loads(Path(path).read_text(encoding="utf-8"))
+    used = {v.get("reply") for v in its.values() if v.get("reply")}
+    ok = bad = skipped = 0; stopped = ""
+    for r in q.get("replies", []):
+        cid, msg = str(r.get("comment_id", "")), (r.get("message") or "").strip()
+        it = its.get(cid)
+        if not it or it["status"] != "대기":
+            print(f"{cid}: 대기 상태가 아님 — 건너뜀"); bad += 1; continue
+        why = ("빈 답글" if not msg else "300자 초과" if len(msg) > 300 else
+               "링크 금지" if any(w in msg.lower() for w in ("http", "www.", ".com", ".kr")) else
+               "해시태그·언급 금지" if ("#" in msg or "@" in msg) else "같은 문장 반복" if msg in used else "")
+        if why:
+            print(f"{cid}: {why} — 달지 않음"); bad += 1; continue
+        if ok >= limit:
+            print(f"한 번에 {limit}개까지 — 나머지는 다음 실행"); break
+        try:
+            res = api("POST", f"{it['thread']}/replies", tok, _raise=True, message=msg)
+        except ApiError as ex:
+            e = str(ex)
+            if "2207051" in e:
+                stopped = "2207051 행동 차단 — 남은 답글 멈춤"; it["error"] = "2207051"; break
+            it.update(status="오류", reason=e[:160]); bad += 1; continue
+        it.update(status="답함", reply=msg, reply_id=res.get("id"), replied_at=time.strftime("%Y-%m-%d %H:%M"), text="")
+        it.pop("error", None); used.add(msg); ok += 1
+        time.sleep(REPLY_GAP)
+    for s_ in q.get("skip", []):
+        it = its.get(str(s_.get("comment_id", "")))
+        if it and it["status"] == "대기":
+            it.update(status=s_.get("status", "건너뜀"), reason=(s_.get("reason") or "")[:80], text=""); skipped += 1
+    _csave(st)
+    print(f"- {time.strftime('%Y-%m-%d %H:%M')} · 댓글 답글 {ok}개 · 건너뜀 {skipped}개 · 못 단 것 {bad}개" + (f" · {stopped}" if stopped else ""))
+    if stopped:
+        sys.exit(1)
+
+
 if __name__ == "__main__":
     ap = argparse.ArgumentParser(); sp = ap.add_subparsers(dest="c", required=True)
-    sp.add_parser("check"); sp.add_parser("stats"); sp.add_parser("report")
+    sp.add_parser("check"); sp.add_parser("stats"); sp.add_parser("report"); sp.add_parser("comments"); sp.add_parser("pending")
+    rp = sp.add_parser("reply"); rp.add_argument("file")
     nx = sp.add_parser("next"); nx.add_argument("--kind", default=None); nx.add_argument("--min-gap-hours", type=float, default=0)
     ap_ = sp.add_parser("approve"); ap_.add_argument("id"); ap_.add_argument("--note", default="")
     s = sp.add_parser("stage"); s.add_argument("id"); s.add_argument("--ratio", default=CFG.get("default_ratio", "4:5"))
@@ -357,6 +491,6 @@ if __name__ == "__main__":
     p = sp.add_parser("post"); p.add_argument("id"); p.add_argument("--kind", default="auto"); p.add_argument("--yes", action="store_true")
     u = sp.add_parser("unstage"); u.add_argument("id"); u.add_argument("--yes", action="store_true")
     a = ap.parse_args()
-    {"check": check, "stats": stats, "report": report, "next": lambda: next_id(a.kind, a.min_gap_hours), "approve": lambda: approve(a.id, a.note),
+    {"check": check, "stats": stats, "report": report, "comments": comments, "pending": pending, "reply": lambda: reply(a.file), "next": lambda: next_id(a.kind, a.min_gap_hours), "approve": lambda: approve(a.id, a.note),
      "stage": lambda: stage(a.id, None if a.ratio == "none" else a.ratio), "wait": lambda: wait(a.id),
      "post": lambda: post(a.id, a.kind, a.yes), "unstage": lambda: unstage(a.id, a.yes)}[a.c]()
