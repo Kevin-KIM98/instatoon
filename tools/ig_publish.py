@@ -385,8 +385,9 @@ def comments(days=30, stale_days=7):
     url2id = {x.get("url", "").rstrip("/"): x["id"] for x in items() if x.get("url")}
     media = api("GET", f"{uid}/media", tok, limit=30, fields="id,permalink,timestamp,comments_count").get("data", [])
     now, note, new = time.time(), "", 0
-    for m in media:
-        if now - _ts(m["timestamp"]) > days * 86400 or not m.get("comments_count"):
+    for i, m in enumerate(media):
+        # 댓글이 없는 게시물은 건너뛰되, 가장 최근 1개는 늘 읽어 본다(권한이 빠졌으면 note 에 바로 남도록)
+        if now - _ts(m["timestamp"]) > days * 86400 or (not m.get("comments_count") and i > 0):
             continue
         try:
             cs = api("GET", f"{m['id']}/comments", tok, _raise=True, limit=50,
