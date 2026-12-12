@@ -313,9 +313,43 @@ def stats(limit=40):
     print(f"{f.relative_to(ROOT)}: {len(out)}개" + (f" (인사이트 일부 없음: {note})" if note else ""))
 
 
+def report(last=10):
+    """올린 릴스 관리표: data/insights.json(게시 때마다 새로 받는 실제 숫자)을 읽어 최근 릴스의 성적을 보여 주고,
+    올린 지 20~48시간 된 릴스의 '하루 성적'을 data/reel_day1.json 에 한 번만 적는다(이후 비교 기준).
+    표시: 노출 없음(하루가 지났는데 조회 30 미만) / 잘됨(다른 편 중간값의 2배 이상)."""
+    import calendar
+    f = ROOT / "data" / "insights.json"
+    if not f.exists():
+        sys.exit("data/insights.json 없음 — 게시 실행이 한 번 돌아야 생긴다")
+    d = json.loads(f.read_text(encoding="utf-8"))
+    # fetched_at 은 한국 시간으로 적힌다 → UTC 초로 바꾼다(실행 환경 시간대와 무관하게)
+    now = calendar.timegm(time.strptime(d["fetched_at"], "%Y-%m-%d %H:%M")) - 9 * 3600
+    titles = {x["id"]: x.get("title", "") for x in items()}
+    reels = [m for m in d["media"] if m.get("type") == "REELS" and m.get("ledger_id")]
+    for m in reels:
+        m["age_h"] = (now - calendar.timegm(time.strptime(m["timestamp"][:19], "%Y-%m-%dT%H:%M:%S"))) / 3600
+    done = [m.get("views") or 0 for m in reels if m["age_h"] >= 20]
+    shown = sorted(v for v in done if v >= 30)
+    med = shown[len(shown) // 2] if shown else 0
+    d1f = ROOT / "data" / "reel_day1.json"
+    day1 = json.loads(d1f.read_text(encoding="utf-8")) if d1f.exists() else {}
+    print(f"수집 {d['fetched_at']} · 하루 지난 릴스 조회수 중간값 {med}" + (f" · 주의: {d['note'][:80]}" if d.get("note") else ""))
+    for m in reels[:last]:
+        v = m.get("views") or 0
+        flag = "올린 직후" if m["age_h"] < 20 else ("노출 없음" if v < 30 else ("잘됨" if med and v >= 2 * med else ""))
+        avg = (m.get("ig_reels_avg_watch_time") or 0) / 1000
+        print(f"{m['ledger_id']:<10} {titles.get(m['ledger_id'], '')[:16]:<16} {m['age_h']:6.0f}시간 조회 {v:>4} 도달 {m.get('reach') or 0:>4} "
+              f"평균 {avg:4.1f}초 저장 {m.get('saved') or 0} 공유 {m.get('shares') or 0} 좋아요 {m.get('likes') or 0} 댓글 {m.get('comments') or 0}  {flag}")
+        if 20 <= m["age_h"] <= 48 and m["ledger_id"] not in day1:
+            day1[m["ledger_id"]] = {"measured_at": d["fetched_at"], "age_h": round(m["age_h"]), "views": v, "reach": m.get("reach") or 0,
+                                    "avg_watch_s": round(avg, 1), "saved": m.get("saved") or 0, "shares": m.get("shares") or 0,
+                                    "likes": m.get("likes") or 0, "comments": m.get("comments") or 0, "flag": flag}
+    d1f.write_text(json.dumps(day1, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+
+
 if __name__ == "__main__":
     ap = argparse.ArgumentParser(); sp = ap.add_subparsers(dest="c", required=True)
-    sp.add_parser("check"); sp.add_parser("stats")
+    sp.add_parser("check"); sp.add_parser("stats"); sp.add_parser("report")
     nx = sp.add_parser("next"); nx.add_argument("--kind", default=None); nx.add_argument("--min-gap-hours", type=float, default=0)
     ap_ = sp.add_parser("approve"); ap_.add_argument("id"); ap_.add_argument("--note", default="")
     s = sp.add_parser("stage"); s.add_argument("id"); s.add_argument("--ratio", default=CFG.get("default_ratio", "4:5"))
@@ -323,6 +357,6 @@ if __name__ == "__main__":
     p = sp.add_parser("post"); p.add_argument("id"); p.add_argument("--kind", default="auto"); p.add_argument("--yes", action="store_true")
     u = sp.add_parser("unstage"); u.add_argument("id"); u.add_argument("--yes", action="store_true")
     a = ap.parse_args()
-    {"check": check, "stats": stats, "next": lambda: next_id(a.kind, a.min_gap_hours), "approve": lambda: approve(a.id, a.note),
+    {"check": check, "stats": stats, "report": report, "next": lambda: next_id(a.kind, a.min_gap_hours), "approve": lambda: approve(a.id, a.note),
      "stage": lambda: stage(a.id, None if a.ratio == "none" else a.ratio), "wait": lambda: wait(a.id),
      "post": lambda: post(a.id, a.kind, a.yes), "unstage": lambda: unstage(a.id, a.yes)}[a.c]()

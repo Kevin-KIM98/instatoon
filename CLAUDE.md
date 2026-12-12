@@ -30,7 +30,7 @@
 ## 폴더
 - `characters/` — 캐릭터 설정과 시트(그림용 시트 프롬프트 `sheet_prompts.md`). 모든 컷 프롬프트는 여기 시트를 참조한다.
 - `content/ideas.md` — 소재 목록.
-- `content/quiz_ideas.md` — 생활 퀴즈 소재 후보. `content/viral_analysis.md` — 인기 릴스 분석 기록(소재 고르는 기준). `data/insights.json` — 우리 계정 게시물의 실제 반응 숫자(`python3 tools/ig_publish.py stats`, 게시 때마다 자동 갱신. 조회수·저장·공유는 토큰에 인사이트 권한이 있어야 읽힌다).
+- `content/quiz_ideas.md` — 생활 퀴즈 소재 후보. `content/viral_analysis.md` — 인기 릴스 분석 기록(소재 고르는 기준). `data/reel_day1.json` — 릴스별 하루 성적 기록(`ig_publish.py report`). `data/insights.json` — 우리 계정 게시물의 실제 반응 숫자(`python3 tools/ig_publish.py stats`, 게시 때마다 자동 갱신. 조회수·저장·공유는 토큰에 인사이트 권한이 있어야 읽힌다).
 - `episodes/<id>/episode.json` — 한 편의 대본(컷별 이미지 프롬프트·대사·캡션). 형식은 `episodes/_template.json`.
 - `episodes/<id>/raw/` — 생성된 원본 컷 이미지(`01.png` …).
 - `episodes/<id>/out/` — 말풍선 합성 결과(게시용 4:5 JPG).
@@ -55,6 +55,7 @@
 2. 캐러셀: **중지(2026-12-04 영주 '릴스만')** — `CAROUSEL_PAUSED` 가 있어 `next --kind carousel` 은 빈 값이고 건너뛴다. 영주가 다시 켜면: `next --kind carousel --min-gap-hours 12` 로 나온 편의 `tools/ig_queue/<id>.json`(`{"id","kind":"carousel","ratio":"4:5"}`)을 main 에 푸시 → 바로 게시된다.
 3. 릴스: 대장에 `검토대기`인 퀴즈 릴스(다시 만드는 중 — 메모 참고)가 있으면 먼저 `python3 tools/quiz_reel.py <id>` 로 마저 만들고 확인·승인한다. `next --kind reel` 로 승인된 릴스가 있으면 `tools/ig_queue/<id>.json`(`{"id","kind":"reel","ratio":"none"}`)을 푸시. 없으면 릴스가 없는 가장 앞 퀴즈 편을 `python3 tools/quiz_reel.py <id>` 로 만들고(대표 프레임·음성 확인) 승인 후 푸시. TTS 한도에 걸리면 그날 릴스는 건너뛰고 다음 날 이어서 만든다(만든 음성은 남는다). 한도가 남으면 다음 편 음성을 `--voices` 로 미리 만든다.
 4. `_log.md` 에 링크가 찍혔는지 확인(실패하면 `<id>.error.txt`). 2207051 은 한 번만 다시 시도하고, 계속 막히면 그날은 멈추고 보고한다.
+   **올린 릴스 관리(2026-12-12 영주 '앞으로 게시되는 릴스부터 관리를 해주세요')**: 게시 실행이 끝나 main 을 받은 뒤 `python3 tools/ig_publish.py report` 를 돌린다 — 최근 릴스의 조회·도달·평균 시청 시간·저장·공유 표가 나오고, 올린 지 하루 된 릴스의 성적이 `data/reel_day1.json` 에 한 번 적힌다(커밋·푸시). 어제 올린 릴스의 하루 성적을 그날 보고에 한 줄로 넣는다. **`노출 없음`(하루가 지났는데 조회 30 미만)** 이 나오면 그날 바로 영주에게 알리고(어느 편인지, 숫자, 앱에서 볼 곳: 계정 상태·그 릴스 인사이트) `content/viral_analysis.md` 에 날짜·소재·길이를 적는다. 같은 릴스를 다시 올리거나 내용을 바꿔 다시 올리지 않는다(영주가 정한다). 이틀 연속 `노출 없음` 이면 그날 새 게시를 멈추고 영주에게 묻는다. `잘됨`(중간값의 2배 이상)이 나오면 그 소재 유형을 다음 분석 때 후보에 더 넣는다. 2026-12-12 이전에 올린 편(q001·q007·q010 노출 없음)은 더 조사하지 않는다.
 5. **릴스를 아직 안 만든 퀴즈 편이 1편 이하로 남으면**(캐러셀은 중지 — 릴스 재료가 떨어지지 않게. 카드뉴스 디자인이 릴스 화면이 되므로 cardnews 는 계속 만든다) 다음 편을 만든다: `content/quiz_ideas.md` 에서 소재 → 출처로 사실 확인(법령은 law.go.kr 원문) → `episodes/qNNN/episode.json`(sources·verified 기록, 해시태그는 편마다 다른 조합) → `python3 tools/cardnews.py qNNN` → 6장을 직접 보고 글자 넘침·줄바꿈 확인 → 자동 게시 지시에 따라 승인. 확인이 안 되는 소재는 건너뛴다.
 6. **인기 릴스 분석 → 소재 자동 추가(2026-12-12 영주 '인스타그램 바이럴 분석 후 소재를 자동으로 생성 후 게시')**: 매주 일요일 아침 실행 때, 또는 `content/quiz_ideas.md` 의 남은 후보가 4개 이하일 때 한다. (1) `data/insights.json`(게시할 때마다 자동으로 새로 받는 우리 계정 실제 숫자)을 읽어 반응이 좋았던 소재를 본다. (2) 웹 검색 2~3번으로 요즘 인기 릴스·제철 생활 소재 경향을 본다(인스타그램을 직접 볼 수는 없다 — 본 것과 못 본 것을 구분해 적는다). (3) `content/viral_analysis.md` 맨 위에 날짜 칸을 덧붙인다. (4) 그 기준으로 새 후보 7개 이상을 `quiz_ideas.md` 에 우선순위 순으로 추가한다(확인할 공식 출처를 같이 적는다). 숫자는 읽은 값만 쓰고 지어내지 않는다. 5번에서 소재를 고를 때는 가장 최근 후보 묶음의 위에서부터 고른다.
 7. 영주에게 짧게 보고: 올라간 링크, 남은 승인 편 수, 문제가 있었으면 그 내용(분석을 한 날은 새로 넣은 소재 수도).
