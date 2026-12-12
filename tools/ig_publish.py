@@ -278,6 +278,27 @@ def stats(limit=40):
                "type": m.get("media_product_type") or m.get("media_type"), "timestamp": m.get("timestamp"),
                "likes": m.get("like_count"), "comments": m.get("comments_count"),
                "caption_head": (m.get("caption") or "").split("\n")[0][:60]}
+        # 진단용: 피드 공유 여부·영상 주소가 내려오는지(저작권 표시가 붙으면 media_url 이 빠진다)·광고 가능 여부
+        for fields in ("is_shared_to_feed,is_comment_enabled,media_url,thumbnail_url,boost_eligibility_info",
+                       "is_shared_to_feed,is_comment_enabled,media_url,thumbnail_url"):
+            try:
+                x = api("GET", m["id"], tok, _raise=True, fields=fields)
+                row["shared_to_feed"] = x.get("is_shared_to_feed"); row["comment_enabled"] = x.get("is_comment_enabled")
+                row["has_media_url"] = bool(x.get("media_url")); row["has_thumbnail"] = bool(x.get("thumbnail_url"))
+                if "boost_eligibility_info" in x:
+                    row["boost"] = x["boost_eligibility_info"]
+                break
+            except ApiError as ex:
+                note = note or str(ex)[:200]
+        if row["type"] == "REELS":   # 릴스 전용: 평균 시청 시간·총 시청 시간(ms)
+            for k in ("ig_reels_avg_watch_time", "ig_reels_video_view_total_time"):
+                try:
+                    r = api("GET", f"{m['id']}/insights", tok, _raise=True, metric=k)
+                    for d in r.get("data", []):
+                        v = d.get("values") or [{}]
+                        row[d["name"]] = v[0].get("value", d.get("total_value", {}).get("value"))
+                except ApiError as ex:
+                    note = note or str(ex)[:200]
         try:
             r = api("GET", f"{m['id']}/insights", tok, _raise=True, metric=",".join(metrics))
             for d in r.get("data", []):
