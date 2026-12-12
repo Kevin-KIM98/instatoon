@@ -5,11 +5,15 @@
   python3 tools/quiz_reel.py <id>            음성(없으면 생성) + 프레임 + 렌더 → episodes/<id>/reel/reel.mp4, 대장 <id>-reel '검토대기'
   python3 tools/quiz_reel.py <id> --voices   음성만 만들기
 
-- reel 항목: {"slide": 장 번호, "say": 읽을 문장, "countdown": 3(선택 — 그 장 뒤에 3·2·1 카운트다운과 삐 소리)}
+- reel 항목: {"slide": 장 번호, "say": 읽을 문장, "countdown": 3(선택 — 그 장 뒤에 3·2·1 카운트다운과 삐 소리),
+             "shared": true(선택 — 매 편 똑같은 문장. 음성을 tools/voice_shared/ 에 두고 다시 쓴다)}
+- 길이: **25초 안팎**(2026-12-12 영주 결정). 다섯 문장으로 쓴다 — ①질문(1장, countdown 3) ②정답(3장) ③이유 한 문장(4장)
+  ④이렇게 하세요 한 문장(5장) ⑤댓글 안내(6장, shared). 한 문장은 20자 안팎(읽는 데 4초쯤), 28초를 넘으면 경고가 나온다.
+- 음성 파일은 문장과 함께 voice/voices.json 에 적어 두고, 문장이 바뀌면 그 줄만 다시 만든다.
 - 목소리: 진행자 한 명(Gemini TTS Kore, 밝은 퀴즈 진행자 말투). 무료 등급 한도는 make_reel.py 와 같다.
 - 배경 음악은 넣지 않는다(저작권). 효과음은 ffmpeg 로 만든 삐 소리만.
 """
-import argparse, json, sys, tempfile
+import argparse, hashlib, json, shutil, sys, tempfile
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -19,22 +23,39 @@ import cardnews                               # noqa: E402
 
 VOICE, PITCH = "Kore", 1.0
 STYLE = "Say in Korean in a bright, friendly, upbeat quiz show host voice, clear pronunciation"
-FPS, PAD, MIN_SEG = 30, 0.45, 2.0
+FPS, PAD, MIN_SEG = 30, 0.3, 2.0
+CD_STEP = 0.7            # 카운트다운 숫자 하나가 떠 있는 시간(초)
+TARGET, WARN = 25, 28    # 목표 길이·경고 길이(초)
+SHARED = ROOT / "tools" / "voice_shared"
 
 
 def make_voices(ep, d, force=False):
     d.mkdir(parents=True, exist_ok=True)
+    idx = d / "voices.json"
+    said = json.loads(idx.read_text()) if idx.exists() else {}
     for k, r in enumerate(ep["reel"], 1):
         mp3 = d / f"r{k:02d}.mp3"
-        if mp3.exists() and not force:
-            continue
+        # 문장이 그대로면 다시 만들지 않는다(기록이 없는 예전 파일은 맞는 것으로 보고 기록만 남긴다)
+        if mp3.exists() and not force and said.get(mp3.name, r["say"]) == r["say"]:
+            said[mp3.name] = r["say"]; idx.write_text(json.dumps(said, ensure_ascii=False, indent=1) + "\n"); continue
+        shared = SHARED / (hashlib.sha1(f"{VOICE}|{STYLE}|{r['say']}".encode()).hexdigest()[:12] + ".mp3")
+        if r.get("shared") and shared.exists() and not force:
+            shutil.copy(shared, mp3); said[mp3.name] = r["say"]
+            idx.write_text(json.dumps(said, ensure_ascii=False, indent=1) + "\n")
+            print(f"  {mp3.name} {seconds(mp3):.2f}s  (공용 음성) {r['say']}"); continue
         with tempfile.NamedTemporaryFile(suffix=".pcm") as f:
             f.write(synth(r["say"], VOICE, STYLE)); f.flush()
             af = ("silenceremove=start_periods=1:start_threshold=-45dB,areverse,"
                   "silenceremove=start_periods=1:start_threshold=-45dB,areverse")
             run(["ffmpeg", "-y", "-loglevel", "error", "-f", "s16le", "-ar", "24000", "-ac", "1", "-i", f.name,
                  "-af", af, "-ar", "48000", "-b:a", "160k", str(mp3)])
+        said[mp3.name] = r["say"]; idx.write_text(json.dumps(said, ensure_ascii=False, indent=1) + "\n")
+        if r.get("shared"):
+            SHARED.mkdir(parents=True, exist_ok=True); shutil.copy(mp3, shared)
         print(f"  {mp3.name} {seconds(mp3):.2f}s  {r['say']}")
+    for f in d.glob("r*.mp3"):      # 문장 수가 줄었으면 남은 예전 파일을 지운다
+        if int(f.stem[1:]) > len(ep["reel"]):
+            f.unlink(); said.pop(f.name, None); idx.write_text(json.dumps(said, ensure_ascii=False, indent=1) + "\n")
 
 
 def render(ep, eid):
@@ -59,7 +80,7 @@ def render(ep, eid):
         segs.append((fr[f"s{r['slide']:02d}"], dur, True)); voices.append((mp3, t + 0.2)); t += dur
         if r.get("countdown"):
             for c in range(r["countdown"], 0, -1):
-                segs.append((fr[f"s{r['slide']:02d}_cd{c}"], 1.0, False)); beeps.append((t, 880, 0.12)); t += 1.0
+                segs.append((fr[f"s{r['slide']:02d}_cd{c}"], CD_STEP, False)); beeps.append((t, 880, 0.12)); t += CD_STEP
 
     cmd = ["ffmpeg", "-y", "-loglevel", "error"]
     for png, dur, _ in segs:
@@ -89,7 +110,10 @@ def render(ep, eid):
     cmd += ["-filter_complex", ";".join(fl), "-map", "[v]", "-map", "[a]", "-c:v", "libx264", "-preset", "medium", "-crf", "20",
             "-c:a", "aac", "-b:a", "192k", "-ar", "48000", "-movflags", "+faststart", "-t", f"{t:.3f}", str(out)]
     run(cmd)
-    print(f"{out.relative_to(ROOT)}  {seconds(out):.1f}s")
+    sec = seconds(out)
+    print(f"{out.relative_to(ROOT)}  {sec:.1f}s (목표 {TARGET}초 안팎)")
+    if sec > WARN:
+        print(f"주의: {WARN}초를 넘었습니다 — reel 문장을 줄이고 다시 만드세요.")
     return out
 
 
