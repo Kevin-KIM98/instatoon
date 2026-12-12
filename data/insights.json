@@ -1,6 +1,6 @@
 {
- "fetched_at": "2026-12-12 18:07",
- "note": "API 오류 400 17908343835362301/insights: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AreT5x2SJfqF6ngmw8-siEa\"}}",
+ "fetched_at": "2026-12-12 18:14",
+ "note": "API 오류 400 17908343835362301/insights: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AanuG1PS38hwhalTLZSGwHe\"}}",
  "media": [
   {
    "ledger_id": "q012-reel",
