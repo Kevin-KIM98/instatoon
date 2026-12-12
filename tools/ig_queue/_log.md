@@ -49,3 +49,4 @@
 {"id": "17841452910051355", "media_count": 36, "username": "tiny.neighbors.toon"}
 24h 쿼터: [{"quota_usage": 1, "config": {"quota_total": 100, "quota_duration": 86400}}]
 토큰: {"type": "USER", "application": "SOLOINC Publisher", "expires_at": 0, "data_access_expires_at": 1804843189, "is_valid": true, "scopes": ["pages_show_list", "business_management", "instagram_basic", "instagram_manage_insights", "instagram_content_publish", "pages_read_engagement", "public_profile"]}
+- 2026-12-13 07:54 · q013-reel · https://www.instagram.com/reel/Dg3bHj8Nyb5/ · AI 레이블 켜기 필요

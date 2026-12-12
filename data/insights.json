@@ -1,7 +1,30 @@
 {
- "fetched_at": "2026-12-12 20:39",
+ "fetched_at": "2026-12-13 07:55",
  "note": "",
  "media": [
+  {
+   "ledger_id": "q013-reel",
+   "permalink": "https://www.instagram.com/reel/Dg3bHj8Nyb5/",
+   "type": "REELS",
+   "timestamp": "2026-12-12T22:54:51+0000",
+   "likes": 0,
+   "comments": 0,
+   "caption_head": "금테 접시, 전자레인지에 돌려도 될까? 🔊 3초 안에 맞혀 보세요!",
+   "shared_to_feed": true,
+   "comment_enabled": true,
+   "has_media_url": true,
+   "has_thumbnail": true,
+   "boost": {
+    "eligible_to_boost": true
+   },
+   "views": 0,
+   "reach": 0,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 0,
+   "ig_reels_avg_watch_time": 0,
+   "ig_reels_video_view_total_time": 0
+  },
   {
    "ledger_id": "q012-reel",
    "permalink": "https://www.instagram.com/reel/Dg02Yr6BpsA/",
@@ -17,13 +40,13 @@
    "boost": {
     "eligible_to_boost": true
    },
-   "views": 124,
-   "reach": 117,
+   "views": 125,
+   "reach": 118,
    "saved": 0,
    "shares": 0,
    "total_interactions": 0,
-   "ig_reels_avg_watch_time": 5197,
-   "ig_reels_video_view_total_time": 602875
+   "ig_reels_avg_watch_time": 5158,
+   "ig_reels_video_view_total_time": 603601
   },
   {
    "ledger_id": "q011-reel",
