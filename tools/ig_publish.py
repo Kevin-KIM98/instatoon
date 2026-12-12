@@ -290,22 +290,15 @@ def stats(limit=40):
                 break
             except ApiError as ex:
                 note = note or str(ex)[:200]
-        if row["type"] == "REELS":   # 릴스 전용: 평균 시청 시간·총 시청 시간(ms)
-            for k in ("ig_reels_avg_watch_time", "ig_reels_video_view_total_time"):
-                try:
-                    r = api("GET", f"{m['id']}/insights", tok, _raise=True, metric=k)
-                    for d in r.get("data", []):
-                        v = d.get("values") or [{}]
-                        row[d["name"]] = v[0].get("value", d.get("total_value", {}).get("value"))
-                except ApiError as ex:
-                    note = note or str(ex)[:200]
+        # 릴스는 평균 시청 시간·총 시청 시간(ms)도 같이 받는다
+        mm = metrics + (["ig_reels_avg_watch_time", "ig_reels_video_view_total_time"] if row["type"] == "REELS" else [])
         try:
-            r = api("GET", f"{m['id']}/insights", tok, _raise=True, metric=",".join(metrics))
+            r = api("GET", f"{m['id']}/insights", tok, _raise=True, metric=",".join(mm))
             for d in r.get("data", []):
                 v = d.get("values") or [{}]
                 row[d["name"]] = v[0].get("value", d.get("total_value", {}).get("value"))
         except ApiError:
-            for k in metrics:  # 한꺼번에 안 되면 하나씩(지원 안 하는 지표는 건너뜀)
+            for k in mm:  # 한꺼번에 안 되면 하나씩(지원 안 하는 지표는 건너뜀)
                 try:
                     r = api("GET", f"{m['id']}/insights", tok, _raise=True, metric=k)
                     for d in r.get("data", []):
