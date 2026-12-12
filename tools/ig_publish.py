@@ -257,6 +257,11 @@ def check():
     tok, uid = env()
     print(json.dumps(api("GET", uid, tok, fields="id,username,media_count"), ensure_ascii=False))
     print("24h 쿼터:", json.dumps(api("GET", f"{uid}/content_publishing_limit", tok, fields="quota_usage,config").get("data"), ensure_ascii=False))
+    try:   # 토큰 종류·만료·권한(토큰 값은 찍지 않는다)
+        d = api("GET", "debug_token", tok, _raise=True, input_token=tok).get("data", {})
+        print("토큰:", json.dumps({k: d.get(k) for k in ("type", "application", "expires_at", "data_access_expires_at", "is_valid", "scopes")}, ensure_ascii=False))
+    except ApiError as ex:
+        print("토큰 정보 못 읽음:", str(ex)[:200])
 
 
 def stats(limit=40):
