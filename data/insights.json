@@ -1,6 +1,6 @@
 {
- "fetched_at": "2026-12-12 18:14",
- "note": "API 오류 400 17908343835362301/insights: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AanuG1PS38hwhalTLZSGwHe\"}}",
+ "fetched_at": "2026-12-12 18:23",
+ "note": "",
  "media": [
   {
    "ledger_id": "q012-reel",
@@ -9,7 +9,12 @@
    "timestamp": "2026-12-11T22:55:30+0000",
    "likes": 0,
    "comments": 0,
-   "caption_head": "한파에 물 틀어 두기, 동파 예방일까 물 낭비일까? 🔊 3초 안에 맞혀 보세요!"
+   "caption_head": "한파에 물 틀어 두기, 동파 예방일까 물 낭비일까? 🔊 3초 안에 맞혀 보세요!",
+   "views": 124,
+   "reach": 117,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 0
   },
   {
    "ledger_id": "q011-reel",
@@ -18,7 +23,12 @@
    "timestamp": "2026-12-10T22:57:20+0000",
    "likes": 0,
    "comments": 0,
-   "caption_head": "식빵, 냉장고에 넣으면 더 오래 말랑할까? 🔊 3초 안에 맞혀 보세요!"
+   "caption_head": "식빵, 냉장고에 넣으면 더 오래 말랑할까? 🔊 3초 안에 맞혀 보세요!",
+   "views": 108,
+   "reach": 103,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 0
   },
   {
    "ledger_id": "q010-reel",
@@ -27,7 +37,12 @@
    "timestamp": "2026-12-09T22:55:39+0000",
    "likes": 0,
    "comments": 0,
-   "caption_head": "냉장고 문 칸, 우유 보관에 딱일까? 🔊 3초 안에 맞혀 보세요!"
+   "caption_head": "냉장고 문 칸, 우유 보관에 딱일까? 🔊 3초 안에 맞혀 보세요!",
+   "views": 0,
+   "reach": 0,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 0
   },
   {
    "ledger_id": "q009-reel",
@@ -36,7 +51,12 @@
    "timestamp": "2026-12-08T22:56:38+0000",
    "likes": 1,
    "comments": 0,
-   "caption_head": "0%까지 다 쓰고 충전해야 배터리가 오래 갈까? 🔊 3초 안에 맞혀 보세요!"
+   "caption_head": "0%까지 다 쓰고 충전해야 배터리가 오래 갈까? 🔊 3초 안에 맞혀 보세요!",
+   "views": 108,
+   "reach": 100,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 1
   },
   {
    "ledger_id": "q008-reel",
@@ -45,7 +65,12 @@
    "timestamp": "2026-12-07T22:55:56+0000",
    "likes": 0,
    "comments": 0,
-   "caption_head": "겨울 정전기, 추워서 생길까? 🔊 3초 안에 맞혀 보세요!"
+   "caption_head": "겨울 정전기, 추워서 생길까? 🔊 3초 안에 맞혀 보세요!",
+   "views": 111,
+   "reach": 101,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 0
   },
   {
    "ledger_id": "q007-reel",
@@ -54,7 +79,12 @@
    "timestamp": "2026-12-06T22:55:32+0000",
    "likes": 0,
    "comments": 0,
-   "caption_head": "안경에 김이 서리는 건 렌즈가 차가워서일까? 🔊 3초 안에 맞혀 보세요!"
+   "caption_head": "안경에 김이 서리는 건 렌즈가 차가워서일까? 🔊 3초 안에 맞혀 보세요!",
+   "views": 1,
+   "reach": 1,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 0
   },
   {
    "ledger_id": "q006-reel",
@@ -63,7 +93,12 @@
    "timestamp": "2026-12-05T22:55:38+0000",
    "likes": 1,
    "comments": 0,
-   "caption_head": "냉동실에 오래 둔 얼음, 그대로일까? 🔊 3초 안에 맞혀 보세요!"
+   "caption_head": "냉동실에 오래 둔 얼음, 그대로일까? 🔊 3초 안에 맞혀 보세요!",
+   "views": 154,
+   "reach": 146,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 1
   },
   {
    "ledger_id": "q005-reel",
@@ -72,7 +107,12 @@
    "timestamp": "2026-12-04T22:55:09+0000",
    "likes": 0,
    "comments": 0,
-   "caption_head": "빨아도 나는 수건 쉰내, 세균 때문일까? 🔊 3초 안에 맞혀 보세요!"
+   "caption_head": "빨아도 나는 수건 쉰내, 세균 때문일까? 🔊 3초 안에 맞혀 보세요!",
+   "views": 100,
+   "reach": 97,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 0
   },
   {
    "ledger_id": "q004-reel",
@@ -81,7 +121,12 @@
    "timestamp": "2026-12-03T22:56:16+0000",
    "likes": 2,
    "comments": 0,
-   "caption_head": "얼음에 소금을 뿌리면 더 차가워질까? 🔊 3초 안에 맞혀 보세요!"
+   "caption_head": "얼음에 소금을 뿌리면 더 차가워질까? 🔊 3초 안에 맞혀 보세요!",
+   "views": 461,
+   "reach": 412,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 2
   },
   {
    "ledger_id": "q003-reel",
@@ -90,7 +135,12 @@
    "timestamp": "2026-12-02T22:57:40+0000",
    "likes": 0,
    "comments": 0,
-   "caption_head": "양파 썰 때 눈물, 차갑게 하면 줄어들까? 🔊 3초 안에 맞혀 보세요!"
+   "caption_head": "양파 썰 때 눈물, 차갑게 하면 줄어들까? 🔊 3초 안에 맞혀 보세요!",
+   "views": 153,
+   "reach": 142,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 0
   },
   {
    "ledger_id": "q002-reel",
@@ -99,7 +149,12 @@
    "timestamp": "2026-12-01T22:58:02+0000",
    "likes": 0,
    "comments": 0,
-   "caption_head": "초록불이 깜빡일 때, 건너기 시작해도 될까? 🔊 3초 안에 맞혀 보세요!"
+   "caption_head": "초록불이 깜빡일 때, 건너기 시작해도 될까? 🔊 3초 안에 맞혀 보세요!",
+   "views": 136,
+   "reach": 132,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 0
   },
   {
    "ledger_id": "q001-reel",
@@ -108,7 +163,12 @@
    "timestamp": "2026-11-30T23:18:37+0000",
    "likes": 0,
    "comments": 0,
-   "caption_head": "바나나, 냉장고에 넣으면 빨리 상할까? 🔊 3초 안에 맞혀 보세요!"
+   "caption_head": "바나나, 냉장고에 넣으면 빨리 상할까? 🔊 3초 안에 맞혀 보세요!",
+   "views": 3,
+   "reach": 1,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 0
   },
   {
    "ledger_id": "",
@@ -117,7 +177,12 @@
    "timestamp": "2026-11-30T23:15:38+0000",
    "likes": 1,
    "comments": 0,
-   "caption_head": "바나나를 냉장고에 넣으면 빨리 상할까요? 🍌 정답과 이유는 넘겨서 확인!"
+   "caption_head": "바나나를 냉장고에 넣으면 빨리 상할까요? 🍌 정답과 이유는 넘겨서 확인!",
+   "views": 4,
+   "reach": 1,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 1
   },
   {
    "ledger_id": "tn015-reel",
@@ -126,7 +191,12 @@
    "timestamp": "2026-11-22T10:46:10+0000",
    "likes": 0,
    "comments": 0,
-   "caption_head": "캣타워에 올라가고 싶은 강아지 🔊 소리 켜고 보세요!"
+   "caption_head": "캣타워에 올라가고 싶은 강아지 🔊 소리 켜고 보세요!",
+   "views": 116,
+   "reach": 109,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 0
   },
   {
    "ledger_id": "tn014-reel",
@@ -135,7 +205,12 @@
    "timestamp": "2026-11-21T10:45:23+0000",
    "likes": 0,
    "comments": 0,
-   "caption_head": "택배가 오면 제일 바쁜 둘 🔊 소리 켜고 보세요!"
+   "caption_head": "택배가 오면 제일 바쁜 둘 🔊 소리 켜고 보세요!",
+   "views": 117,
+   "reach": 109,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 0
   },
   {
    "ledger_id": "tn013-reel",
@@ -144,7 +219,12 @@
    "timestamp": "2026-11-20T10:46:15+0000",
    "likes": 1,
    "comments": 0,
-   "caption_head": "아침 6시 집사 깨우기 작전 🔊 소리 켜고 보세요!"
+   "caption_head": "아침 6시 집사 깨우기 작전 🔊 소리 켜고 보세요!",
+   "views": 109,
+   "reach": 100,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 1
   },
   {
    "ledger_id": "tn012-reel",
@@ -153,7 +233,12 @@
    "timestamp": "2026-11-19T10:47:27+0000",
    "likes": 0,
    "comments": 0,
-   "caption_head": "'목욕' 한마디에 증발한 고양이 🔊 소리 켜고 보세요!"
+   "caption_head": "'목욕' 한마디에 증발한 고양이 🔊 소리 켜고 보세요!",
+   "views": 104,
+   "reach": 101,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 0
   },
   {
    "ledger_id": "tn010-reel",
@@ -162,7 +247,12 @@
    "timestamp": "2026-11-18T10:46:54+0000",
    "likes": 0,
    "comments": 0,
-   "caption_head": "집사 나간 지 5분 벌써 현관 앞 대기 중 🔊 소리 켜고 보세요!"
+   "caption_head": "집사 나간 지 5분 벌써 현관 앞 대기 중 🔊 소리 켜고 보세요!",
+   "views": 93,
+   "reach": 93,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 0
   },
   {
    "ledger_id": "tn009-reel",
@@ -171,7 +261,12 @@
    "timestamp": "2026-11-17T10:45:59+0000",
    "likes": 0,
    "comments": 0,
-   "caption_head": "침대는 하나 주인은 둘 🔊 소리 켜고 보세요!"
+   "caption_head": "침대는 하나 주인은 둘 🔊 소리 켜고 보세요!",
+   "views": 110,
+   "reach": 111,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 0
   },
   {
    "ledger_id": "tn008-reel",
@@ -180,7 +275,12 @@
    "timestamp": "2026-11-16T10:47:37+0000",
    "likes": 0,
    "comments": 0,
-   "caption_head": "엉덩이만 숨긴 숨바꼭질 천재 🔊 소리 켜고 보세요!"
+   "caption_head": "엉덩이만 숨긴 숨바꼭질 천재 🔊 소리 켜고 보세요!",
+   "views": 107,
+   "reach": 103,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 0
   },
   {
    "ledger_id": "",
@@ -189,7 +289,12 @@
    "timestamp": "2026-11-15T18:58:27+0000",
    "likes": 0,
    "comments": 0,
-   "caption_head": "오후 2시, 버터 경비대 순찰 시간 🐾 수상한 솜뭉치는 검문 대상입니다"
+   "caption_head": "오후 2시, 버터 경비대 순찰 시간 🐾 수상한 솜뭉치는 검문 대상입니다",
+   "views": 1,
+   "reach": 1,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 0
   },
   {
    "ledger_id": "tn007-reel",
@@ -198,7 +303,12 @@
    "timestamp": "2026-11-15T10:45:26+0000",
    "likes": 0,
    "comments": 0,
-   "caption_head": "보물 자랑했다가 다 뺏긴 강아지 🔊 소리 켜고 보세요!"
+   "caption_head": "보물 자랑했다가 다 뺏긴 강아지 🔊 소리 켜고 보세요!",
+   "views": 110,
+   "reach": 103,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 0
   },
   {
    "ledger_id": "",
@@ -207,7 +317,12 @@
    "timestamp": "2026-11-15T10:43:25+0000",
    "likes": 0,
    "comments": 0,
-   "caption_head": "오후 2시, 버터 경비대 순찰 시간 🚨 수상한 솜뭉치는 검문 대상입니다"
+   "caption_head": "오후 2시, 버터 경비대 순찰 시간 🚨 수상한 솜뭉치는 검문 대상입니다",
+   "views": 5,
+   "reach": 1,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 0
   },
   {
    "ledger_id": "tn006-reel",
@@ -216,7 +331,12 @@
    "timestamp": "2026-11-14T10:47:32+0000",
    "likes": 0,
    "comments": 0,
-   "caption_head": "하악질에서 코 뽀뽀까지 하루 🔊 소리 켜고 보세요!"
+   "caption_head": "하악질에서 코 뽀뽀까지 하루 🔊 소리 켜고 보세요!",
+   "views": 105,
+   "reach": 102,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 0
   },
   {
    "ledger_id": "tn010",
@@ -225,7 +345,12 @@
    "timestamp": "2026-11-14T10:44:18+0000",
    "likes": 0,
    "comments": 0,
-   "caption_head": "집사가 나간 지 5분, 보리는 벌써 세상이 끝났고 버터는 '지나가던 길'이래요 🚪"
+   "caption_head": "집사가 나간 지 5분, 보리는 벌써 세상이 끝났고 버터는 '지나가던 길'이래요 🚪",
+   "views": 2,
+   "reach": 1,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 0
   },
   {
    "ledger_id": "tn009",
@@ -234,7 +359,12 @@
    "timestamp": "2026-11-13T10:49:49+0000",
    "likes": 0,
    "comments": 0,
-   "caption_head": "매트는 하나, 주인은 둘 🛏️ 결국 오늘도 꼭 붙어서 낮잠"
+   "caption_head": "매트는 하나, 주인은 둘 🛏️ 결국 오늘도 꼭 붙어서 낮잠",
+   "views": 4,
+   "reach": 1,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 0
   },
   {
    "ledger_id": "tn005-reel",
@@ -243,7 +373,12 @@
    "timestamp": "2026-11-12T10:48:22+0000",
    "likes": 0,
    "comments": 0,
-   "caption_head": "밥 시간 1분 전 세상이 무너진 강아지 🔊 소리 켜고 보세요!"
+   "caption_head": "밥 시간 1분 전 세상이 무너진 강아지 🔊 소리 켜고 보세요!",
+   "views": 169,
+   "reach": 147,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 0
   },
   {
    "ledger_id": "tn008",
@@ -252,7 +387,12 @@
    "timestamp": "2026-11-12T10:44:50+0000",
    "likes": 0,
    "comments": 0,
-   "caption_head": "숨바꼭질 중 엉덩이만 숨긴 보리, 그리고 같이 들켜 버린 버터 🙈"
+   "caption_head": "숨바꼭질 중 엉덩이만 숨긴 보리, 그리고 같이 들켜 버린 버터 🙈",
+   "views": 5,
+   "reach": 1,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 0
   },
   {
    "ledger_id": "tn007",
@@ -261,7 +401,12 @@
    "timestamp": "2026-11-11T10:43:32+0000",
    "likes": 0,
    "comments": 0,
-   "caption_head": "보물 자랑하다가 보물 뺏긴 보리 🧸 버터는 오늘도 한 수 위"
+   "caption_head": "보물 자랑하다가 보물 뺏긴 보리 🧸 버터는 오늘도 한 수 위",
+   "views": 2,
+   "reach": 1,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 0
   },
   {
    "ledger_id": "tn004-reel",
@@ -270,7 +415,12 @@
    "timestamp": "2026-11-11T08:04:51+0000",
    "likes": 0,
    "comments": 0,
-   "caption_head": "회의 중에 난입한 강아지와 고양이 🔊 소리 켜고 보세요!"
+   "caption_head": "회의 중에 난입한 강아지와 고양이 🔊 소리 켜고 보세요!",
+   "views": 81,
+   "reach": 77,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 0
   },
   {
    "ledger_id": "tn006",
@@ -279,7 +429,12 @@
    "timestamp": "2026-11-10T18:19:23+0000",
    "likes": 0,
    "comments": 0,
-   "caption_head": "처음엔 하악질, 다음 날엔 코 뽀뽀 🐶🐱 보리와 버터의 첫 만남"
+   "caption_head": "처음엔 하악질, 다음 날엔 코 뽀뽀 🐶🐱 보리와 버터의 첫 만남",
+   "views": 3,
+   "reach": 1,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 0
   },
   {
    "ledger_id": "tn005",
@@ -288,7 +443,12 @@
    "timestamp": "2026-11-09T21:16:32+0000",
    "likes": 0,
    "comments": 0,
-   "caption_head": "밥 시간 1분 전, 보리는 절망하고 버터는 품위를 지키… 려다 실패 🍚"
+   "caption_head": "밥 시간 1분 전, 보리는 절망하고 버터는 품위를 지키… 려다 실패 🍚",
+   "views": 3,
+   "reach": 1,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 0
   },
   {
    "ledger_id": "tn004",
@@ -297,7 +457,12 @@
    "timestamp": "2026-11-08T16:48:41+0000",
    "likes": 0,
    "comments": 0,
-   "caption_head": "집사 재택근무 날 = 보리·버터 출근하는 날 💻"
+   "caption_head": "집사 재택근무 날 = 보리·버터 출근하는 날 💻",
+   "views": 2,
+   "reach": 1,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 0
   },
   {
    "ledger_id": "tn003",
@@ -306,7 +471,12 @@
    "timestamp": "2026-11-07T16:40:27+0000",
    "likes": 0,
    "comments": 0,
-   "caption_head": "\"산…\" 한 글자에 현관까지 0.1초 🐶 그런데 창밖엔 비가… ☔"
+   "caption_head": "\"산…\" 한 글자에 현관까지 0.1초 🐶 그런데 창밖엔 비가… ☔",
+   "views": 0,
+   "reach": 0,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 0
   },
   {
    "ledger_id": "tn002",
@@ -315,7 +485,12 @@
    "timestamp": "2026-11-06T17:42:51+0000",
    "likes": 0,
    "comments": 0,
-   "caption_head": "큰맘 먹고 새 침대를 사 줬더니… 둘 다 택배 상자로 출근 📦"
+   "caption_head": "큰맘 먹고 새 침대를 사 줬더니… 둘 다 택배 상자로 출근 📦",
+   "views": 3,
+   "reach": 2,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 0
   },
   {
    "ledger_id": "tn001",
@@ -324,7 +499,12 @@
    "timestamp": "2026-11-06T02:40:26+0000",
    "likes": 0,
    "comments": 0,
-   "caption_head": "바스락 한 번에 0.1초 만에 달려오는 보리, 관심 없는 척하던 버터는… 이미 봉지 위에 😼"
+   "caption_head": "바스락 한 번에 0.1초 만에 달려오는 보리, 관심 없는 척하던 버터는… 이미 봉지 위에 😼",
+   "views": 5,
+   "reach": 2,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 0
   }
  ]
 }
