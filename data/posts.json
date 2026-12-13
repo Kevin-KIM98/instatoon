@@ -1087,5 +1087,40 @@
   "url": "",
   "approved_at": "2026-12-12 23:00",
   "approved_note": "2026-11-02 영주 자동 게시 지시 — 21.9초(25초 안팎), 프레임 6장·무음(1.2초 넘는 구간 없음)·음량 -15.4dB·받아쓰기 대본 일치 확인"
+ },
+ {
+  "id": "q016",
+  "title": "가득 찬 컵 속 얼음",
+  "caption": "물이 찰랑찰랑한 컵에 얼음이 떠 있어요. 얼음이 다 녹으면 물이 넘칠까요? 🧊 정답과 이유는 넘겨서 확인!\n\n맞히셨다면 O, 틀리셨다면 X — 댓글로 알려 주세요!",
+  "hashtags": "#과학퀴즈 #얼음실험 #아르키메데스 #상식한입",
+  "files": [
+   "episodes/q016/out/01.jpg",
+   "episodes/q016/out/02.jpg",
+   "episodes/q016/out/03.jpg",
+   "episodes/q016/out/04.jpg",
+   "episodes/q016/out/05.jpg",
+   "episodes/q016/out/06.jpg"
+  ],
+  "kind": "carousel",
+  "no_fixed_tags": true,
+  "status": "승인",
+  "url": "",
+  "approved_at": "2026-12-13 22:57",
+  "approved_note": "2026-11-02 영주 자동 게시 지시 — 6장 직접 확인(넘침·줄바꿈 없음). 캐러셀은 중지 중(CAROUSEL_PAUSED)"
+ },
+ {
+  "id": "q016-reel",
+  "title": "가득 찬 컵 속 얼음 (릴스)",
+  "caption": "물 가득한 컵 속 얼음, 다 녹으면 넘칠까? 🔊 3초 안에 맞혀 보세요!\n\n과학 좋아하는 친구에게도 보내 주세요. 맞히셨다면 O, 틀리셨다면 X — 댓글로!",
+  "hashtags": "#과학퀴즈 #얼음실험 #아르키메데스 #상식한입",
+  "files": [
+   "episodes/q016/reel/reel.mp4"
+  ],
+  "kind": "reel",
+  "no_fixed_tags": true,
+  "status": "승인",
+  "url": "",
+  "approved_at": "2026-12-13 22:58",
+  "approved_note": "2026-11-02 영주 자동 게시 지시 — 24.5초, 프레임 6장·무음(1.2초 넘는 구간 없음)·음량 -15.7dB·받아쓰기 대본 일치 확인"
  }
 ]
