@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-13 07:55",
+ "fetched_at": "2026-12-13 20:38",
  "note": "",
  "media": [
   {
@@ -17,13 +17,13 @@
    "boost": {
     "eligible_to_boost": true
    },
-   "views": 0,
-   "reach": 0,
+   "views": 66,
+   "reach": 58,
    "saved": 0,
    "shares": 0,
    "total_interactions": 0,
-   "ig_reels_avg_watch_time": 0,
-   "ig_reels_video_view_total_time": 0
+   "ig_reels_avg_watch_time": 2779,
+   "ig_reels_video_view_total_time": 163976
   },
   {
    "ledger_id": "q012-reel",
