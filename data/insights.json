@@ -1,13 +1,36 @@
 {
- "fetched_at": "2026-12-14 20:39",
+ "fetched_at": "2026-12-15 07:55",
  "note": "",
  "media": [
+  {
+   "ledger_id": "q015-reel",
+   "permalink": "https://www.instagram.com/reel/Dg8kuLwhcG3/",
+   "type": "REELS",
+   "timestamp": "2026-12-14T22:55:02+0000",
+   "likes": 0,
+   "comments": 0,
+   "caption_head": "라텍스 매트리스 위 전기장판, 괜찮을까? 🔊 3초 안에 맞혀 보세요!",
+   "shared_to_feed": true,
+   "comment_enabled": true,
+   "has_media_url": true,
+   "has_thumbnail": true,
+   "boost": {
+    "eligible_to_boost": true
+   },
+   "views": 0,
+   "reach": 0,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 0,
+   "ig_reels_avg_watch_time": 0,
+   "ig_reels_video_view_total_time": 0
+  },
   {
    "ledger_id": "q014-reel",
    "permalink": "https://www.instagram.com/reel/Dg5_8Tzh9rT/",
    "type": "REELS",
    "timestamp": "2026-12-13T22:55:07+0000",
-   "likes": 0,
+   "likes": 1,
    "comments": 0,
    "caption_head": "기름에 붙은 불, 물로 끄면 될까? 🔊 3초 안에 맞혀 보세요!",
    "shared_to_feed": true,
@@ -17,13 +40,13 @@
    "boost": {
     "eligible_to_boost": true
    },
-   "views": 238,
-   "reach": 165,
+   "views": 1110,
+   "reach": 1019,
    "saved": 0,
    "shares": 0,
-   "total_interactions": 0,
-   "ig_reels_avg_watch_time": 4887,
-   "ig_reels_video_view_total_time": 816286
+   "total_interactions": 1,
+   "ig_reels_avg_watch_time": 3697,
+   "ig_reels_video_view_total_time": 3797687
   },
   {
    "ledger_id": "q013-reel",
@@ -91,8 +114,8 @@
    "saved": 0,
    "shares": 0,
    "total_interactions": 0,
-   "ig_reels_avg_watch_time": 3920,
-   "ig_reels_video_view_total_time": 411613
+   "ig_reels_avg_watch_time": 3891,
+   "ig_reels_video_view_total_time": 412462
   },
   {
    "ledger_id": "q010-reel",
