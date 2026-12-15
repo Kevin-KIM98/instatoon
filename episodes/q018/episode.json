@@ -1,0 +1,106 @@
+{
+ "id": "q018",
+ "series": "quiz",
+ "number": 18,
+ "title": "폭설에 갇힌 차",
+ "emoji": "🚗",
+ "hook": [
+  "폭설에 갇힌 내 차",
+  "걸어서 나가야 할까?"
+ ],
+ "hook_en": "Snowed in on the road: stay in the car or walk?",
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "겨울 안전 O/X",
+   "q": [
+    "폭설에 차가 갇히면",
+    "걸어서 탈출?"
+   ],
+   "mark": "폭설"
+  },
+  {
+   "type": "choices",
+   "title": "여러분의 선택은?",
+   "o": "얼른 걸어 나가\n도움을 찾는다",
+   "x": "차 안에 머무는 게\n더 안전할 때가 많다"
+  },
+  {
+   "type": "answer",
+   "ans": "X",
+   "line": "시야가 나쁘고 빙판이면\n차 안이 더 안전해요"
+  },
+  {
+   "type": "explain",
+   "title": "왜 차 안일까?",
+   "points": [
+    "질병관리청도 시야가 나쁘고 빙판이면\n차 안에 머무는 걸 권해요",
+    "미국 CDC도 아주 가까운 곳이 아니면\n차를 떠나지 말라고 해요",
+    "차 난방만으론 부족할 수 있어\n여분의 따뜻한 옷이 필요해요"
+   ],
+   "source": "참고: 질병관리청 대설 건강수칙 · 미국 CDC 겨울철 안전 · 서울 강동구 대설 행동요령"
+  },
+  {
+   "type": "tips",
+   "title": "이렇게 하세요",
+   "items": [
+    [
+     "먼저",
+     "119에 신고하기"
+    ],
+    [
+     "배기관",
+     "수시로 눈 치우기"
+    ],
+    [
+     "겨울 운전 전",
+     "여분의 따뜻한 옷 챙기기"
+    ]
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "맞히셨나요?",
+   "o": "맞혔다",
+   "x": "틀렸다",
+   "line": "댓글로 O / X 남겨 주세요!",
+   "sub": "겨울에 운전하는 가족에게 보내 주세요",
+   "next": "내일도 생활 퀴즈 하나!"
+  }
+ ],
+ "reel": [
+  {
+   "slide": 1,
+   "say": "폭설에 차가 갇히면, 걸어서 나가야 할까요?",
+   "countdown": 3
+  },
+  {
+   "slide": 3,
+   "say": "정답은 X! 차 안이 더 안전할 때가 많아요."
+  },
+  {
+   "slide": 4,
+   "say": "질병관리청도 차 안에 머무는 걸 권해요."
+  },
+  {
+   "slide": 5,
+   "say": "119에 신고하고, 배기관의 눈을 수시로 치워 주세요."
+  },
+  {
+   "slide": 6,
+   "say": "댓글에 O, X 남겨 주세요!",
+   "shared": true
+  }
+ ],
+ "caption": "펑펑 내리는 눈에 차가 꼼짝도 안 한다면, 차를 두고 걸어 나가는 게 나을까요? 🚗 정답과 그때 할 일은 넘겨서 확인!\n\n맞히셨다면 O, 틀리셨다면 X — 댓글로 알려 주세요!",
+ "reel_caption": "폭설에 갇힌 차, 걸어서 나가야 할까? 🔊 3초 안에 맞혀 보세요!\n\n겨울에 운전하는 가족에게도 보내 주세요. 맞히셨다면 O, 틀리셨다면 X — 댓글로!",
+ "hashtags": "#폭설 #대설주의보 #겨울운전 #생활안전상식",
+ "sources": [
+  "https://health.kdca.go.kr/healthinfo/biz/health/gnrlzHealthInfo/gnrlzHealthInfo/gnrlzHealthInfoView.do?cntnts_sn=2047",
+  "https://www.cdc.gov/nceh/features/winterweather/index.html",
+  "https://gangdong.go.kr/web/newportal/contents/gdp_005_006_004_001_007",
+  "https://www.nyc.gov/assets/doh/downloads/pdf/em/coldweather-response-guide-ko.pdf",
+  "https://www.mass.gov/info-details/in-case-you-are-stranded-while-driving-in-the-winter"
+ ],
+ "verified": "2026-12-16 검색 확인(원문은 열지 않고 검색 요약으로 확인): 질병관리청 국가건강정보포털 대설 건강수칙 — 대설 지역에 고립되어 시야가 좋지 않고 도로가 빙판인 경우 차량 실내에 머무는 것이 종종 가장 안전한 대책일 수 있고, 차량 난방만으로는 보온에 한계가 있어 여분의 따뜻한 의복을 지참할 것. 미국 CDC(겨울철 안전 자료) — 안전한 곳이 약 100야드 안에 있지 않으면 차를 떠나지 말 것. 서울 강동구 대설 행동요령 — 수시로 차량 주변 눈을 치워 배기관(머플러)이 막히지 않게 할 것(뉴욕시 한파 안내서도 시동 전 배기관 눈 치우기). 매사추세츠주 — 고립되면 먼저 긴급 신고(우리나라 119로 씀). '시동을 한 시간에 10분' '창문 조금 열기' 같은 세부 수칙은 공식 출처로 확인하지 못해 쓰지 않았다. 일산화탄소 설명도 카드에 넣지 않았다."
+}
