@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-15 07:55",
+ "fetched_at": "2026-12-15 20:38",
  "note": "",
  "media": [
   {
@@ -17,20 +17,20 @@
    "boost": {
     "eligible_to_boost": true
    },
-   "views": 0,
-   "reach": 0,
+   "views": 61,
+   "reach": 57,
    "saved": 0,
    "shares": 0,
    "total_interactions": 0,
-   "ig_reels_avg_watch_time": 0,
-   "ig_reels_video_view_total_time": 0
+   "ig_reels_avg_watch_time": 3101,
+   "ig_reels_video_view_total_time": 179890
   },
   {
    "ledger_id": "q014-reel",
    "permalink": "https://www.instagram.com/reel/Dg5_8Tzh9rT/",
    "type": "REELS",
    "timestamp": "2026-12-13T22:55:07+0000",
-   "likes": 1,
+   "likes": 2,
    "comments": 0,
    "caption_head": "기름에 붙은 불, 물로 끄면 될까? 🔊 3초 안에 맞혀 보세요!",
    "shared_to_feed": true,
@@ -40,13 +40,13 @@
    "boost": {
     "eligible_to_boost": true
    },
-   "views": 1110,
-   "reach": 1019,
+   "views": 1112,
+   "reach": 1021,
    "saved": 0,
    "shares": 0,
-   "total_interactions": 1,
-   "ig_reels_avg_watch_time": 3697,
-   "ig_reels_video_view_total_time": 3797687
+   "total_interactions": 2,
+   "ig_reels_avg_watch_time": 3694,
+   "ig_reels_video_view_total_time": 3805464
   },
   {
    "ledger_id": "q013-reel",
