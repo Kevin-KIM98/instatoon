@@ -1157,10 +1157,12 @@
   ],
   "kind": "reel",
   "no_fixed_tags": true,
-  "status": "승인",
-  "url": "",
+  "status": "게시완료",
+  "url": "https://www.instagram.com/reel/DhBuTwPBBU-/",
   "approved_at": "2026-12-14 22:57",
-  "approved_note": "2026-11-02 영주 자동 게시 지시 — 22.5초, 프레임 6장·무음(1.2초 넘는 구간 없음)·음량 -15.5dB·받아쓰기 대본 일치 확인"
+  "approved_note": "2026-11-02 영주 자동 게시 지시 — 22.5초, 프레임 6장·무음(1.2초 넘는 구간 없음)·음량 -15.5dB·받아쓰기 대본 일치 확인",
+  "posted_at": "2026-12-17 07:55",
+  "memo": "API 게시 2026-12-17 07:55 media_id 18108830573641267"
  },
  {
   "id": "q018",

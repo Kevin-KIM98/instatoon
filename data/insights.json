@@ -1,7 +1,30 @@
 {
- "fetched_at": "2026-12-16 20:38",
+ "fetched_at": "2026-12-17 07:55",
  "note": "",
  "media": [
+  {
+   "ledger_id": "q017-reel",
+   "permalink": "https://www.instagram.com/reel/DhBuTwPBBU-/",
+   "type": "REELS",
+   "timestamp": "2026-12-16T22:55:01+0000",
+   "likes": 0,
+   "comments": 0,
+   "caption_head": "빙판길에서 주머니에 손 넣고 걸어도 될까? 🔊 3초 안에 맞혀 보세요!",
+   "shared_to_feed": true,
+   "comment_enabled": true,
+   "has_media_url": true,
+   "has_thumbnail": true,
+   "boost": {
+    "eligible_to_boost": true
+   },
+   "views": 0,
+   "reach": 0,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 0,
+   "ig_reels_avg_watch_time": 0,
+   "ig_reels_video_view_total_time": 0
+  },
   {
    "ledger_id": "q016-reel",
    "permalink": "https://www.instagram.com/reel/Dg_JiGYPTh4/",
@@ -870,27 +893,6 @@
     "eligible_to_boost": true
    },
    "views": 3,
-   "reach": 2,
-   "saved": 0,
-   "shares": 0,
-   "total_interactions": 0
-  },
-  {
-   "ledger_id": "tn001",
-   "permalink": "https://www.instagram.com/p/DfYjjiUDqPm/",
-   "type": "FEED",
-   "timestamp": "2026-11-06T02:40:26+0000",
-   "likes": 0,
-   "comments": 0,
-   "caption_head": "바스락 한 번에 0.1초 만에 달려오는 보리, 관심 없는 척하던 버터는… 이미 봉지 위에 😼",
-   "shared_to_feed": null,
-   "comment_enabled": true,
-   "has_media_url": true,
-   "has_thumbnail": false,
-   "boost": {
-    "eligible_to_boost": true
-   },
-   "views": 5,
    "reach": 2,
    "saved": 0,
    "shares": 0,
