@@ -1,7 +1,30 @@
 {
- "fetched_at": "2026-12-17 20:39",
+ "fetched_at": "2026-12-18 07:55",
  "note": "",
  "media": [
+  {
+   "ledger_id": "q018-reel",
+   "permalink": "https://www.instagram.com/reel/DhETG2egTf8/",
+   "type": "REELS",
+   "timestamp": "2026-12-17T22:55:04+0000",
+   "likes": 0,
+   "comments": 0,
+   "caption_head": "폭설에 갇힌 차, 걸어서 나가야 할까? 🔊 3초 안에 맞혀 보세요!",
+   "shared_to_feed": true,
+   "comment_enabled": true,
+   "has_media_url": true,
+   "has_thumbnail": true,
+   "boost": {
+    "eligible_to_boost": true
+   },
+   "views": 0,
+   "reach": 0,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 0,
+   "ig_reels_avg_watch_time": 0,
+   "ig_reels_video_view_total_time": 0
+  },
   {
    "ledger_id": "q017-reel",
    "permalink": "https://www.instagram.com/reel/DhBuTwPBBU-/",
@@ -873,27 +896,6 @@
    },
    "views": 0,
    "reach": 0,
-   "saved": 0,
-   "shares": 0,
-   "total_interactions": 0
-  },
-  {
-   "ledger_id": "tn002",
-   "permalink": "https://www.instagram.com/p/DfaK1K5l0vj/",
-   "type": "FEED",
-   "timestamp": "2026-11-06T17:42:51+0000",
-   "likes": 0,
-   "comments": 0,
-   "caption_head": "큰맘 먹고 새 침대를 사 줬더니… 둘 다 택배 상자로 출근 📦",
-   "shared_to_feed": null,
-   "comment_enabled": true,
-   "has_media_url": true,
-   "has_thumbnail": false,
-   "boost": {
-    "eligible_to_boost": true
-   },
-   "views": 3,
-   "reach": 2,
    "saved": 0,
    "shares": 0,
    "total_interactions": 0
