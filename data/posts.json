@@ -1235,5 +1235,40 @@
   "url": "",
   "approved_at": "2026-12-16 23:00",
   "approved_note": "2026-11-02 영주 자동 게시 지시 — 22.8초, 대표 프레임 6장·무음 구간 없음·평균 -15.3dB·받아쓰기 대본과 일치 확인"
+ },
+ {
+  "id": "q020",
+  "title": "전자레인지로 데운 물",
+  "caption": "전자레인지로 물만 데웠는데, 꺼내는 순간 갑자기 끓어 넘칠 수 있을까요? ☕ 정답과 이유는 넘겨서 확인!\n\n맞히셨다면 O, 틀리셨다면 X — 댓글로 알려 주세요!",
+  "hashtags": "#전자레인지사용법 #부엌안전 #화상주의 #과학퀴즈",
+  "files": [
+   "episodes/q020/out/01.jpg",
+   "episodes/q020/out/02.jpg",
+   "episodes/q020/out/03.jpg",
+   "episodes/q020/out/04.jpg",
+   "episodes/q020/out/05.jpg",
+   "episodes/q020/out/06.jpg"
+  ],
+  "kind": "carousel",
+  "no_fixed_tags": true,
+  "status": "승인",
+  "url": "",
+  "approved_at": "2026-12-17 22:57",
+  "approved_note": "2026-11-02 영주 자동 게시 지시 — 6장 직접 확인(넘침·줄바꿈 없음). 캐러셀은 중지 중(CAROUSEL_PAUSED)"
+ },
+ {
+  "id": "q020-reel",
+  "title": "전자레인지로 데운 물 (릴스)",
+  "caption": "전자레인지로 데운 물, 갑자기 끓어 넘칠 수 있다? 🔊 3초 안에 맞혀 보세요!\n\n물 데워 커피 타는 사람에게도 보내 주세요. 맞히셨다면 O, 틀리셨다면 X — 댓글로!",
+  "hashtags": "#전자레인지사용법 #부엌안전 #화상주의 #과학퀴즈",
+  "files": [
+   "episodes/q020/reel/reel.mp4"
+  ],
+  "kind": "reel",
+  "no_fixed_tags": true,
+  "status": "승인",
+  "url": "",
+  "approved_at": "2026-12-17 23:00",
+  "approved_note": "2026-11-02 영주 자동 게시 지시 — 24.0초, 대표 프레임 6장·무음 구간 없음·평균 -15.3dB·받아쓰기 대본과 일치 확인"
  }
 ]

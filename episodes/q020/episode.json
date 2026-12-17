@@ -1,0 +1,105 @@
+{
+ "id": "q020",
+ "series": "quiz",
+ "number": 20,
+ "title": "전자레인지로 데운 물",
+ "emoji": "☕",
+ "hook": [
+  "물만 데웠을 뿐인데",
+  "갑자기 확 끓어 넘친다?"
+ ],
+ "hook_en": "Can microwaved water suddenly erupt?",
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "전자레인지 안전 O/X",
+   "q": [
+    "데운 물이 갑자기",
+    "끓어 넘칠 수 있다?"
+   ],
+   "mark": "데운 물"
+  },
+  {
+   "type": "choices",
+   "title": "여러분의 선택은?",
+   "o": "조용하다가도\n확 끓어오를 수 있다",
+   "x": "안 끓던 물은\n그대로 안전하다"
+  },
+  {
+   "type": "answer",
+   "ans": "O",
+   "line": "끓는점을 넘겨도\n조용히 있을 수 있어요"
+  },
+  {
+   "type": "explain",
+   "title": "왜 갑자기 끓을까?",
+   "points": [
+    "전자레인지는 물 전체를 한꺼번에 데워\n거품이 생길 자리가 적어요",
+    "깨끗하고 매끈한 컵이면\n끓는점을 넘겨도 끓지 않을 수 있어요",
+    "컵을 들거나 가루를 넣는 순간\n한꺼번에 확 끓어 넘칠 수 있어요"
+   ],
+   "source": "참고: 미국 식품의약국(FDA) 안내·메릴랜드대 물리학과 자료"
+  },
+  {
+   "type": "tips",
+   "title": "이렇게 하세요",
+   "items": [
+    [
+     "시간",
+     "필요한 만큼만 짧게"
+    ],
+    [
+     "설명서",
+     "권장 가열 시간 지키기"
+    ],
+    [
+     "꺼낼 때",
+     "갑자기 튈 수 있으니 조심"
+    ]
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "맞히셨나요?",
+   "o": "맞혔다",
+   "x": "틀렸다",
+   "line": "댓글로 O / X 남겨 주세요!",
+   "sub": "물 데워 커피 타는 사람에게 보내 주세요",
+   "next": "내일도 생활 퀴즈 하나!"
+  }
+ ],
+ "reel": [
+  {
+   "slide": 1,
+   "say": "전자레인지로 데운 물, 갑자기 끓어 넘칠 수 있을까요?",
+   "countdown": 3
+  },
+  {
+   "slide": 3,
+   "say": "정답은 O! 끓는점을 넘겨도 조용할 수 있어요."
+  },
+  {
+   "slide": 4,
+   "say": "컵을 들거나 가루를 넣는 순간 확 넘칠 수 있어요."
+  },
+  {
+   "slide": 5,
+   "say": "데우는 시간은 필요한 만큼만 짧게 하세요."
+  },
+  {
+   "slide": 6,
+   "say": "댓글에 O, X 남겨 주세요!",
+   "shared": true
+  }
+ ],
+ "caption": "전자레인지로 물만 데웠는데, 꺼내는 순간 갑자기 끓어 넘칠 수 있을까요? ☕ 정답과 이유는 넘겨서 확인!\n\n맞히셨다면 O, 틀리셨다면 X — 댓글로 알려 주세요!",
+ "reel_caption": "전자레인지로 데운 물, 갑자기 끓어 넘칠 수 있다? 🔊 3초 안에 맞혀 보세요!\n\n물 데워 커피 타는 사람에게도 보내 주세요. 맞히셨다면 O, 틀리셨다면 X — 댓글로!",
+ "hashtags": "#전자레인지사용법 #부엌안전 #화상주의 #과학퀴즈",
+ "sources": [
+  "https://www.fda.gov/radiation-emitting-products/home-business-and-entertainment-products/risk-burns-eruptions-hot-water-overheated-microwave-ovens",
+  "https://webarchive.library.unt.edu/eot2008/20080923231839/http:/www.fda.gov/consumer/updates/microwave112107.html",
+  "https://lecdem.physics.umd.edu/tools-and-resources/lecdem-blog/357-superheating-blog.html",
+  "https://www.livescience.com/chemistry/why-does-boiling-water-have-bubbles-except-in-a-microwave"
+ ],
+ "verified": "2026-12-18 검색 확인(fda.gov 는 이 작업 환경에서 막혀 원문은 열지 않고 검색 요약·보관본 요약으로 확인): 미국 FDA — 과열된 물(끓는 온도를 넘겨 데워진 물)은 끓는 것처럼 보이지 않으며, 깨끗한 컵에 물만 데울 때 생긴다. 컵을 들거나 인스턴트 커피 가루를 넣는 등 작은 움직임에도 격렬하게 끓어 넘칠 수 있다. 손·얼굴 주변 심한 화상 신고를 받았다. 가열 시간은 설명서를 따르고 지나치게 오래 데우지 말며, 원하는 온도까지만 데우는 시간을 정해 쓰라고 권한다. 메릴랜드대 물리학과 강의 시연 자료·라이브사이언스 — 전자레인지는 물 전체를 한꺼번에 데워 거품이 생길 자리(핵)가 적고, 매끈한 용기일수록 과열되기 쉬우며, 흔들림이 거품 생길 자리를 만들어 한꺼번에 끓는다. 'FDA 가 권하는 무언가를 넣고 데우기'는 요약이 잘려 무엇인지 확인하지 못해 쓰지 않았다. '다시 데운 물이 더 위험' 은 근거가 약해 쓰지 않았다."
+}
