@@ -1,7 +1,30 @@
 {
- "fetched_at": "2026-12-18 20:39",
+ "fetched_at": "2026-12-19 07:56",
  "note": "",
  "media": [
+  {
+   "ledger_id": "q019-reel",
+   "permalink": "https://www.instagram.com/reel/DhG4AZCyG3e/",
+   "type": "REELS",
+   "timestamp": "2026-12-18T22:55:59+0000",
+   "likes": 0,
+   "comments": 0,
+   "caption_head": "고구마, 냉장고에 넣으면 오래갈까? 🔊 3초 안에 맞혀 보세요!",
+   "shared_to_feed": true,
+   "comment_enabled": true,
+   "has_media_url": true,
+   "has_thumbnail": true,
+   "boost": {
+    "eligible_to_boost": true
+   },
+   "views": 0,
+   "reach": 0,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 0,
+   "ig_reels_avg_watch_time": 0,
+   "ig_reels_video_view_total_time": 0
+  },
   {
    "ledger_id": "q018-reel",
    "permalink": "https://www.instagram.com/reel/DhETG2egTf8/",
@@ -875,27 +898,6 @@
    },
    "views": 2,
    "reach": 1,
-   "saved": 0,
-   "shares": 0,
-   "total_interactions": 0
-  },
-  {
-   "ledger_id": "tn003",
-   "permalink": "https://www.instagram.com/p/DfcoeIdk1xm/",
-   "type": "FEED",
-   "timestamp": "2026-11-07T16:40:27+0000",
-   "likes": 0,
-   "comments": 0,
-   "caption_head": "\"산…\" 한 글자에 현관까지 0.1초 🐶 그런데 창밖엔 비가… ☔",
-   "shared_to_feed": null,
-   "comment_enabled": true,
-   "has_media_url": true,
-   "has_thumbnail": false,
-   "boost": {
-    "eligible_to_boost": true
-   },
-   "views": 0,
-   "reach": 0,
    "saved": 0,
    "shares": 0,
    "total_interactions": 0
