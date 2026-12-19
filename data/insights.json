@@ -1,7 +1,30 @@
 {
- "fetched_at": "2026-12-19 20:39",
+ "fetched_at": "2026-12-20 07:56",
  "note": "",
  "media": [
+  {
+   "ledger_id": "q020-reel",
+   "permalink": "https://www.instagram.com/reel/DhJcwEdzOE3/",
+   "type": "REELS",
+   "timestamp": "2026-12-19T22:55:32+0000",
+   "likes": 0,
+   "comments": 0,
+   "caption_head": "전자레인지로 데운 물, 갑자기 끓어 넘칠 수 있다? 🔊 3초 안에 맞혀 보세요!",
+   "shared_to_feed": true,
+   "comment_enabled": true,
+   "has_media_url": true,
+   "has_thumbnail": true,
+   "boost": {
+    "eligible_to_boost": true
+   },
+   "views": 0,
+   "reach": 0,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 0,
+   "ig_reels_avg_watch_time": 0,
+   "ig_reels_video_view_total_time": 0
+  },
   {
    "ledger_id": "q019-reel",
    "permalink": "https://www.instagram.com/reel/DhG4AZCyG3e/",
@@ -876,27 +899,6 @@
     "eligible_to_boost": true
    },
    "views": 3,
-   "reach": 1,
-   "saved": 0,
-   "shares": 0,
-   "total_interactions": 0
-  },
-  {
-   "ledger_id": "tn004",
-   "permalink": "https://www.instagram.com/p/DffON_ZDy4R/",
-   "type": "FEED",
-   "timestamp": "2026-11-08T16:48:41+0000",
-   "likes": 0,
-   "comments": 0,
-   "caption_head": "집사 재택근무 날 = 보리·버터 출근하는 날 💻",
-   "shared_to_feed": null,
-   "comment_enabled": true,
-   "has_media_url": true,
-   "has_thumbnail": false,
-   "boost": {
-    "eligible_to_boost": true
-   },
-   "views": 2,
    "reach": 1,
    "saved": 0,
    "shares": 0,

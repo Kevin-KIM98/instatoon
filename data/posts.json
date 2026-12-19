@@ -1268,10 +1268,12 @@
   ],
   "kind": "reel",
   "no_fixed_tags": true,
-  "status": "승인",
-  "url": "",
+  "status": "게시완료",
+  "url": "https://www.instagram.com/reel/DhJcwEdzOE3/",
   "approved_at": "2026-12-17 23:00",
-  "approved_note": "2026-11-02 영주 자동 게시 지시 — 24.0초, 대표 프레임 6장·무음 구간 없음·평균 -15.3dB·받아쓰기 대본과 일치 확인"
+  "approved_note": "2026-11-02 영주 자동 게시 지시 — 24.0초, 대표 프레임 6장·무음 구간 없음·평균 -15.3dB·받아쓰기 대본과 일치 확인",
+  "posted_at": "2026-12-20 07:55",
+  "memo": "API 게시 2026-12-20 07:55 media_id 17910285444350238"
  },
  {
   "id": "q021",
