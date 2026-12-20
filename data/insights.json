@@ -1,7 +1,30 @@
 {
- "fetched_at": "2026-12-20 20:39",
+ "fetched_at": "2026-12-21 07:56",
  "note": "",
  "media": [
+  {
+   "ledger_id": "q021-reel",
+   "permalink": "https://www.instagram.com/reel/DhMBglqhLm6/",
+   "type": "REELS",
+   "timestamp": "2026-12-20T22:55:15+0000",
+   "likes": 0,
+   "comments": 0,
+   "caption_head": "전기히터, 멀티탭에 꽂아 써도 될까? 🔊 3초 안에 맞혀 보세요!",
+   "shared_to_feed": true,
+   "comment_enabled": true,
+   "has_media_url": true,
+   "has_thumbnail": true,
+   "boost": {
+    "eligible_to_boost": true
+   },
+   "views": 0,
+   "reach": 0,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 0,
+   "ig_reels_avg_watch_time": 0,
+   "ig_reels_video_view_total_time": 0
+  },
   {
    "ledger_id": "q020-reel",
    "permalink": "https://www.instagram.com/reel/DhJcwEdzOE3/",
@@ -870,27 +893,6 @@
    "likes": 0,
    "comments": 0,
    "caption_head": "처음엔 하악질, 다음 날엔 코 뽀뽀 🐶🐱 보리와 버터의 첫 만남",
-   "shared_to_feed": null,
-   "comment_enabled": true,
-   "has_media_url": true,
-   "has_thumbnail": false,
-   "boost": {
-    "eligible_to_boost": true
-   },
-   "views": 3,
-   "reach": 1,
-   "saved": 0,
-   "shares": 0,
-   "total_interactions": 0
-  },
-  {
-   "ledger_id": "tn005",
-   "permalink": "https://www.instagram.com/p/DfiRqMUly2u/",
-   "type": "FEED",
-   "timestamp": "2026-11-09T21:16:32+0000",
-   "likes": 0,
-   "comments": 0,
-   "caption_head": "밥 시간 1분 전, 보리는 절망하고 버터는 품위를 지키… 려다 실패 🍚",
    "shared_to_feed": null,
    "comment_enabled": true,
    "has_media_url": true,
