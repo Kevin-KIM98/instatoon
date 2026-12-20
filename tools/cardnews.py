@@ -73,6 +73,16 @@ mark{background:linear-gradient(transparent 58%%,var(--yel) 58%%,var(--yel) 92%%
 .bottom{position:absolute;left:0;top:%(btm)dpx;width:1080px;height:%(bh)dpx;background:var(--ink);display:flex;align-items:center;justify-content:center;font:700 38px Round;color:#fff}
 .cd{position:absolute;left:0;top:%(top)dpx;width:1080px;height:1350px;background:rgba(31,42,68,.55);display:flex;align-items:center;justify-content:center}
 .cd div{width:420px;height:420px;border-radius:50%%;background:var(--yel);display:flex;align-items:center;justify-content:center;font:400 300px/1 Head;color:var(--ink)}
+/* 릴스 B안 첫 화면(전체 화면 질문) */
+.op{position:absolute;inset:0;background:var(--ink);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:0 60px}
+.op .badge{font-size:40px;padding:14px 34px;margin-bottom:56px}
+.op .hero{width:330px;height:330px;font-size:210px;margin-bottom:56px}
+.op h1{font:400 92px/1.24 Head;color:#fff;letter-spacing:-3px;white-space:nowrap}
+.op h1 mark{background:none;color:var(--yel);padding:0}
+.op .ox{margin-top:80px;gap:56px}.op .c{width:250px;height:250px;font-size:160px;box-shadow:none}
+.op .tm{margin-top:80px;font:700 52px Round;color:var(--yel)}
+.op .cdn{position:absolute;inset:0;background:rgba(31,42,68,.6);display:flex;align-items:center;justify-content:center}
+.op .cdn div{width:460px;height:460px;border-radius:50%%;background:var(--yel);display:flex;align-items:center;justify-content:center;font:400 330px/1 Head;color:var(--ink)}
 """
 
 
@@ -172,6 +182,23 @@ def frames(ep, tmpdir, countdown_slide=None, countdown=3):
         if i == countdown_slide:
             for k in range(countdown, 0, -1):
                 add(f"s{i:02d}_cd{k}", slide_html(ep, s, i, n) + f'<div class="cd"><div>{k}</div></div>')
+    shoot(jobs)
+    return res
+
+
+def opening_frames(ep, tmpdir, countdown=3):
+    """릴스 B안 첫 화면(1080×1920 전체 화면 질문 + 카운트다운). 반환 {이름: png 경로}. 시험용."""
+    s = next(x for x in ep["slides"] if x["type"] == "cover")
+    q = [esc(x) for x in s["q"]]
+    if s.get("mark"):
+        m = esc(s["mark"]); q = [x.replace(m, f"<mark>{m}</mark>") for x in q]
+    base = (f'<div class="op"><div class="badge">{BRAND} · 3초 퀴즈</div>'
+            f'<div class="hero"><span class="emo">{ep.get("emoji", "")}</span></div><h1>{"<br>".join(q)}</h1>'
+            f'<div class="ox"><div class="c o">O</div><div class="c x">X</div></div><div class="tm">3초 안에 맞혀 보세요!</div>')
+    jobs = []; res = {}
+    for name, extra in [("open", "")] + [(f"open_cd{k}", f'<div class="cdn"><div>{k}</div></div>') for k in range(countdown, 0, -1)]:
+        hp = Path(tmpdir) / f"{name}.html"; hp.write_text(page(base + extra + "</div>", 1080, 1920))
+        res[name] = str(Path(tmpdir) / f"{name}.png"); jobs.append({"html": str(hp), "out": res[name], "w": 1080, "h": 1920})
     shoot(jobs)
     return res
 

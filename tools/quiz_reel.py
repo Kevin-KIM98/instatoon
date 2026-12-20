@@ -4,6 +4,7 @@
 사용
   python3 tools/quiz_reel.py <id>            음성(없으면 생성) + 프레임 + 렌더 → episodes/<id>/reel/reel.mp4, 대장 <id>-reel '검토대기'
   python3 tools/quiz_reel.py <id> --voices   음성만 만들기
+  python3 tools/quiz_reel.py <id> --b        첫 화면 시험안(B안) → episodes/<id>/reel/reel_b.mp4 (대장에 올리지 않음)
 
 - reel 항목: {"slide": 장 번호, "say": 읽을 문장, "countdown": 3(선택 — 그 장 뒤에 3·2·1 카운트다운과 삐 소리),
              "shared": true(선택 — 매 편 똑같은 문장. 음성을 tools/voice_shared/ 에 두고 다시 쓴다)}
@@ -25,6 +26,7 @@ VOICE, PITCH = "Kore", 1.0
 STYLE = "Say in Korean in a bright, friendly, upbeat quiz show host voice, clear pronunciation"
 FPS, PAD, MIN_SEG = 30, 0.3, 2.0
 CD_STEP = 0.7            # 카운트다운 숫자 하나가 떠 있는 시간(초)
+CD_STEP_B = 0.5          # B안 카운트다운(초)
 TARGET, WARN = 25, 28    # 목표 길이·경고 길이(초)
 SHARED = ROOT / "tools" / "voice_shared"
 
@@ -58,13 +60,15 @@ def make_voices(ep, d, force=False):
             f.unlink(); said.pop(f.name, None); idx.write_text(json.dumps(said, ensure_ascii=False, indent=1) + "\n")
 
 
-def render(ep, eid):
+def render(ep, eid, b=False):
     ed = ROOT / "episodes" / eid
     vd = ed / "reel" / "voice"
     cd_slide = next((r["slide"] for r in ep["reel"] if r.get("countdown")), None)
     cd_n = next((r["countdown"] for r in ep["reel"] if r.get("countdown")), 3)
     tmp = tempfile.mkdtemp()
     fr = cardnews.frames(ep, tmp, cd_slide, cd_n)
+    if b:   # B안: 첫 문장(질문)은 전체 화면 질문 카드, 목소리는 0초부터, 카운트다운은 짧게, 장이 바뀔 때 '툭' 들어오는 움직임
+        op = cardnews.opening_frames(ep, tmp, cd_n)
 
     segs, voices, beeps = [], [], []     # segs: (png, 초, 확대여부)  voices: (mp3, 시작초)  beeps: (시작초, 주파수, 길이)
     t = 0.0
@@ -77,10 +81,16 @@ def render(ep, eid):
             dur += 0.8
         if k > 1 and ep["reel"][k - 2].get("countdown"):
             beeps.append((t, 1320, 0.35))          # 정답 공개 '띵'
-        segs.append((fr[f"s{r['slide']:02d}"], dur, True)); voices.append((mp3, t + 0.2)); t += dur
+        first_b = b and k == 1 and r.get("countdown")
+        png = op["open"] if first_b else fr[f"s{r['slide']:02d}"]
+        if first_b:
+            dur -= 0.2
+        segs.append((png, dur, True)); voices.append((mp3, t + (0.0 if first_b else 0.2))); t += dur
         if r.get("countdown"):
+            step = CD_STEP_B if b else CD_STEP
             for c in range(r["countdown"], 0, -1):
-                segs.append((fr[f"s{r['slide']:02d}_cd{c}"], CD_STEP, False)); beeps.append((t, 880, 0.12)); t += CD_STEP
+                cpng = op[f"open_cd{c}"] if first_b else fr[f"s{r['slide']:02d}_cd{c}"]
+                segs.append((cpng, step, False)); beeps.append((t, 880, 0.12)); t += step
 
     cmd = ["ffmpeg", "-y", "-loglevel", "error"]
     for png, dur, _ in segs:
@@ -92,7 +102,11 @@ def render(ep, eid):
     fl = []
     for i, (_, dur, zoom) in enumerate(segs):
         n = int(round(dur * FPS))
-        if zoom:   # 아주 천천히 확대(위 띠까지 같이 — 1.03배 이내라 글자가 잘리지 않는다)
+        if zoom and b:   # B안: 0.25초 동안 1.07배→1배로 '툭' 들어온 뒤 아주 천천히 확대
+            p = int(FPS * 0.25)
+            fl.append(f"[{i}:v]scale=2160:3840,zoompan=z='if(lt(on,{p}),1.07-0.07*on/{p},1+0.02*(on-{p})/{n})':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)'"
+                      f":d=1:s=1080x1920:fps={FPS},trim=end_frame={n},setsar=1[v{i}]")
+        elif zoom:   # 아주 천천히 확대(위 띠까지 같이 — 1.03배 이내라 글자가 잘리지 않는다)
             fl.append(f"[{i}:v]scale=2160:3840,zoompan=z='1+0.03*on/{n}':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)'"
                       f":d=1:s=1080x1920:fps={FPS},trim=end_frame={n},setsar=1[v{i}]")
         else:
@@ -106,7 +120,7 @@ def render(ep, eid):
         ms = int(st * 1000)
         fl.append(f"[{b0 + j}:a]aresample=48000,volume=0.35,afade=t=out:st=0:d=0.35,adelay={ms}|{ms}[b{j}]"); parts.append(f"[b{j}]")
     fl.append("".join(parts) + f"amix=inputs={len(parts)}:normalize=0,apad,atrim=end={t:.3f},loudnorm=I=-14:TP=-1.5:LRA=11[a]")
-    out = ed / "reel" / "reel.mp4"
+    out = ed / "reel" / ("reel_b.mp4" if b else "reel.mp4")
     cmd += ["-filter_complex", ";".join(fl), "-map", "[v]", "-map", "[a]", "-c:v", "libx264", "-preset", "medium", "-crf", "20",
             "-c:a", "aac", "-b:a", "192k", "-ar", "48000", "-movflags", "+faststart", "-t", f"{t:.3f}", str(out)]
     run(cmd)
@@ -136,9 +150,11 @@ def register(ep, eid, out):
 if __name__ == "__main__":
     ap = argparse.ArgumentParser()
     ap.add_argument("id"); ap.add_argument("--voices", action="store_true"); ap.add_argument("--force", action="store_true")
+    ap.add_argument("--b", action="store_true", help="첫 화면 시험안(B안)만 만든다 — 대장에 올리지 않는다")
     a = ap.parse_args()
     ep = json.loads((ROOT / "episodes" / a.id / "episode.json").read_text())
     make_voices(ep, ROOT / "episodes" / a.id / "reel" / "voice", a.force)
     if not a.voices:
-        out = render(ep, a.id)
-        register(ep, a.id, out)
+        out = render(ep, a.id, a.b)
+        if not a.b:
+            register(ep, a.id, out)
