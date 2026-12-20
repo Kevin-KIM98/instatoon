@@ -2,6 +2,7 @@
  "id": "q021",
  "series": "quiz",
  "number": 21,
+ "opening": "b",
  "title": "전기히터와 멀티탭",
  "emoji": "🔌",
  "hook": [

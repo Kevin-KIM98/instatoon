@@ -329,6 +329,11 @@ def report(last=10):
     # fetched_at 은 한국 시간으로 적힌다 → UTC 초로 바꾼다(실행 환경 시간대와 무관하게)
     now = calendar.timegm(time.strptime(d["fetched_at"], "%Y-%m-%d %H:%M")) - 9 * 3600
     titles = {x["id"]: x.get("title", "") for x in items()}
+
+    def opening(lid):   # 첫 화면 A/B 시험(2026-12-20~) — episode.json 의 "opening"
+        ep = ROOT / "episodes" / lid.removesuffix("-reel") / "episode.json"
+        o = json.loads(ep.read_text(encoding="utf-8")).get("opening") if ep.exists() else None
+        return o.upper() if o else ""
     reels = [m for m in d["media"] if m.get("type") == "REELS" and m.get("ledger_id")]
     for m in reels:
         m["age_h"] = (now - calendar.timegm(time.strptime(m["timestamp"][:19], "%Y-%m-%dT%H:%M:%S"))) / 3600
@@ -343,11 +348,22 @@ def report(last=10):
         flag = "올린 직후" if m["age_h"] < 20 else ("노출 없음" if v < 30 else ("잘됨" if med and v >= 2 * med else ""))
         avg = (m.get("ig_reels_avg_watch_time") or 0) / 1000
         print(f"{m['ledger_id']:<10} {titles.get(m['ledger_id'], '')[:16]:<16} {m['age_h']:6.0f}시간 조회 {v:>4} 도달 {m.get('reach') or 0:>4} "
-              f"평균 {avg:4.1f}초 저장 {m.get('saved') or 0} 공유 {m.get('shares') or 0} 좋아요 {m.get('likes') or 0} 댓글 {m.get('comments') or 0}  {flag}")
+              f"평균 {avg:4.1f}초 저장 {m.get('saved') or 0} 공유 {m.get('shares') or 0} 좋아요 {m.get('likes') or 0} 댓글 {m.get('comments') or 0}  {flag}"
+              + (f"  [{opening(m['ledger_id'])}안]" if opening(m["ledger_id"]) else ""))
         if 20 <= m["age_h"] <= 48 and m["ledger_id"] not in day1:
             day1[m["ledger_id"]] = {"measured_at": d["fetched_at"], "age_h": round(m["age_h"]), "views": v, "reach": m.get("reach") or 0,
                                     "avg_watch_s": round(avg, 1), "saved": m.get("saved") or 0, "shares": m.get("shares") or 0,
                                     "likes": m.get("likes") or 0, "comments": m.get("comments") or 0, "flag": flag}
+            if opening(m["ledger_id"]):
+                day1[m["ledger_id"]]["opening"] = opening(m["ledger_id"])
+    ab = {}
+    for r in day1.values():
+        if r.get("opening"):
+            ab.setdefault(r["opening"], []).append(r)
+    if ab:
+        print("첫 화면 A/B 시험(하루 성적): " + " / ".join(
+            f"{k}안 {len(v)}편 평균 시청 {sum(x['avg_watch_s'] for x in v) / len(v):.1f}초 · 조회 평균 {sum(x['views'] for x in v) / len(v):.0f}"
+            for k, v in sorted(ab.items())))
     d1f.write_text(json.dumps(day1, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
 
 

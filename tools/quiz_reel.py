@@ -6,6 +6,10 @@
   python3 tools/quiz_reel.py <id> --voices   음성만 만들기
   python3 tools/quiz_reel.py <id> --b        첫 화면 시험안(B안) → episodes/<id>/reel/reel_b.mp4 (대장에 올리지 않음)
 
+- 첫 화면 A/B 번갈아 시험(2026-12-20 영주 '번갈아 시험해 주세요'): episode.json 에 "opening": "b" 가 있으면
+  reel.mp4 를 B안(전체 화면 질문·0초 목소리·짧은 카운트다운·장 바뀔 때 '툭')으로 만든다. 없거나 "a" 면 지금 방식(A안).
+  q021 부터 회차가 홀수면 "b", 짝수면 "a". 첫날 성적은 ig_publish.py report 가 A/B 로 나눠 보여 준다.
+
 - reel 항목: {"slide": 장 번호, "say": 읽을 문장, "countdown": 3(선택 — 그 장 뒤에 3·2·1 카운트다운과 삐 소리),
              "shared": true(선택 — 매 편 똑같은 문장. 음성을 tools/voice_shared/ 에 두고 다시 쓴다)}
 - 길이: **25초 안팎**(2026-12-12 영주 결정). 다섯 문장으로 쓴다 — ①질문(1장, countdown 3) ②정답(3장) ③이유 한 문장(4장)
@@ -60,7 +64,7 @@ def make_voices(ep, d, force=False):
             f.unlink(); said.pop(f.name, None); idx.write_text(json.dumps(said, ensure_ascii=False, indent=1) + "\n")
 
 
-def render(ep, eid, b=False):
+def render(ep, eid, b=False, name="reel.mp4"):
     ed = ROOT / "episodes" / eid
     vd = ed / "reel" / "voice"
     cd_slide = next((r["slide"] for r in ep["reel"] if r.get("countdown")), None)
@@ -120,7 +124,7 @@ def render(ep, eid, b=False):
         ms = int(st * 1000)
         fl.append(f"[{b0 + j}:a]aresample=48000,volume=0.35,afade=t=out:st=0:d=0.35,adelay={ms}|{ms}[b{j}]"); parts.append(f"[b{j}]")
     fl.append("".join(parts) + f"amix=inputs={len(parts)}:normalize=0,apad,atrim=end={t:.3f},loudnorm=I=-14:TP=-1.5:LRA=11[a]")
-    out = ed / "reel" / ("reel_b.mp4" if b else "reel.mp4")
+    out = ed / "reel" / name
     cmd += ["-filter_complex", ";".join(fl), "-map", "[v]", "-map", "[a]", "-c:v", "libx264", "-preset", "medium", "-crf", "20",
             "-c:a", "aac", "-b:a", "192k", "-ar", "48000", "-movflags", "+faststart", "-t", f"{t:.3f}", str(out)]
     run(cmd)
@@ -155,6 +159,8 @@ if __name__ == "__main__":
     ep = json.loads((ROOT / "episodes" / a.id / "episode.json").read_text())
     make_voices(ep, ROOT / "episodes" / a.id / "reel" / "voice", a.force)
     if not a.voices:
-        out = render(ep, a.id, a.b)
-        if not a.b:
+        if a.b:
+            render(ep, a.id, True, "reel_b.mp4")
+        else:
+            out = render(ep, a.id, ep.get("opening") == "b")
             register(ep, a.id, out)
