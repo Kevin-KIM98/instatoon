@@ -1,0 +1,107 @@
+{
+ "id": "q024",
+ "series": "quiz",
+ "number": 24,
+ "opening": "a",
+ "title": "트리 전구 켜 두고 자기",
+ "emoji": "🎄",
+ "hook": [
+  "반짝이는 트리 전구",
+  "켜 둔 채 자도 될까?"
+ ],
+ "hook_en": "Is it OK to sleep with tree lights on?",
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "연말 화재 안전 O/X",
+   "q": [
+    "트리 전구, 켜 둔 채",
+    "자도 된다?"
+   ],
+   "mark": "켜 둔 채"
+  },
+  {
+   "type": "choices",
+   "title": "여러분의 선택은?",
+   "o": "밤새 켜 둬도\n괜찮다",
+   "x": "자거나 나갈 땐\n꺼야 한다"
+  },
+  {
+   "type": "answer",
+   "ans": "X",
+   "line": "자거나 외출할 땐\n전구를 꺼 주세요"
+  },
+  {
+   "type": "explain",
+   "title": "왜 꺼야 할까?",
+   "points": [
+    "낡거나 상한 전구 줄은\n합선돼 불이 날 수 있어요",
+    "전선 피복이 갈라진 줄은\n불이 날 위험이 커요",
+    "마른 생나무 트리는\n불이 붙으면 아주 위험해요"
+   ],
+   "source": "참고: 미국 소비자제품안전위원회(CPSC)·화재예방협회(NFPA) 연말 안내"
+  },
+  {
+   "type": "tips",
+   "title": "이렇게 하세요",
+   "items": [
+    [
+     "자기 전·외출 전",
+     "전구 전원 끄기"
+    ],
+    [
+     "켜기 전",
+     "전선 갈라짐 확인"
+    ],
+    [
+     "트리 자리",
+     "난방기·초에서 멀리"
+    ]
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "맞히셨나요?",
+   "o": "맞혔다",
+   "x": "틀렸다",
+   "line": "댓글로 O / X 남겨 주세요!",
+   "sub": "트리 켜 두고 자는 친구에게 보내 주세요",
+   "next": "내일도 생활 퀴즈 하나!"
+  }
+ ],
+ "reel": [
+  {
+   "slide": 1,
+   "say": "트리 전구, 켜 둔 채 자도 될까요?",
+   "countdown": 3
+  },
+  {
+   "slide": 3,
+   "say": "정답은 X! 잘 때는 꼭 꺼 주세요."
+  },
+  {
+   "slide": 4,
+   "say": "상한 전구 줄은 합선돼 불이 날 수 있어요."
+  },
+  {
+   "slide": 5,
+   "say": "켜기 전엔 전선이 갈라졌는지 보세요."
+  },
+  {
+   "slide": 6,
+   "say": "댓글에 O, X 남겨 주세요!",
+   "shared": true
+  }
+ ],
+ "caption": "크리스마스 트리 전구, 예뻐서 밤새 켜 두고 자도 괜찮을까요? 🎄 정답과 안전하게 즐기는 법은 넘겨서 확인!\n\n맞히셨다면 O, 틀리셨다면 X — 댓글로 알려 주세요!",
+ "reel_caption": "크리스마스 트리 전구, 켜 둔 채 자도 될까? 🔊 3초 안에 맞혀 보세요!\n\n트리 켜 두고 자는 친구에게도 보내 주세요. 맞히셨다면 O, 틀리셨다면 X — 댓글로!",
+ "hashtags": "#크리스마스트리 #트리전구 #연말안전 #성탄절",
+ "sources": [
+  "https://www.cpsc.gov/Newsroom/News-Releases/2005/CPSC-Announces-Holiday-Season-Decorating-Safety-Tips",
+  "https://www.cpsc.gov/Newsroom/News-Releases/2009/CPSC-Releases-Dos-and-Donts-of-Holiday-Decorating",
+  "https://portal.ct.gov/CFPC/_old/CT-Fire-Academy/General-Information/2011-Christmas-Tree-Safety",
+  "https://montgomerycountymd.gov/mcfrs-info/Resources/Files/TipSheets/Korean/holiday_safety_Korean_2024_final.pdf",
+  "https://www.mass.gov/news/state-fire-marshal-reminds-residents-of-christmas-tree-fire-hazards"
+ ],
+ "verified": "2026-12-22 검색 확인(원문은 열지 않고 검색 요약으로 확인): 미국 소비자제품안전위원회(CPSC) 연말 장식 안전 보도자료 — 잠자리에 들거나 집을 나설 때 장식 전구를 모두 끌 것, 전구 줄이 합선돼 불이 날 수 있다. 난방된 방에서는 생나무가 빨리 마르므로 받침대에 물을 채우고 벽난로·라디에이터에서 멀리 둘 것. 미국 화재예방협회(NFPA) 안내(코네티컷 소방학교 게재) — 외출하거나 잠자리에 들기 전 트리 전구를 끌 것, 마른 트리는 매우 위험. 몬트고메리 카운티 소방청 한국어 안내 — 트리를 벽난로·라디에이터·히터·초 등 열원에서 떨어뜨릴 것. 호주 빅토리아 소방청·국내 보도 — 전선이 갈라진 줄·빠진 전구 확인. 국내 소방청·국가기술표준원 원문은 찾지 못해 출처로 쓰지 않았다. 화재 건수·거리 숫자는 쓰지 않았다."
+}
