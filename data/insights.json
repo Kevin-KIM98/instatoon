@@ -1,7 +1,30 @@
 {
- "fetched_at": "2026-12-21 20:39",
+ "fetched_at": "2026-12-22 07:56",
  "note": "",
  "media": [
+  {
+   "ledger_id": "q022-reel",
+   "permalink": "https://www.instagram.com/reel/DhOmW4-hgGt/",
+   "type": "REELS",
+   "timestamp": "2026-12-21T22:55:40+0000",
+   "likes": 0,
+   "comments": 0,
+   "caption_head": "가스레인지에 냄비 올려 두고 잠깐 자리 비워도 될까? 🔊 3초 안에 맞혀 보세요!",
+   "shared_to_feed": true,
+   "comment_enabled": true,
+   "has_media_url": true,
+   "has_thumbnail": true,
+   "boost": {
+    "eligible_to_boost": true
+   },
+   "views": 0,
+   "reach": 0,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 0,
+   "ig_reels_avg_watch_time": 0,
+   "ig_reels_video_view_total_time": 0
+  },
   {
    "ledger_id": "q021-reel",
    "permalink": "https://www.instagram.com/reel/DhMBglqhLm6/",
@@ -17,13 +40,13 @@
    "boost": {
     "eligible_to_boost": true
    },
-   "views": 24,
-   "reach": 22,
+   "views": 40,
+   "reach": 33,
    "saved": 0,
    "shares": 0,
    "total_interactions": 0,
-   "ig_reels_avg_watch_time": 2444,
-   "ig_reels_video_view_total_time": 53783
+   "ig_reels_avg_watch_time": 4135,
+   "ig_reels_video_view_total_time": 140597
   },
   {
    "ledger_id": "q020-reel",
@@ -884,27 +907,6 @@
    "total_interactions": 0,
    "ig_reels_avg_watch_time": 2595,
    "ig_reels_video_view_total_time": 205048
-  },
-  {
-   "ledger_id": "tn006",
-   "permalink": "https://www.instagram.com/p/DfkiMNuDaov/",
-   "type": "FEED",
-   "timestamp": "2026-11-10T18:19:23+0000",
-   "likes": 0,
-   "comments": 0,
-   "caption_head": "처음엔 하악질, 다음 날엔 코 뽀뽀 🐶🐱 보리와 버터의 첫 만남",
-   "shared_to_feed": null,
-   "comment_enabled": true,
-   "has_media_url": true,
-   "has_thumbnail": false,
-   "boost": {
-    "eligible_to_boost": true
-   },
-   "views": 3,
-   "reach": 1,
-   "saved": 0,
-   "shares": 0,
-   "total_interactions": 0
   }
  ]
 }
