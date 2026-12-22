@@ -1,7 +1,30 @@
 {
- "fetched_at": "2026-12-22 20:39",
+ "fetched_at": "2026-12-23 07:55",
  "note": "",
  "media": [
+  {
+   "ledger_id": "q023-reel",
+   "permalink": "https://www.instagram.com/reel/DhRLHRzt0t6/",
+   "type": "REELS",
+   "timestamp": "2026-12-22T22:55:20+0000",
+   "likes": 0,
+   "comments": 0,
+   "caption_head": "일산화탄소, 냄새로 알아챌 수 있을까? 🔊 3초 안에 맞혀 보세요!",
+   "shared_to_feed": true,
+   "comment_enabled": true,
+   "has_media_url": true,
+   "has_thumbnail": true,
+   "boost": {
+    "eligible_to_boost": true
+   },
+   "views": 0,
+   "reach": 0,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 0,
+   "ig_reels_avg_watch_time": 0,
+   "ig_reels_video_view_total_time": 0
+  },
   {
    "ledger_id": "q022-reel",
    "permalink": "https://www.instagram.com/reel/DhOmW4-hgGt/",
@@ -884,29 +907,6 @@
    "saved": 0,
    "shares": 0,
    "total_interactions": 0
-  },
-  {
-   "ledger_id": "tn004-reel",
-   "permalink": "https://www.instagram.com/reel/DfmAnTdSL4k/",
-   "type": "REELS",
-   "timestamp": "2026-11-11T08:04:51+0000",
-   "likes": 0,
-   "comments": 0,
-   "caption_head": "회의 중에 난입한 강아지와 고양이 🔊 소리 켜고 보세요!",
-   "shared_to_feed": true,
-   "comment_enabled": true,
-   "has_media_url": true,
-   "has_thumbnail": true,
-   "boost": {
-    "eligible_to_boost": true
-   },
-   "views": 81,
-   "reach": 77,
-   "saved": 0,
-   "shares": 0,
-   "total_interactions": 0,
-   "ig_reels_avg_watch_time": 2595,
-   "ig_reels_video_view_total_time": 205048
   }
  ]
 }
