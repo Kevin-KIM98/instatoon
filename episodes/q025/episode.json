@@ -1,0 +1,107 @@
+{
+ "id": "q025",
+ "series": "quiz",
+ "number": 25,
+ "opening": "b",
+ "title": "촛불 켜 두고 자리 비우기",
+ "emoji": "🕯️",
+ "hook": [
+  "분위기 내는 촛불",
+  "잠깐이면 켜 둬도 될까?"
+ ],
+ "hook_en": "Is it OK to leave a candle burning for a moment?",
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "연말 화재 안전 O/X",
+   "q": [
+    "촛불, 잠깐 켜 둔 채",
+    "자리 비워도 된다?"
+   ],
+   "mark": "잠깐"
+  },
+  {
+   "type": "choices",
+   "title": "여러분의 선택은?",
+   "o": "잠깐이면\n괜찮다",
+   "x": "잠깐이라도\n꺼야 한다"
+  },
+  {
+   "type": "answer",
+   "ans": "X",
+   "line": "자리를 뜰 땐\n잠깐이라도 꺼 주세요"
+  },
+  {
+   "type": "explain",
+   "title": "왜 꺼야 할까?",
+   "points": [
+    "촛불 화재는 켜 둔 채 잠들거나\n자리를 비웠을 때 가장 많이 나요",
+    "초가 넘어지거나 커튼·종이에\n옮겨붙으면 금방 번져요",
+    "자는 곳·사람이 다니는 곳엔\n두지 않는 게 좋아요"
+   ],
+   "source": "참고: 소방청 촛불·향초 화재 예방 안내, 미국 소방청(USFA)·NFPA"
+  },
+  {
+   "type": "tips",
+   "title": "이렇게 하세요",
+   "items": [
+    [
+     "나갈 때·잘 때",
+     "촛불 완전히 끄기"
+    ],
+    [
+     "받침대",
+     "넘어지지 않는 불연 재질"
+    ],
+    [
+     "주변",
+     "커튼·종이와 멀리"
+    ]
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "맞히셨나요?",
+   "o": "맞혔다",
+   "x": "틀렸다",
+   "line": "댓글로 O / X 남겨 주세요!",
+   "sub": "향초 좋아하는 친구에게 보내 주세요",
+   "next": "내일도 생활 퀴즈 하나!"
+  }
+ ],
+ "reel": [
+  {
+   "slide": 1,
+   "say": "촛불, 잠깐이면 켜 두고 자리 비워도 될까요?",
+   "countdown": 3
+  },
+  {
+   "slide": 3,
+   "say": "정답은 X! 잠깐이라도 꺼 주세요."
+  },
+  {
+   "slide": 4,
+   "say": "촛불 화재는 자리를 비웠을 때 가장 많이 나요."
+  },
+  {
+   "slide": 5,
+   "say": "나갈 때나 잘 때는 완전히 끄세요."
+  },
+  {
+   "slide": 6,
+   "say": "댓글에 O, X 남겨 주세요!",
+   "shared": true
+  }
+ ],
+ "caption": "향초·촛불, 잠깐 다녀올 거면 켜 둬도 괜찮을까요? 🕯️ 정답과 안전하게 쓰는 법은 넘겨서 확인!\n\n맞히셨다면 O, 틀리셨다면 X — 댓글로 알려 주세요!",
+ "reel_caption": "촛불, 잠깐이면 켜 둔 채 자리 비워도 될까? 🔊 3초 안에 맞혀 보세요!\n\n향초 좋아하는 친구에게도 보내 주세요. 맞히셨다면 O, 틀리셨다면 X — 댓글로!",
+ "hashtags": "#향초 #캔들 #촛불안전 #연말파티 #화재예방",
+ "sources": [
+  "https://m.korea.kr/briefing/pressReleaseView.do?newsId=156530922",
+  "https://www.usfa.fema.gov/prevention/home-fires/prevent-fires/candle",
+  "https://firemarshal.ks.gov/195/Candle-Safety",
+  "https://www.michigan.gov/documents/lara/NFPA._Candle_tip_sheet._7.2019._MIPLogo._ECS._Final_663846_7.pdf",
+  "https://montgomerycountymd.gov/mcfrs-info/Resources/Files/TipSheets/Korean/Candle%20Safety_Korean_2024_final.pdf"
+ ],
+ "verified": "2026-12-23 검색 확인(원문은 열지 않고 검색 요약으로 확인): 소방청 보도자료(2022-10, 정책브리핑) — 촛불·향초 화재 원인은 켜 둔 채 잠을 자거나 자리를 비운 상태에서 난 경우가 가장 많았다, 예방 수칙: 외출·취침 전 촛불 끄기, 받침대에 고정하고 넘어져도 안전한 크기의 불연 재질 받침대 쓰기, 사람이 다니지 않는 곳에 두기. 미국 소방청(USFA) — 방이나 집을 떠날 때, 잠자리에 들 때 촛불을 끌 것. 캔자스 소방청·NFPA 안내 — 자리를 뜨거나 잘 때 끄고, 잠들 수 있는 침실 등에서는 쓰지 말 것. NFPA — 가연물이 초에 너무 가까이 있을 때 화재가 많이 난다. 비율·건수 숫자는 카드·음성에 쓰지 않았다."
+}
