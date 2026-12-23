@@ -1,7 +1,30 @@
 {
- "fetched_at": "2026-12-23 20:39",
+ "fetched_at": "2026-12-24 07:56",
  "note": "",
  "media": [
+  {
+   "ledger_id": "q024-reel",
+   "permalink": "https://www.instagram.com/reel/DhTv6IjxCKh/",
+   "type": "REELS",
+   "timestamp": "2026-12-23T22:55:21+0000",
+   "likes": 0,
+   "comments": 0,
+   "caption_head": "크리스마스 트리 전구, 켜 둔 채 자도 될까? 🔊 3초 안에 맞혀 보세요!",
+   "shared_to_feed": true,
+   "comment_enabled": true,
+   "has_media_url": true,
+   "has_thumbnail": true,
+   "boost": {
+    "eligible_to_boost": true
+   },
+   "views": 0,
+   "reach": 0,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 0,
+   "ig_reels_avg_watch_time": 0,
+   "ig_reels_video_view_total_time": 0
+  },
   {
    "ledger_id": "q023-reel",
    "permalink": "https://www.instagram.com/reel/DhRLHRzt0t6/",
@@ -882,27 +905,6 @@
     "eligible_to_boost": true
    },
    "views": 5,
-   "reach": 1,
-   "saved": 0,
-   "shares": 0,
-   "total_interactions": 0
-  },
-  {
-   "ledger_id": "tn007",
-   "permalink": "https://www.instagram.com/p/DfmS0UdmmMt/",
-   "type": "FEED",
-   "timestamp": "2026-11-11T10:43:32+0000",
-   "likes": 0,
-   "comments": 0,
-   "caption_head": "보물 자랑하다가 보물 뺏긴 보리 🧸 버터는 오늘도 한 수 위",
-   "shared_to_feed": null,
-   "comment_enabled": true,
-   "has_media_url": true,
-   "has_thumbnail": false,
-   "boost": {
-    "eligible_to_boost": true
-   },
-   "views": 2,
    "reach": 1,
    "saved": 0,
    "shares": 0,

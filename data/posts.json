@@ -1416,10 +1416,12 @@
   ],
   "kind": "reel",
   "no_fixed_tags": true,
-  "status": "승인",
-  "url": "",
+  "status": "게시완료",
+  "url": "https://www.instagram.com/reel/DhTv6IjxCKh/",
   "approved_at": "2026-12-21 22:58",
-  "approved_note": "2026-11-02 영주 자동 게시 지시 — A안(짝수 회차), 20.1초, 프레임·무음 없음·음량 -15.6dB·받아쓰기 대본과 일치 확인"
+  "approved_note": "2026-11-02 영주 자동 게시 지시 — A안(짝수 회차), 20.1초, 프레임·무음 없음·음량 -15.6dB·받아쓰기 대본과 일치 확인",
+  "posted_at": "2026-12-24 07:55",
+  "memo": "API 게시 2026-12-24 07:55 media_id 18100489715175605"
  },
  {
   "id": "q025",
