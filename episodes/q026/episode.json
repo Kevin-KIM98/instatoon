@@ -1,0 +1,108 @@
+{
+ "id": "q026",
+ "series": "quiz",
+ "number": 26,
+ "opening": "a",
+ "title": "전기장판 접어서 보관하기",
+ "emoji": "🛏️",
+ "hook": [
+  "자리 차지하는 전기장판",
+  "착착 접어 둬도 될까?"
+ ],
+ "hook_en": "Is it OK to fold an electric blanket for storage?",
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "난방용품 안전 O/X",
+   "q": [
+    "전기장판,",
+    "접어서 보관해도 된다?"
+   ],
+   "mark": "접어서"
+  },
+  {
+   "type": "choices",
+   "title": "여러분의 선택은?",
+   "o": "접어서 넣어도\n괜찮다",
+   "x": "접지 말고\n말아서 둔다"
+  },
+  {
+   "type": "answer",
+   "ans": "X",
+   "line": "접지 말고\n느슨하게 말아 두세요"
+  },
+  {
+   "type": "explain",
+   "title": "왜 접으면 안 될까?",
+   "points": [
+    "접힌 자리에서 속 열선이\n꺾이거나 상할 수 있어요",
+    "겉은 멀쩡해 보여도\n안에서 손상이 생길 수 있어요",
+    "상한 열선은 과열·화재로\n이어질 수 있어요"
+   ],
+   "source": "참고: 영국 소방청(체셔·도싯) 안내, 미국 메인주 소방청"
+  },
+  {
+   "type": "tips",
+   "title": "이렇게 하세요",
+   "items": [
+    [
+     "넣기 전",
+     "식힌 뒤 느슨하게 말기"
+    ],
+    [
+     "보관",
+     "무거운 것 올리지 않기"
+    ],
+    [
+     "꺼낼 때",
+     "탄 자국·꺾임 확인"
+    ]
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "맞히셨나요?",
+   "o": "맞혔다",
+   "x": "틀렸다",
+   "line": "댓글로 O / X 남겨 주세요!",
+   "sub": "전기장판 쓰는 가족에게 보내 주세요",
+   "next": "내일도 생활 퀴즈 하나!"
+  }
+ ],
+ "reel": [
+  {
+   "slide": 1,
+   "say": "전기장판, 접어서 보관해도 될까요?",
+   "countdown": 3
+  },
+  {
+   "slide": 3,
+   "say": "정답은 X! 느슨하게 말아 두세요."
+  },
+  {
+   "slide": 4,
+   "say": "접힌 자리에서 속 열선이 상할 수 있어요."
+  },
+  {
+   "slide": 5,
+   "say": "꺼낼 땐 탄 자국이 없는지 보세요."
+  },
+  {
+   "slide": 6,
+   "say": "댓글에 O, X 남겨 주세요!",
+   "shared": true
+  }
+ ],
+ "caption": "전기장판, 자리 차지한다고 착착 접어서 넣어 두셨나요? 🛏️ 정답과 안전하게 보관하는 법은 넘겨서 확인!\n\n맞히셨다면 O, 틀리셨다면 X — 댓글로 알려 주세요!",
+ "reel_caption": "전기장판, 접어서 보관해도 될까? 🔊 3초 안에 맞혀 보세요!\n\n전기장판 쓰는 가족에게도 보내 주세요. 맞히셨다면 O, 틀리셨다면 X — 댓글로!",
+ "hashtags": "#전기장판 #전기요 #난방용품 #살림꿀팁",
+ "sources": [
+  "https://www.cheshirefire.gov.uk/your-safety/home-safety/fire-safety-in-the-home/electrical-fire-safety/electric-blankets/",
+  "https://www.dsfire.gov.uk/node/12176/printable/print",
+  "https://www.maine.gov/dps/fmo/sites/maine.gov.dps.fmo/files/inline-files/electric_blanket_safety.pdf",
+  "https://www.lichfielddc.gov.uk/community/protect-home-fires-resources/8",
+  "https://gov.je/StayingSafe/FireSafety/Home/Pages/ElectricBlankets.aspx",
+  "https://www.newsis.com/view/NISX20260102_0003462827"
+ ],
+ "verified": "2026-12-24 검색 확인(원문은 열지 않고 검색 요약으로 확인): 미국 메인주 소방청 전기장판 안전 안내 — 접으면 속 전선이 상할 수 있다. 영국 도싯·윌트셔 소방청 — 평평하게 보관. 영국 리치필드 시의회(가정 화재 예방 자료) — 느슨하게 말고 접거나 구기지 말 것. 영국 체셔 소방청 — 식힌 뒤 서늘하고 건조한 곳에, 위에 무거운 것을 올리지 말 것. 저지섬 정부 안내도 보관법을 안내. 국내 보도(한국소비자원 자료 인용) — 접어 보관하면 열선이 꺾이거나 끊어질 수 있고 겉으로 흔적이 없어도 속이 상할 수 있다, 탄 냄새·꺾임이 있으면 쓰지 말 것. 국가기술표준원·한국소비자원 원문은 찾지 못해 해외 공공 소방 기관 자료를 주 출처로 썼다. 상담 건수·비율 숫자는 쓰지 않았다."
+}
