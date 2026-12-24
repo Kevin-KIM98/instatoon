@@ -1,7 +1,30 @@
 {
- "fetched_at": "2026-12-24 20:39",
+ "fetched_at": "2026-12-25 07:57",
  "note": "",
  "media": [
+  {
+   "ledger_id": "q025-reel",
+   "permalink": "https://www.instagram.com/reel/DhWUzCuhM13/",
+   "type": "REELS",
+   "timestamp": "2026-12-24T22:56:11+0000",
+   "likes": 0,
+   "comments": 0,
+   "caption_head": "촛불, 잠깐이면 켜 둔 채 자리 비워도 될까? 🔊 3초 안에 맞혀 보세요!",
+   "shared_to_feed": true,
+   "comment_enabled": true,
+   "has_media_url": true,
+   "has_thumbnail": true,
+   "boost": {
+    "eligible_to_boost": true
+   },
+   "views": 0,
+   "reach": 0,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 0,
+   "ig_reels_avg_watch_time": 0,
+   "ig_reels_video_view_total_time": 0
+  },
   {
    "ledger_id": "q024-reel",
    "permalink": "https://www.instagram.com/reel/DhTv6IjxCKh/",
@@ -17,13 +40,13 @@
    "boost": {
     "eligible_to_boost": true
    },
-   "views": 106,
-   "reach": 95,
+   "views": 110,
+   "reach": 100,
    "saved": 0,
    "shares": 0,
    "total_interactions": 0,
-   "ig_reels_avg_watch_time": 5295,
-   "ig_reels_video_view_total_time": 492497
+   "ig_reels_avg_watch_time": 5113,
+   "ig_reels_video_view_total_time": 501160
   },
   {
    "ledger_id": "q023-reel",
@@ -888,27 +911,6 @@
    "total_interactions": 0,
    "ig_reels_avg_watch_time": 3848,
    "ig_reels_video_view_total_time": 573482
-  },
-  {
-   "ledger_id": "tn008",
-   "permalink": "https://www.instagram.com/p/Dfo3wrwkz2J/",
-   "type": "FEED",
-   "timestamp": "2026-11-12T10:44:50+0000",
-   "likes": 0,
-   "comments": 0,
-   "caption_head": "숨바꼭질 중 엉덩이만 숨긴 보리, 그리고 같이 들켜 버린 버터 🙈",
-   "shared_to_feed": null,
-   "comment_enabled": true,
-   "has_media_url": true,
-   "has_thumbnail": false,
-   "boost": {
-    "eligible_to_boost": true
-   },
-   "views": 5,
-   "reach": 1,
-   "saved": 0,
-   "shares": 0,
-   "total_interactions": 0
   }
  ]
 }
