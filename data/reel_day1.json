@@ -170,5 +170,18 @@
   "comments": 0,
   "flag": "",
   "opening": "A"
+ },
+ "q025-reel": {
+  "measured_at": "2026-12-26 07:56",
+  "age_h": 24,
+  "views": 117,
+  "reach": 104,
+  "avg_watch_s": 4.6,
+  "saved": 0,
+  "shares": 0,
+  "likes": 0,
+  "comments": 0,
+  "flag": "",
+  "opening": "B"
  }
 }
