@@ -1,7 +1,30 @@
 {
- "fetched_at": "2026-12-25 20:39",
+ "fetched_at": "2026-12-26 07:56",
  "note": "",
  "media": [
+  {
+   "ledger_id": "q026-reel",
+   "permalink": "https://www.instagram.com/reel/DhY5j0DBJA7/",
+   "type": "REELS",
+   "timestamp": "2026-12-25T22:55:55+0000",
+   "likes": 0,
+   "comments": 0,
+   "caption_head": "전기장판, 접어서 보관해도 될까? 🔊 3초 안에 맞혀 보세요!",
+   "shared_to_feed": true,
+   "comment_enabled": true,
+   "has_media_url": true,
+   "has_thumbnail": true,
+   "boost": {
+    "eligible_to_boost": true
+   },
+   "views": 0,
+   "reach": 0,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 0,
+   "ig_reels_avg_watch_time": 0,
+   "ig_reels_video_view_total_time": 0
+  },
   {
    "ledger_id": "q025-reel",
    "permalink": "https://www.instagram.com/reel/DhWUzCuhM13/",
@@ -17,13 +40,13 @@
    "boost": {
     "eligible_to_boost": true
    },
-   "views": 14,
-   "reach": 13,
+   "views": 117,
+   "reach": 104,
    "saved": 0,
    "shares": 0,
    "total_interactions": 0,
-   "ig_reels_avg_watch_time": 4051,
-   "ig_reels_video_view_total_time": 52668
+   "ig_reels_avg_watch_time": 4641,
+   "ig_reels_video_view_total_time": 478113
   },
   {
    "ledger_id": "q024-reel",
@@ -40,13 +63,13 @@
    "boost": {
     "eligible_to_boost": true
    },
-   "views": 110,
-   "reach": 100,
+   "views": 111,
+   "reach": 101,
    "saved": 0,
    "shares": 0,
    "total_interactions": 0,
-   "ig_reels_avg_watch_time": 5113,
-   "ig_reels_video_view_total_time": 501160
+   "ig_reels_avg_watch_time": 5069,
+   "ig_reels_video_view_total_time": 501835
   },
   {
    "ledger_id": "q023-reel",
@@ -888,29 +911,6 @@
    "saved": 0,
    "shares": 0,
    "total_interactions": 0
-  },
-  {
-   "ledger_id": "tn005-reel",
-   "permalink": "https://www.instagram.com/reel/Dfo4F5LMyx9/",
-   "type": "REELS",
-   "timestamp": "2026-11-12T10:48:22+0000",
-   "likes": 0,
-   "comments": 0,
-   "caption_head": "밥 시간 1분 전 세상이 무너진 강아지 🔊 소리 켜고 보세요!",
-   "shared_to_feed": true,
-   "comment_enabled": true,
-   "has_media_url": true,
-   "has_thumbnail": true,
-   "boost": {
-    "eligible_to_boost": true
-   },
-   "views": 169,
-   "reach": 147,
-   "saved": 0,
-   "shares": 0,
-   "total_interactions": 0,
-   "ig_reels_avg_watch_time": 3848,
-   "ig_reels_video_view_total_time": 573482
   }
  ]
 }
