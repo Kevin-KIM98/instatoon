@@ -1605,5 +1605,40 @@
   "url": "",
   "approved_at": "2026-12-26 22:59",
   "approved_note": "2026-11-02 영주 자동 게시 지시 — B안(홀수 회차), 20.6초, 첫 화면 두 줄·카운트다운·설명 장 프레임·무음 없음·음량 -15.4dB·받아쓰기 대본과 일치 확인"
+ },
+ {
+  "id": "q030",
+  "title": "떡이 목에 걸렸을 때",
+  "caption": "떡국 먹다 떡이 목에 걸렸는데 기침은 나온다면, 바로 하임리히법을 해야 할까요? 🍡 정답과 순서는 넘겨서 확인!\n\n맞히셨다면 O, 틀리셨다면 X — 댓글로 알려 주세요!",
+  "hashtags": "#하임리히법 #응급처치 #떡국 #새해안전",
+  "files": [
+   "episodes/q030/out/01.jpg",
+   "episodes/q030/out/02.jpg",
+   "episodes/q030/out/03.jpg",
+   "episodes/q030/out/04.jpg",
+   "episodes/q030/out/05.jpg",
+   "episodes/q030/out/06.jpg"
+  ],
+  "kind": "carousel",
+  "no_fixed_tags": true,
+  "status": "승인",
+  "url": "",
+  "approved_at": "2026-12-27 22:58",
+  "approved_note": "2026-11-02 영주 자동 게시 지시 — 6장 직접 확인(넘침·줄바꿈 없음). 캐러셀은 중지 중이라 올리지 않음"
+ },
+ {
+  "id": "q030-reel",
+  "title": "떡이 목에 걸렸을 때 (릴스)",
+  "caption": "떡이 걸려도 기침이 나면, 바로 하임리히법? 🔊 3초 안에 맞혀 보세요!\n\n부모님께도 꼭 보내 주세요. 맞히셨다면 O, 틀리셨다면 X — 댓글로!",
+  "hashtags": "#하임리히법 #응급처치 #떡국 #새해안전",
+  "files": [
+   "episodes/q030/reel/reel.mp4"
+  ],
+  "kind": "reel",
+  "no_fixed_tags": true,
+  "status": "승인",
+  "url": "",
+  "approved_at": "2026-12-27 23:00",
+  "approved_note": "2026-11-02 영주 자동 게시 지시 — A안(짝수 회차), 21.4초, 프레임·무음 없음·음량 -15.5dB·받아쓰기 대본과 일치 확인"
  }
 ]
