@@ -1,7 +1,30 @@
 {
- "fetched_at": "2026-12-27 20:39",
+ "fetched_at": "2026-12-28 07:56",
  "note": "",
  "media": [
+  {
+   "ledger_id": "q028-reel",
+   "permalink": "https://www.instagram.com/reel/DheDILpPDJC/",
+   "type": "REELS",
+   "timestamp": "2026-12-27T22:55:39+0000",
+   "likes": 0,
+   "comments": 0,
+   "caption_head": "모임 음식, 실온에 반나절 둬도 괜찮을까? 🔊 3초 안에 맞혀 보세요!",
+   "shared_to_feed": true,
+   "comment_enabled": true,
+   "has_media_url": true,
+   "has_thumbnail": true,
+   "boost": {
+    "eligible_to_boost": true
+   },
+   "views": 0,
+   "reach": 0,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 0,
+   "ig_reels_avg_watch_time": 0,
+   "ig_reels_video_view_total_time": 0
+  },
   {
    "ledger_id": "q027-reel",
    "permalink": "https://www.instagram.com/reel/DhbeQSahses/",
@@ -17,13 +40,13 @@
    "boost": {
     "eligible_to_boost": true
    },
-   "views": 61,
-   "reach": 60,
+   "views": 72,
+   "reach": 71,
    "saved": 0,
    "shares": 0,
    "total_interactions": 0,
-   "ig_reels_avg_watch_time": 1914,
-   "ig_reels_video_view_total_time": 114860
+   "ig_reels_avg_watch_time": 1985,
+   "ig_reels_video_view_total_time": 140995
   },
   {
    "ledger_id": "q026-reel",
@@ -892,27 +915,6 @@
    "total_interactions": 0,
    "ig_reels_avg_watch_time": 1263,
    "ig_reels_video_view_total_time": 130181
-  },
-  {
-   "ledger_id": "tn010",
-   "permalink": "https://www.instagram.com/p/DfuBSjlDXsz/",
-   "type": "FEED",
-   "timestamp": "2026-11-14T10:44:18+0000",
-   "likes": 0,
-   "comments": 0,
-   "caption_head": "집사가 나간 지 5분, 보리는 벌써 세상이 끝났고 버터는 '지나가던 길'이래요 🚪",
-   "shared_to_feed": null,
-   "comment_enabled": true,
-   "has_media_url": true,
-   "has_thumbnail": false,
-   "boost": {
-    "eligible_to_boost": true
-   },
-   "views": 2,
-   "reach": 1,
-   "saved": 0,
-   "shares": 0,
-   "total_interactions": 0
   }
  ]
 }

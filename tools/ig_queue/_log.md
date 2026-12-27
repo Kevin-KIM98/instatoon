@@ -64,3 +64,4 @@
 - 2026-12-25 07:56 · q025-reel · https://www.instagram.com/reel/DhWUzCuhM13/ · AI 레이블 켜기 필요
 - 2026-12-26 07:56 · q026-reel · https://www.instagram.com/reel/DhY5j0DBJA7/ · AI 레이블 켜기 필요
 - 2026-12-27 07:55 · q027-reel · https://www.instagram.com/reel/DhbeQSahses/ · AI 레이블 켜기 필요
+- 2026-12-28 07:55 · q028-reel · https://www.instagram.com/reel/DheDILpPDJC/ · AI 레이블 켜기 필요
