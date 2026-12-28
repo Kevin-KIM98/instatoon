@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-28 07:56",
+ "fetched_at": "2026-12-28 20:40",
  "note": "",
  "media": [
   {
@@ -7,7 +7,7 @@
    "permalink": "https://www.instagram.com/reel/DheDILpPDJC/",
    "type": "REELS",
    "timestamp": "2026-12-27T22:55:39+0000",
-   "likes": 0,
+   "likes": 1,
    "comments": 0,
    "caption_head": "모임 음식, 실온에 반나절 둬도 괜찮을까? 🔊 3초 안에 맞혀 보세요!",
    "shared_to_feed": true,
@@ -17,13 +17,13 @@
    "boost": {
     "eligible_to_boost": true
    },
-   "views": 0,
-   "reach": 0,
+   "views": 105,
+   "reach": 102,
    "saved": 0,
    "shares": 0,
-   "total_interactions": 0,
-   "ig_reels_avg_watch_time": 0,
-   "ig_reels_video_view_total_time": 0
+   "total_interactions": 1,
+   "ig_reels_avg_watch_time": 2859,
+   "ig_reels_video_view_total_time": 297400
   },
   {
    "ledger_id": "q027-reel",
@@ -45,8 +45,8 @@
    "saved": 0,
    "shares": 0,
    "total_interactions": 0,
-   "ig_reels_avg_watch_time": 1985,
-   "ig_reels_video_view_total_time": 140995
+   "ig_reels_avg_watch_time": 2083,
+   "ig_reels_video_view_total_time": 150045
   },
   {
    "ledger_id": "q026-reel",
@@ -68,8 +68,8 @@
    "saved": 0,
    "shares": 0,
    "total_interactions": 0,
-   "ig_reels_avg_watch_time": 2122,
-   "ig_reels_video_view_total_time": 14860
+   "ig_reels_avg_watch_time": 3384,
+   "ig_reels_video_view_total_time": 27078
   },
   {
    "ledger_id": "q025-reel",
@@ -91,8 +91,8 @@
    "saved": 0,
    "shares": 0,
    "total_interactions": 0,
-   "ig_reels_avg_watch_time": 4641,
-   "ig_reels_video_view_total_time": 478113
+   "ig_reels_avg_watch_time": 4732,
+   "ig_reels_video_view_total_time": 492207
   },
   {
    "ledger_id": "q024-reel",
