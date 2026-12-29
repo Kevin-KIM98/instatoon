@@ -222,5 +222,18 @@
   "comments": 0,
   "flag": "",
   "opening": "A"
+ },
+ "q029-reel": {
+  "measured_at": "2026-12-30 07:56",
+  "age_h": 24,
+  "views": 19,
+  "reach": 20,
+  "avg_watch_s": 2.5,
+  "saved": 0,
+  "shares": 0,
+  "likes": 0,
+  "comments": 0,
+  "flag": "노출 없음",
+  "opening": "B"
  }
 }
