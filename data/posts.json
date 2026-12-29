@@ -1,1682 +1,1682 @@
 [
-  {
-    "id": "ep001",
-    "title": "PC 없이 인스타툰 계정 하나 만들 수 있을까?",
-    "caption": "폰만으로 인스타툰 계정을 굴릴 수 있을까? 해 보니 처음 설정은 PC가 필요했어요.\n\n실제 순서\n1) 인스타 크리에이터 계정\n2) 페이스북 페이지 연결\n3) Meta 개발자 앱 + 페이지 토큰\n4) GitHub Actions 예약 게시\n5) Cloudflare Pages 이미지 주소\n\n걸린 시간 약 50분 · 추가 비용 0원 (실제 기록, 원래 쓰던 구독은 제외)\n이름 후보는 두 번 퇴짜 놓고 세 번째에 골랐고, 첫 핸들 'solo.inc' 는 이미 쓰이고 있어서 @soloinc.official 로.\n\n쓴 도구: Claude(대본·설정 안내), 무료 이미지 생성 모델(그림), Meta Graph API, GitHub Actions, Cloudflare Pages\n핵심 프롬프트 일부: \"simple clean black line art, single accent color warm orange\"\n\n나중에 따라 하실 분은 저장해 두세요.",
-    "hashtags": "#AI부업 #1인기업 #업무자동화 #일상툰",
-    "files": [
-      "episodes/ep001/out/01.jpg",
-      "episodes/ep001/out/02.jpg",
-      "episodes/ep001/out/03.jpg",
-      "episodes/ep001/out/04.jpg",
-      "episodes/ep001/out/05.jpg",
-      "episodes/ep001/out/06.jpg"
-    ],
-    "kind": "carousel",
-    "status": "게시완료",
-    "url": "https://www.instagram.com/p/DfQOPCFmV55/",
-    "approved_at": "2026-11-02 20:58",
-    "approved_note": "2026-11-02 채팅: 영주 '삭제했어요, 다시 올려 주세요' (말풍선 그림 기준 배치본)",
-    "memo": "API 게시 2026-11-02 22:37 media_id 18094834799176680 / 첫 게시 https://www.instagram.com/p/DfPbgqFjs8k/ 는 말풍선 위치 문제로 영주가 2026-11-02 앱에서 삭제 → 재게시 / API 게시 2026-11-03 06:00 media_id 18118720384994757"
-  },
-  {
-    "id": "ep001-reel",
-    "title": "폰으로 인스타툰 계정 만들기 (릴스)",
-    "caption": "폰만으로 인스타툰 계정, 혼자 굴릴 수 있을까? 20초 요약.\n\n이름 후보 두 번 퇴짜 → 세 번째에 고른 이름은 이미 누가 쓰는 중 → 자동 게시까지 연결할 곳만 5군데.\n걸린 시간 약 50분 · 추가 비용 0원 (실제 기록, 원래 쓰던 구독 제외)\n\n그림은 전부 코드로 그렸고, 목소리는 AI 음성이에요.\n쓴 도구: Claude(대본·코드 애니메이션), Gemini(음성), GitHub Actions, Cloudflare Pages\n\n컷별 과정은 앞 게시물에 있어요. 따라 하실 분은 저장해 두세요.",
-    "hashtags": "#AI부업 #1인기업 #업무자동화 #코드애니메이션",
-    "files": [
-      "reels/episodes/20261102-sample/out/reel.mp4"
-    ],
-    "kind": "reel",
-    "status": "게시완료",
-    "url": "https://www.instagram.com/reel/DfPgz1Mhxqz/",
-    "numbers_source": "ep001 과 같음(커밋 시각 21:01→21:47 KST, 새 결제 없음 — 영주 확인)",
-    "approved_at": "2026-11-02 14:20",
-    "approved_note": "2026-11-02 채팅: 영주 '캐릭터 시안 승인, 릴스도 자동 게시해줘' 지시",
-    "memo": "API 게시 2026-11-02 23:24 media_id 18145591831609186"
-  },
-  {
-    "id": "tn001",
-    "title": "간식 봉지 소리",
-    "caption": "바스락 한 번에 0.1초 만에 달려오는 보리, 관심 없는 척하던 버터는… 이미 봉지 위에 😼\n\n우리 집 아이는 보리파인가요, 버터파인가요? 댓글로 알려 주세요!",
-    "hashtags": "#강아지 #고양이 #포메라니안 #브리티시숏헤어",
-    "files": [
-      "episodes/tn001/out/01.jpg",
-      "episodes/tn001/out/02.jpg",
-      "episodes/tn001/out/03.jpg",
-      "episodes/tn001/out/04.jpg",
-      "episodes/tn001/out/05.jpg",
-      "episodes/tn001/out/06.jpg"
-    ],
-    "kind": "carousel",
-    "status": "게시완료",
-    "url": "https://www.instagram.com/p/DfYjjiUDqPm/",
-    "approved_at": "2026-11-06 02:38",
-    "approved_note": "2026-11-06 채팅: 영주 '1편 삭제했어요, 새 틀로 다시 올려 주세요'",
-    "memo": "API 게시 2026-11-06 02:16 media_id 18090170435506446 / 첫 게시 https://www.instagram.com/p/DfXi9EdjUjx/ 는 만화 틀 v2 적용을 위해 영주가 2026-11-06 앱에서 삭제 → 재게시 / API 게시 2026-11-06 11:40 media_id 18169910686470736"
-  },
-  {
-    "id": "tn002",
-    "title": "비싼 침대 vs 택배 상자",
-    "caption": "큰맘 먹고 새 침대를 사 줬더니… 둘 다 택배 상자로 출근 📦\n\n우리 집 아이도 비싼 장난감보다 상자파인가요? 댓글로 알려 주세요!",
-    "hashtags": "#강아지 #고양이 #포메라니안 #브리티시숏헤어",
-    "files": [
-      "episodes/tn002/out/01.jpg",
-      "episodes/tn002/out/02.jpg",
-      "episodes/tn002/out/03.jpg",
-      "episodes/tn002/out/04.jpg",
-      "episodes/tn002/out/05.jpg",
-      "episodes/tn002/out/06.jpg"
-    ],
-    "kind": "carousel",
-    "status": "게시완료",
-    "url": "https://www.instagram.com/p/DfaK1K5l0vj/",
-    "approved_at": "2026-11-06 02:21",
-    "approved_note": "2026-11-06 자동 제작(라이브러리 A 방식), 자동 게시 지시(2026-11-02)에 따라 Claude 승인 — 19:47 예약 게시",
-    "memo": "API 게시 2026-11-07 02:42 media_id 18120250352078878"
-  },
-  {
-    "id": "tn003",
-    "title": "\"산…\"까지만 말했는데",
-    "caption": "\"산…\" 한 글자에 현관까지 0.1초 🐶 그런데 창밖엔 비가… ☔\n\n우리 집 아이도 '산책' 단어 금지인가요? 댓글로 알려 주세요!",
-    "hashtags": "#강아지 #고양이 #포메라니안 #브리티시숏헤어",
-    "files": [
-      "episodes/tn003/out/01.jpg",
-      "episodes/tn003/out/02.jpg",
-      "episodes/tn003/out/03.jpg",
-      "episodes/tn003/out/04.jpg",
-      "episodes/tn003/out/05.jpg",
-      "episodes/tn003/out/06.jpg"
-    ],
-    "kind": "carousel",
-    "status": "게시완료",
-    "url": "https://www.instagram.com/p/DfcoeIdk1xm/",
-    "approved_at": "2026-11-06 02:42",
-    "approved_note": "2026-11-06 채팅: 영주 '3편도 사진 묶음으로' — 자동 게시 지시(2026-11-02)에 따라 Claude 승인, 예약 게시",
-    "memo": "API 게시 2026-11-08 01:40 media_id 18183719077425969"
-  },
-  {
-    "id": "tn004",
-    "title": "재택근무 방해 공작",
-    "caption": "집사 재택근무 날 = 보리·버터 출근하는 날 💻\n\n우리 집 아이도 노트북 위가 제일 좋아하나요? 댓글로 알려 주세요!",
-    "hashtags": "#강아지 #고양이 #포메라니안 #브리티시숏헤어",
-    "files": [
-      "episodes/tn004/out/01.jpg",
-      "episodes/tn004/out/02.jpg",
-      "episodes/tn004/out/03.jpg",
-      "episodes/tn004/out/04.jpg",
-      "episodes/tn004/out/05.jpg",
-      "episodes/tn004/out/06.jpg"
-    ],
-    "kind": "carousel",
-    "status": "게시완료",
-    "url": "https://www.instagram.com/p/DffON_ZDy4R/",
-    "approved_at": "2026-11-06 04:15",
-    "approved_note": "2026-11-06 채팅: 영주 '조합을 활용하여 미리 최대한 많이 생성' — 자동 게시 지시(2026-11-02)에 따라 Claude 승인, 하루 1편 예약 게시",
-    "memo": "API 게시 2026-11-09 01:48 media_id 18356230393268127"
-  },
-  {
-    "id": "tn005",
-    "title": "밥 시간 1분 전",
-    "caption": "밥 시간 1분 전, 보리는 절망하고 버터는 품위를 지키… 려다 실패 🍚\n\n우리 집 아이는 몇 분 전부터 밥 달라고 하나요? 댓글로 알려 주세요!",
-    "hashtags": "#강아지 #고양이 #포메라니안 #브리티시숏헤어",
-    "files": [
-      "episodes/tn005/out/01.jpg",
-      "episodes/tn005/out/02.jpg",
-      "episodes/tn005/out/03.jpg",
-      "episodes/tn005/out/04.jpg",
-      "episodes/tn005/out/05.jpg",
-      "episodes/tn005/out/06.jpg"
-    ],
-    "kind": "carousel",
-    "status": "게시완료",
-    "url": "https://www.instagram.com/p/DfiRqMUly2u/",
-    "approved_at": "2026-11-06 04:16",
-    "approved_note": "2026-11-06 채팅: 영주 '조합을 활용하여 미리 최대한 많이 생성' — 자동 게시 지시(2026-11-02)에 따라 Claude 승인, 하루 1편 예약 게시",
-    "memo": "API 게시 2026-11-10 06:16 media_id 17910706227571964"
-  },
-  {
-    "id": "tn006",
-    "title": "첫 만남",
-    "caption": "처음엔 하악질, 다음 날엔 코 뽀뽀 🐶🐱 보리와 버터의 첫 만남\n\n우리 집 아이들은 처음 만났을 때 어땠나요? 댓글로 알려 주세요!",
-    "hashtags": "#강아지 #고양이 #포메라니안 #브리티시숏헤어",
-    "files": [
-      "episodes/tn006/out/01.jpg",
-      "episodes/tn006/out/02.jpg",
-      "episodes/tn006/out/03.jpg",
-      "episodes/tn006/out/04.jpg",
-      "episodes/tn006/out/05.jpg",
-      "episodes/tn006/out/06.jpg"
-    ],
-    "kind": "carousel",
-    "status": "게시완료",
-    "url": "https://www.instagram.com/p/DfkiMNuDaov/",
-    "approved_at": "2026-11-06 04:17",
-    "approved_note": "2026-11-06 채팅: 영주 '조합을 활용하여 미리 최대한 많이 생성' — 자동 게시 지시(2026-11-02)에 따라 Claude 승인, 하루 1편 예약 게시",
-    "memo": "API 게시 2026-11-11 03:19 media_id 18439115629181177"
-  },
-  {
-    "id": "tn007",
-    "title": "보물 자랑",
-    "caption": "보물 자랑하다가 보물 뺏긴 보리 🧸 버터는 오늘도 한 수 위\n\n우리 집 아이의 최애 장난감은 뭔가요? 댓글로 알려 주세요!",
-    "hashtags": "#강아지 #고양이 #포메라니안 #브리티시숏헤어",
-    "files": [
-      "episodes/tn007/out/01.jpg",
-      "episodes/tn007/out/02.jpg",
-      "episodes/tn007/out/03.jpg",
-      "episodes/tn007/out/04.jpg",
-      "episodes/tn007/out/05.jpg",
-      "episodes/tn007/out/06.jpg"
-    ],
-    "kind": "carousel",
-    "status": "게시완료",
-    "url": "https://www.instagram.com/p/DfmS0UdmmMt/",
-    "approved_at": "2026-11-06 04:18",
-    "approved_note": "2026-11-06 채팅: 영주 '조합을 활용하여 미리 최대한 많이 생성' — 자동 게시 지시(2026-11-02)에 따라 Claude 승인, 하루 1편 예약 게시",
-    "posted_at": "2026-11-11 19:43",
-    "memo": "API 게시 2026-11-11 19:43 media_id 18133602034876175"
-  },
-  {
-    "id": "tn008",
-    "title": "숨바꼭질",
-    "caption": "숨바꼭질 중 엉덩이만 숨긴 보리, 그리고 같이 들켜 버린 버터 🙈\n\n우리 집 아이는 어디에 숨나요? 댓글로 알려 주세요!",
-    "hashtags": "#강아지 #고양이 #포메라니안 #브리티시숏헤어",
-    "files": [
-      "episodes/tn008/out/01.jpg",
-      "episodes/tn008/out/02.jpg",
-      "episodes/tn008/out/03.jpg",
-      "episodes/tn008/out/04.jpg",
-      "episodes/tn008/out/05.jpg",
-      "episodes/tn008/out/06.jpg"
-    ],
-    "kind": "carousel",
-    "status": "게시완료",
-    "url": "https://www.instagram.com/p/Dfo3wrwkz2J/",
-    "approved_at": "2026-11-06 04:19",
-    "approved_note": "2026-11-06 채팅: 영주 '조합을 활용하여 미리 최대한 많이 생성' — 자동 게시 지시(2026-11-02)에 따라 Claude 승인, 하루 1편 예약 게시",
-    "posted_at": "2026-11-12 19:44",
-    "memo": "API 게시 2026-11-12 19:44 media_id 18117592541035087"
-  },
-  {
-    "id": "tn009",
-    "title": "매트는 하나",
-    "caption": "매트는 하나, 주인은 둘 🛏️ 결국 오늘도 꼭 붙어서 낮잠\n\n우리 집 아이들도 자리싸움 하나요? 댓글로 알려 주세요!",
-    "hashtags": "#강아지 #고양이 #포메라니안 #브리티시숏헤어",
-    "files": [
-      "episodes/tn009/out/01.jpg",
-      "episodes/tn009/out/02.jpg",
-      "episodes/tn009/out/03.jpg",
-      "episodes/tn009/out/04.jpg",
-      "episodes/tn009/out/05.jpg",
-      "episodes/tn009/out/06.jpg"
-    ],
-    "kind": "carousel",
-    "status": "게시완료",
-    "url": "https://www.instagram.com/p/DfrdHYTFMUe/",
-    "approved_at": "2026-11-06 04:20",
-    "approved_note": "2026-11-06 채팅: 영주 '조합을 활용하여 미리 최대한 많이 생성' — 자동 게시 지시(2026-11-02)에 따라 Claude 승인, 하루 1편 예약 게시",
-    "posted_at": "2026-11-13 19:49",
-    "memo": "API 게시 2026-11-13 19:49 media_id 18120930667784911"
-  },
-  {
-    "id": "tn004-reel",
-    "title": "재택근무 방해 공작 (릴스)",
-    "caption": "회의 중에 난입한 강아지와 고양이 🔊 소리 켜고 보세요!\n\n집사 재택근무 날 = 보리·버터 출근하는 날 💻\n\n우리 집 아이도 노트북 위가 제일 좋아하나요? 댓글로 알려 주세요!",
-    "hashtags": "#강아지 #고양이 #포메라니안 #브리티시숏헤어",
-    "files": [
-      "episodes/tn004/reel/reel.mp4"
-    ],
-    "kind": "reel",
-    "status": "게시완료",
-    "url": "https://www.instagram.com/reel/DfmAnTdSL4k/",
-    "approved_at": "2026-11-11 08:02",
-    "approved_note": "2026-11-11 채팅: 영주 '전부'(릴스 병행·훅 제목·게시 시간 수정) — 자동 게시 지시에 따라 Claude 승인",
-    "posted_at": "2026-11-11 17:04",
-    "memo": "API 게시 2026-11-11 17:04 media_id 17896971642615478"
-  },
-  {
-    "id": "tn010",
-    "title": "집사 나간 지 5분",
-    "caption": "집사가 나간 지 5분, 보리는 벌써 세상이 끝났고 버터는 '지나가던 길'이래요 🚪\n\n우리 집 아이는 외출하면 어디서 기다리나요? 댓글로 알려 주세요!",
-    "hashtags": "#강아지 #고양이 #포메라니안 #브리티시숏헤어",
-    "files": [
-      "episodes/tn010/out/01.jpg",
-      "episodes/tn010/out/02.jpg",
-      "episodes/tn010/out/03.jpg",
-      "episodes/tn010/out/04.jpg",
-      "episodes/tn010/out/05.jpg",
-      "episodes/tn010/out/06.jpg"
-    ],
-    "kind": "carousel",
-    "status": "게시완료",
-    "url": "https://www.instagram.com/p/DfuBSjlDXsz/",
-    "approved_at": "2026-11-11 10:44",
-    "approved_note": "2026-11-11 예약 작업 5단계(승인 2편 이하 → 사진 묶음으로 다음 편 제작), 자동 게시 지시에 따라 Claude 승인",
-    "posted_at": "2026-11-14 19:44",
-    "memo": "API 게시 2026-11-14 19:44 media_id 18131639431860610"
-  },
-  {
-    "id": "tn005-reel",
-    "title": "밥 시간 1분 전 (릴스)",
-    "caption": "밥 시간 1분 전 세상이 무너진 강아지 🔊 소리 켜고 보세요!\n\n밥 시간 1분 전, 보리는 절망하고 버터는 품위를 지키… 려다 실패 🍚\n\n우리 집 아이는 몇 분 전부터 밥 달라고 하나요? 댓글로 알려 주세요!",
-    "hashtags": "#강아지 #고양이 #포메라니안 #브리티시숏헤어",
-    "files": [
-      "episodes/tn005/reel/reel.mp4"
-    ],
-    "kind": "reel",
-    "status": "게시완료",
-    "url": "https://www.instagram.com/reel/Dfo4F5LMyx9/",
-    "approved_at": "2026-11-12 10:45",
-    "approved_note": "2026-11-12 예약 작업 — 영주 2026-11-11 '전부'(릴스 병행), 자동 게시 지시에 따라 Claude 승인",
-    "posted_at": "2026-11-12 19:48",
-    "memo": "API 게시 2026-11-12 19:48 media_id 18122411029965868"
-  },
-  {
-    "id": "tn011",
-    "title": "버터 경비대",
-    "caption": "오후 2시, 버터 경비대 순찰 시간 🐾 수상한 솜뭉치는 검문 대상입니다\n\n우리 집 경비 담당은 누구인가요? 댓글로 알려 주세요!",
-    "hashtags": "#댕댕이 #냥스타그램 #멍냥이 #반려동물일상",
-    "files": [
-      "episodes/tn011/out/01.jpg",
-      "episodes/tn011/out/02.jpg",
-      "episodes/tn011/out/03.jpg",
-      "episodes/tn011/out/04.jpg",
-      "episodes/tn011/out/05.jpg",
-      "episodes/tn011/out/06.jpg"
-    ],
-    "kind": "carousel",
-    "status": "중지",
-    "url": "",
-    "approved_at": "2026-11-12 10:49",
-    "approved_note": "2026-11-12 예약 작업 5단계(승인 2편 이하 → 사진 묶음으로 다음 편 제작), 자동 게시 지시에 따라 Claude 승인",
-    "memo": "2026-11-15 19:4x 게시 2회 실패(IG 2207051 '행동이 차단되었습니다') → 해시태그를 바꾸고 보조 예약·다음 날 재시도 / 2026-12-01 영주 '삭제(중지)' — 생활 퀴즈로 전환, 게시하지 않음"
-  },
-  {
-    "id": "tn012",
-    "title": "목욕하는 날",
-    "caption": "'목욕' 한마디에 보리는 신나고, 버터는 상자 속으로 증발 🛁📦\n\n우리 집 아이는 목욕을 좋아하나요, 도망가나요? 댓글로 알려 주세요!",
-    "hashtags": "#강아지일상 #고양이일상 #포메 #브숏",
-    "files": [
-      "episodes/tn012/out/01.jpg",
-      "episodes/tn012/out/02.jpg",
-      "episodes/tn012/out/03.jpg",
-      "episodes/tn012/out/04.jpg",
-      "episodes/tn012/out/05.jpg",
-      "episodes/tn012/out/06.jpg"
-    ],
-    "kind": "carousel",
-    "status": "중지",
-    "url": "",
-    "approved_at": "2026-11-13 10:50",
-    "approved_note": "2026-11-13 예약 작업 5단계(승인 2편 이하 → 사진 묶음으로 다음 편 제작), 자동 게시 지시에 따라 Claude 승인",
-    "memo": "2026-12-01 영주 '삭제(중지)' — 생활 퀴즈로 전환, 게시하지 않음"
-  },
-  {
-    "id": "tn006-reel",
-    "title": "첫 만남 (릴스)",
-    "caption": "하악질에서 코 뽀뽀까지 하루 🔊 소리 켜고 보세요!\n\n처음엔 하악질, 다음 날엔 코 뽀뽀 🐶🐱 보리와 버터의 첫 만남\n\n우리 집 아이들은 처음 만났을 때 어땠나요? 댓글로 알려 주세요!",
-    "hashtags": "#강아지 #고양이 #포메라니안 #브리티시숏헤어",
-    "files": [
-      "episodes/tn006/reel/reel.mp4"
-    ],
-    "kind": "reel",
-    "status": "게시완료",
-    "url": "https://www.instagram.com/reel/DfuBng9t3YK/",
-    "approved_at": "2026-11-14 10:44",
-    "approved_note": "2026-11-14 예약 작업 — 영주 2026-11-11 '전부'(릴스 병행), 자동 게시 지시에 따라 Claude 승인",
-    "posted_at": "2026-11-14 19:47",
-    "memo": "API 게시 2026-11-14 19:47 media_id 17998669356022883"
-  },
-  {
-    "id": "tn013",
-    "title": "집사 깨우기 작전",
-    "caption": "아침 6시 집사 깨우기 작전 ⏰ 그런데 깨우던 둘이 먼저 잠들었어요\n\n우리 집 아이는 아침에 어떻게 깨우나요? 댓글로 알려 주세요!",
-    "hashtags": "#멍스타그램 #냥이 #강아지고양이 #집사일상",
-    "files": [
-      "episodes/tn013/out/01.jpg",
-      "episodes/tn013/out/02.jpg",
-      "episodes/tn013/out/03.jpg",
-      "episodes/tn013/out/04.jpg",
-      "episodes/tn013/out/05.jpg",
-      "episodes/tn013/out/06.jpg"
-    ],
-    "kind": "carousel",
-    "status": "중지",
-    "url": "",
-    "approved_at": "2026-11-14 10:48",
-    "approved_note": "2026-11-14 예약 작업 5단계(승인 2편 이하 → 사진 묶음으로 다음 편 제작), 자동 게시 지시에 따라 Claude 승인",
-    "memo": "2026-12-01 영주 '삭제(중지)' — 생활 퀴즈로 전환, 게시하지 않음"
-  },
-  {
-    "id": "tn007-reel",
-    "title": "보물 자랑 (릴스)",
-    "caption": "보물 자랑했다가 다 뺏긴 강아지 🔊 소리 켜고 보세요!\n\n보물 자랑하다가 보물 뺏긴 보리 🧸 버터는 오늘도 한 수 위\n\n우리 집 아이의 최애 장난감은 뭔가요? 댓글로 알려 주세요!",
-    "hashtags": "#강아지 #고양이 #포메라니안 #브리티시숏헤어",
-    "files": [
-      "episodes/tn007/reel/reel.mp4"
-    ],
-    "kind": "reel",
-    "status": "게시완료",
-    "url": "https://www.instagram.com/reel/DfwmKzXhdPW/",
-    "approved_at": "2026-11-15 10:43",
-    "approved_note": "2026-11-15 예약 작업 — 영주 2026-11-11 '전부'(릴스 병행), 자동 게시 지시에 따라 Claude 승인",
-    "posted_at": "2026-11-15 19:45",
-    "memo": "API 게시 2026-11-15 19:45 media_id 18118070012522498"
-  },
-  {
-    "id": "tn008-reel",
-    "title": "숨바꼭질 (릴스)",
-    "caption": "엉덩이만 숨긴 숨바꼭질 천재 🔊 소리 켜고 보세요!\n\n숨바꼭질 중 엉덩이만 숨긴 보리, 그리고 같이 들켜 버린 버터 🙈\n\n우리 집 아이는 어디에 숨나요? 댓글로 알려 주세요!",
-    "hashtags": "#강아지릴스 #고양이릴스 #멍냥이 #숨바꼭질",
-    "files": [
-      "episodes/tn008/reel/reel.mp4"
-    ],
-    "kind": "reel",
-    "status": "게시완료",
-    "url": "https://www.instagram.com/reel/DfzLMBfAFOY/",
-    "approved_at": "2026-11-16 10:43",
-    "approved_note": "2026-11-16 예약 작업 — 영주 2026-11-11 '전부'(릴스 병행), 자동 게시 지시에 따라 Claude 승인",
-    "posted_at": "2026-11-16 19:47",
-    "memo": "API 게시 2026-11-16 19:47 media_id 18109608404370027"
-  },
-  {
-    "id": "tn009-reel",
-    "title": "매트는 하나 (릴스)",
-    "caption": "침대는 하나 주인은 둘 🔊 소리 켜고 보세요!\n\n매트는 하나, 주인은 둘 🛏️ 결국 오늘도 꼭 붙어서 낮잠\n\n우리 집 아이들도 자리싸움 하나요? 댓글로 알려 주세요!",
-    "hashtags": "#강아지고양이 #멍냥일상 #낮잠 #반려동물릴스",
-    "files": [
-      "episodes/tn009/reel/reel.mp4"
-    ],
-    "kind": "reel",
-    "status": "게시완료",
-    "url": "https://www.instagram.com/reel/Df1v0prOokm/",
-    "approved_at": "2026-11-17 10:43",
-    "approved_note": "2026-11-17 예약 작업 — 영주 2026-11-11 '전부'(릴스 병행), 자동 게시 지시에 따라 Claude 승인",
-    "posted_at": "2026-11-17 19:46",
-    "memo": "API 게시 2026-11-17 19:46 media_id 18102831371430336"
-  },
-  {
-    "id": "tn010-reel",
-    "title": "집사 나간 지 5분 (릴스)",
-    "caption": "집사 나간 지 5분 벌써 현관 앞 대기 중 🔊 소리 켜고 보세요!\n\n집사가 나간 지 5분, 보리는 벌써 세상이 끝났고 버터는 '지나가던 길'이래요 🚪\n\n우리 집 아이는 외출하면 어디서 기다리나요? 댓글로 알려 주세요!",
-    "hashtags": "#강아지일상 #고양이일상 #분리불안 #집사기다리는중",
-    "files": [
-      "episodes/tn010/reel/reel.mp4"
-    ],
-    "kind": "reel",
-    "status": "게시완료",
-    "url": "https://www.instagram.com/reel/Df4Uumcg4P8/",
-    "approved_at": "2026-11-18 10:44",
-    "approved_note": "2026-11-18 예약 작업 — 영주 2026-11-11 '전부'(릴스 병행), 자동 게시 지시에 따라 Claude 승인",
-    "posted_at": "2026-11-18 19:47",
-    "memo": "API 게시 2026-11-18 19:47 media_id 18021301103969021"
-  },
-  {
-    "id": "tn012-reel",
-    "title": "목욕하는 날 (릴스)",
-    "caption": "'목욕' 한마디에 증발한 고양이 🔊 소리 켜고 보세요!\n\n'목욕' 한마디에 보리는 신나고, 버터는 상자 속으로 증발 🛁📦\n\n우리 집 아이는 목욕을 좋아하나요, 도망가나요? 댓글로 알려 주세요!",
-    "hashtags": "#강아지목욕 #고양이숨기 #멍냥이 #반려동물일상",
-    "files": [
-      "episodes/tn012/reel/reel.mp4"
-    ],
-    "kind": "reel",
-    "status": "게시완료",
-    "url": "https://www.instagram.com/reel/Df65lyLtL1P/",
-    "approved_at": "2026-11-19 10:42",
-    "approved_note": "2026-11-19 예약 작업 — 영주 2026-11-11 '전부'(릴스 병행), 자동 게시 지시에 따라 Claude 승인",
-    "posted_at": "2026-11-19 19:47",
-    "memo": "API 게시 2026-11-19 19:47 media_id 18196410631397253"
-  },
-  {
-    "id": "tn013-reel",
-    "title": "집사 깨우기 작전 (릴스)",
-    "caption": "아침 6시 집사 깨우기 작전 🔊 소리 켜고 보세요!\n\n아침 6시 집사 깨우기 작전 ⏰ 그런데 깨우던 둘이 먼저 잠들었어요\n\n우리 집 아이는 아침에 어떻게 깨우나요? 댓글로 알려 주세요!",
-    "hashtags": "#강아지고양이 #아침루틴 #집사일상 #멍냥이",
-    "files": [
-      "episodes/tn013/reel/reel.mp4"
-    ],
-    "kind": "reel",
-    "status": "게시완료",
-    "url": "https://www.instagram.com/reel/Df9ePGXBQEl/",
-    "approved_at": "2026-11-20 10:43",
-    "approved_note": "2026-11-20 예약 작업 — 영주 2026-11-11 '전부'(릴스 병행), 자동 게시 지시에 따라 Claude 승인",
-    "posted_at": "2026-11-20 19:46",
-    "memo": "API 게시 2026-11-20 19:46 media_id 17986537763901061"
-  },
-  {
-    "id": "tn014",
-    "title": "택배 왔다",
-    "caption": "택배가 오면 제일 바쁜 건 보리와 버터 📦 그런데 안에 든 건…\n\n우리 집 아이는 상자와 내용물 중 뭘 더 좋아하나요? 댓글로 알려 주세요!",
-    "hashtags": "#택배왔다 #강아지고양이 #상자냥이 #멍냥일상",
-    "files": [
-      "episodes/tn014/out/01.jpg",
-      "episodes/tn014/out/02.jpg",
-      "episodes/tn014/out/03.jpg",
-      "episodes/tn014/out/04.jpg",
-      "episodes/tn014/out/05.jpg",
-      "episodes/tn014/out/06.jpg"
-    ],
-    "kind": "carousel",
-    "status": "중지",
-    "url": "",
-    "approved_at": "2026-11-20 10:47",
-    "approved_note": "2026-11-20 예약 작업 — 릴스를 이어 가려고 사진 묶음으로 다음 편 제작(캐러셀은 일시 중지 중이라 대기), 자동 게시 지시에 따라 Claude 승인",
-    "memo": "2026-12-01 영주 '삭제(중지)' — 생활 퀴즈로 전환, 게시하지 않음"
-  },
-  {
-    "id": "tn014-reel",
-    "title": "택배 왔다 (릴스)",
-    "caption": "택배가 오면 제일 바쁜 둘 🔊 소리 켜고 보세요!\n\n택배가 오면 제일 바쁜 건 보리와 버터 📦 그런데 안에 든 건…\n\n우리 집 아이는 상자와 내용물 중 뭘 더 좋아하나요? 댓글로 알려 주세요!",
-    "hashtags": "#택배왔다 #강아지고양이 #상자냥이 #멍냥일상",
-    "files": [
-      "episodes/tn014/reel/reel.mp4"
-    ],
-    "kind": "reel",
-    "status": "게시완료",
-    "url": "https://www.instagram.com/reel/DgAC730RmRe/",
-    "approved_at": "2026-11-21 10:43",
-    "approved_note": "2026-11-21 예약 작업 — 영주 2026-11-11 '전부'(릴스 병행), 자동 게시 지시에 따라 Claude 승인",
-    "posted_at": "2026-11-21 19:45",
-    "memo": "API 게시 2026-11-21 19:45 media_id 17914143927305679"
-  },
-  {
-    "id": "tn015",
-    "title": "보리의 소원",
-    "caption": "캣타워에 올라가고 싶은 보리, 그리고 결국 내려와 준 버터 🐾\n\n우리 집 아이들은 어디서 같이 쉬나요? 댓글로 알려 주세요!",
-    "hashtags": "#캣타워 #강아지고양이 #멍냥이 #반려동물일상",
-    "files": [
-      "episodes/tn015/out/01.jpg",
-      "episodes/tn015/out/02.jpg",
-      "episodes/tn015/out/03.jpg",
-      "episodes/tn015/out/04.jpg",
-      "episodes/tn015/out/05.jpg",
-      "episodes/tn015/out/06.jpg"
-    ],
-    "kind": "carousel",
-    "status": "중지",
-    "url": "",
-    "approved_at": "2026-11-21 10:46",
-    "approved_note": "2026-11-21 예약 작업 — 릴스를 이어 가려고 사진 묶음으로 다음 편 제작(캐러셀은 일시 중지 중이라 대기), 자동 게시 지시에 따라 Claude 승인",
-    "memo": "2026-12-01 영주 '삭제(중지)' — 생활 퀴즈로 전환, 게시하지 않음"
-  },
-  {
-    "id": "tn015-reel",
-    "title": "보리의 소원 (릴스)",
-    "caption": "캣타워에 올라가고 싶은 강아지 🔊 소리 켜고 보세요!\n\n캣타워에 올라가고 싶은 보리, 그리고 결국 내려와 준 버터 🐾\n\n우리 집 아이들은 어디서 같이 쉬나요? 댓글로 알려 주세요!",
-    "hashtags": "#캣타워 #강아지고양이 #멍냥이 #반려동물일상",
-    "files": [
-      "episodes/tn015/reel/reel.mp4"
-    ],
-    "kind": "reel",
-    "status": "게시완료",
-    "url": "https://www.instagram.com/reel/DgCn0ODKvQO/",
-    "approved_at": "2026-11-22 10:43",
-    "approved_note": "2026-11-22 예약 작업 — 영주 2026-11-11 '전부'(릴스 병행), 자동 게시 지시에 따라 Claude 승인",
-    "posted_at": "2026-11-22 19:46",
-    "memo": "API 게시 2026-11-22 19:46 media_id 18122196409961128"
-  },
-  {
-    "id": "tn016",
-    "title": "간식 서랍",
-    "caption": "간식 서랍 앞 작전 회의 🍪 기다리기, 직접 열기, 뇌물… 결국 통한 건?\n\n우리 집 아이는 간식 달라고 어떻게 조르나요? 댓글로 알려 주세요!",
-    "hashtags": "#간식타임 #강아지고양이 #멍냥이 #반려동물일상",
-    "files": [
-      "episodes/tn016/out/01.jpg",
-      "episodes/tn016/out/02.jpg",
-      "episodes/tn016/out/03.jpg",
-      "episodes/tn016/out/04.jpg",
-      "episodes/tn016/out/05.jpg",
-      "episodes/tn016/out/06.jpg"
-    ],
-    "kind": "carousel",
-    "status": "중지",
-    "url": "",
-    "approved_at": "2026-11-22 10:47",
-    "approved_note": "2026-11-22 예약 작업 — 릴스를 이어 가려고 사진 묶음으로 다음 편 제작(캐러셀은 일시 중지 중이라 대기), 자동 게시 지시에 따라 Claude 승인",
-    "memo": "2026-12-01 영주 '삭제(중지)' — 생활 퀴즈로 전환, 게시하지 않음"
-  },
-  {
-    "id": "q001-reel",
-    "title": "바나나 냉장 보관 (릴스)",
-    "caption": "바나나, 냉장고에 넣으면 빨리 상할까? 🔊 3초 안에 맞혀 보세요!\n\n알고 있었다면 O, 처음 알았다면 X — 댓글로 알려 주세요!",
-    "hashtags": "#생활꿀팁 #OX퀴즈 #바나나보관 #살림팁",
-    "files": [
-      "episodes/q001/reel/reel.mp4"
-    ],
-    "kind": "reel",
-    "no_fixed_tags": true,
-    "status": "게시완료",
-    "url": "https://www.instagram.com/reel/DgYkS9KMhg_/",
-    "approved_at": "2026-11-30 19:46",
-    "approved_note": "2026-12-01 영주 채팅 '1.승인 3.퀴즈 게시 시작' — 샘플 승인",
-    "posted_at": "2026-12-01 08:18",
-    "memo": "API 게시 2026-12-01 08:18 media_id 18101824661674668"
-  },
-  {
-    "id": "q001",
-    "title": "바나나 냉장 보관",
-    "caption": "바나나를 냉장고에 넣으면 빨리 상할까요? 🍌 정답과 이유는 넘겨서 확인!\n\n알고 있었다면 O, 처음 알았다면 X — 댓글로 알려 주세요!",
-    "hashtags": "#생활꿀팁 #OX퀴즈 #바나나보관 #살림팁",
-    "files": [
-      "episodes/q001/out/01.jpg",
-      "episodes/q001/out/02.jpg",
-      "episodes/q001/out/03.jpg",
-      "episodes/q001/out/04.jpg",
-      "episodes/q001/out/05.jpg",
-      "episodes/q001/out/06.jpg"
-    ],
-    "kind": "carousel",
-    "no_fixed_tags": true,
-    "status": "승인",
-    "url": "",
-    "approved_at": "2026-11-30 19:46",
-    "approved_note": "2026-12-01 영주 채팅 '1.승인 3.퀴즈 게시 시작' — 샘플 승인"
-  },
-  {
-    "id": "q002",
-    "title": "깜빡이는 초록불",
-    "caption": "초록불이 깜빡일 때, 건너기 시작해도 될까요? 🚦 정답과 법 조항은 넘겨서 확인!\n\n알고 있었다면 O, 처음 알았다면 X — 댓글로 알려 주세요!",
-    "hashtags": "#교통안전 #OX퀴즈 #횡단보도 #생활상식",
-    "files": [
-      "episodes/q002/out/01.jpg",
-      "episodes/q002/out/02.jpg",
-      "episodes/q002/out/03.jpg",
-      "episodes/q002/out/04.jpg",
-      "episodes/q002/out/05.jpg",
-      "episodes/q002/out/06.jpg"
-    ],
-    "kind": "carousel",
-    "no_fixed_tags": true,
-    "status": "승인",
-    "url": "",
-    "approved_at": "2026-11-30 19:46",
-    "approved_note": "2026-12-01 영주 채팅 '1.승인 3.퀴즈 게시 시작' — 샘플 승인"
-  },
-  {
-    "id": "q003",
-    "title": "양파 눈물",
-    "caption": "양파 썰 때마다 눈물 펑펑 😭 차갑게 해서 썰면 덜할까요? 정답과 이유는 넘겨서 확인!\n\n여러분만의 눈물 안 나는 비법이 있다면 댓글로 알려 주세요!",
-    "hashtags": "#주방꿀팁 #요리상식 #양파손질 #자취요리",
-    "files": [
-      "episodes/q003/out/01.jpg",
-      "episodes/q003/out/02.jpg",
-      "episodes/q003/out/03.jpg",
-      "episodes/q003/out/04.jpg",
-      "episodes/q003/out/05.jpg",
-      "episodes/q003/out/06.jpg"
-    ],
-    "kind": "carousel",
-    "no_fixed_tags": true,
-    "status": "승인",
-    "url": "",
-    "approved_at": "2026-11-30 22:54",
-    "approved_note": "2026-12-01 아침 예약 작업 — 출처 확인 후 제작, 자동 게시 지시(2026-11-02)·영주 '퀴즈 게시 시작'(2026-12-01)에 따라 Claude 승인"
-  },
-  {
-    "id": "q002-reel",
-    "title": "깜빡이는 초록불 (릴스)",
-    "caption": "초록불이 깜빡일 때, 건너기 시작해도 될까? 🔊 3초 안에 맞혀 보세요!\n\n알고 있었다면 O, 처음 알았다면 X — 댓글로 알려 주세요!",
-    "hashtags": "#교통안전 #OX퀴즈 #횡단보도 #생활상식",
-    "files": [
-      "episodes/q002/reel/reel.mp4"
-    ],
-    "kind": "reel",
-    "no_fixed_tags": true,
-    "status": "게시완료",
-    "url": "https://www.instagram.com/reel/DgbGurwRfhT/",
-    "approved_at": "2026-12-01 22:54",
-    "approved_note": "2026-12-02 아침 예약 작업 — 프레임·음성 확인, 자동 게시 지시(2026-11-02)·영주 '퀴즈 게시 시작'(2026-12-01)에 따라 Claude 승인",
-    "posted_at": "2026-12-02 07:58",
-    "memo": "API 게시 2026-12-02 07:58 media_id 18223690705348835"
-  },
-  {
-    "id": "q003-reel",
-    "title": "양파 눈물 (릴스)",
-    "caption": "양파 썰 때 눈물, 차갑게 하면 줄어들까? 🔊 3초 안에 맞혀 보세요!\n\n알고 있었다면 O, 처음 알았다면 X — 댓글로 알려 주세요!",
-    "hashtags": "#주방꿀팁 #요리상식 #양파손질 #자취요리",
-    "files": [
-      "episodes/q003/reel/reel.mp4"
-    ],
-    "kind": "reel",
-    "no_fixed_tags": true,
-    "status": "게시완료",
-    "url": "https://www.instagram.com/reel/Dgdre7vhnnh/",
-    "approved_at": "2026-12-01 22:58",
-    "approved_note": "2026-12-02 아침 예약 작업 — 미리 제작·프레임 확인, 자동 게시 지시(2026-11-02)·영주 '퀴즈 게시 시작'(2026-12-01)에 따라 Claude 승인(다음 날 게시)",
-    "posted_at": "2026-12-03 07:57",
-    "memo": "API 게시 2026-12-03 07:57 media_id 18102338429221090"
-  },
-  {
-    "id": "q004",
-    "title": "얼음과 소금",
-    "caption": "얼음에 소금을 뿌리면 더 차가워질까요, 덜 차가워질까요? 🧊 정답과 원리는 넘겨서 확인!\n\n맞히셨다면 O, 틀리셨다면 X — 댓글로 알려 주세요!",
-    "hashtags": "#과학퀴즈 #상식퀴즈 #생활과학 #얼음",
-    "files": [
-      "episodes/q004/out/01.jpg",
-      "episodes/q004/out/02.jpg",
-      "episodes/q004/out/03.jpg",
-      "episodes/q004/out/04.jpg",
-      "episodes/q004/out/05.jpg",
-      "episodes/q004/out/06.jpg"
-    ],
-    "kind": "carousel",
-    "no_fixed_tags": true,
-    "status": "승인",
-    "url": "",
-    "approved_at": "2026-12-01 23:00",
-    "approved_note": "2026-12-02 아침 예약 작업 — 출처 확인 후 제작, 자동 게시 지시(2026-11-02)·영주 '퀴즈 게시 시작'(2026-12-01)에 따라 Claude 승인"
-  },
-  {
-    "id": "q004-reel",
-    "title": "얼음과 소금 (릴스)",
-    "caption": "얼음에 소금을 뿌리면 더 차가워질까? 🔊 3초 안에 맞혀 보세요!\n\n맞히셨다면 O, 틀리셨다면 X — 댓글로 알려 주세요!",
-    "hashtags": "#과학퀴즈 #상식퀴즈 #생활과학 #얼음",
-    "files": [
-      "episodes/q004/reel/reel.mp4"
-    ],
-    "kind": "reel",
-    "no_fixed_tags": true,
-    "status": "게시완료",
-    "url": "https://www.instagram.com/reel/DggQHNsSMyJ/",
-    "approved_at": "2026-12-02 22:58",
-    "approved_note": "2026-11-02 영주 자동 게시 지시 + 2026-12-01 '3.퀴즈 게시 시작' — 대표 프레임·음성 크기 확인(받아쓰기 검사는 Gemini 503으로 생략)",
-    "posted_at": "2026-12-04 07:56",
-    "memo": "API 게시 2026-12-04 07:56 media_id 17922095823549744"
-  },
-  {
-    "id": "q005",
-    "title": "수건 쉰내",
-    "caption": "빨았는데도 수건에서 쉰내가 난다면, 범인은 누구일까요? 🧺 정답과 예방법은 넘겨서 확인!\n\n맞히셨다면 O, 틀리셨다면 X — 댓글로 알려 주세요!",
-    "hashtags": "#수건쉰내 #빨래꿀팁 #살림상식 #생활퀴즈",
-    "files": [
-      "episodes/q005/out/01.jpg",
-      "episodes/q005/out/02.jpg",
-      "episodes/q005/out/03.jpg",
-      "episodes/q005/out/04.jpg",
-      "episodes/q005/out/05.jpg",
-      "episodes/q005/out/06.jpg"
-    ],
-    "kind": "carousel",
-    "no_fixed_tags": true,
-    "status": "승인",
-    "url": "",
-    "approved_at": "2026-12-02 23:00",
-    "approved_note": "2026-11-02 영주 자동 게시 지시 + 2026-12-01 '3.퀴즈 게시 시작' — 6장 직접 확인, 출처 확인(sources·verified)"
-  },
-  {
-    "id": "q005-reel",
-    "title": "수건 쉰내 (릴스)",
-    "caption": "빨아도 나는 수건 쉰내, 세균 때문일까? 🔊 3초 안에 맞혀 보세요!\n\n맞히셨다면 O, 틀리셨다면 X — 댓글로 알려 주세요!",
-    "hashtags": "#수건쉰내 #빨래꿀팁 #살림상식 #생활퀴즈",
-    "files": [
-      "episodes/q005/reel/reel.mp4"
-    ],
-    "kind": "reel",
-    "no_fixed_tags": true,
-    "status": "게시완료",
-    "url": "https://www.instagram.com/reel/Dgi0yWzzmxu/",
-    "approved_at": "2026-12-03 22:56",
-    "approved_note": "2026-11-02 영주 자동 게시 지시 + 2026-12-01 '3.퀴즈 게시 시작' — 대표 프레임 확인, 음성 받아쓰기 대본과 일치",
-    "posted_at": "2026-12-05 07:55",
-    "memo": "API 게시 2026-12-05 07:55 media_id 18122889542472032"
-  },
-  {
-    "id": "q006",
-    "title": "냉동실 얼음",
-    "caption": "냉동실에 오래 둔 얼음, 안 녹았으니 그대로일까요? 🧊 정답과 이유는 넘겨서 확인!\n\n맞히셨다면 O, 틀리셨다면 X — 댓글로 알려 주세요!",
-    "hashtags": "#얼음보관 #냉동실정리 #주방상식 #퀴즈타임",
-    "files": [
-      "episodes/q006/out/01.jpg",
-      "episodes/q006/out/02.jpg",
-      "episodes/q006/out/03.jpg",
-      "episodes/q006/out/04.jpg",
-      "episodes/q006/out/05.jpg",
-      "episodes/q006/out/06.jpg"
-    ],
-    "kind": "carousel",
-    "no_fixed_tags": true,
-    "status": "승인",
-    "url": "",
-    "approved_at": "2026-12-03 22:57",
-    "approved_note": "2026-11-02 영주 자동 게시 지시 + 2026-12-01 '3.퀴즈 게시 시작' — 6장 직접 확인, 출처 확인(sources·verified)"
-  },
-  {
-    "id": "q006-reel",
-    "title": "냉동실 얼음 (릴스)",
-    "caption": "냉동실에 오래 둔 얼음, 그대로일까? 🔊 3초 안에 맞혀 보세요!\n\n맞히셨다면 O, 틀리셨다면 X — 댓글로 알려 주세요!",
-    "hashtags": "#얼음보관 #냉동실정리 #주방상식 #퀴즈타임",
-    "files": [
-      "episodes/q006/reel/reel.mp4"
-    ],
-    "kind": "reel",
-    "no_fixed_tags": true,
-    "status": "게시완료",
-    "url": "https://www.instagram.com/reel/DglZoj7u71g/",
-    "approved_at": "2026-12-03 23:00",
-    "approved_note": "2026-11-02 영주 자동 게시 지시 + 2026-12-01 '3.퀴즈 게시 시작' — 대표 프레임·음성 크기 확인(받아쓰기 검사는 Gemini 503으로 생략)",
-    "posted_at": "2026-12-06 07:55",
-    "memo": "API 게시 2026-12-06 07:55 media_id 18154717945520547"
-  },
-  {
-    "id": "q007",
-    "title": "김 서린 안경",
-    "caption": "추운 밖에서 들어오자마자 뿌옇게 되는 안경, 이유가 뭘까요? 👓 정답과 해결법은 넘겨서 확인!\n\n맞히셨다면 O, 틀리셨다면 X — 댓글로 알려 주세요!",
-    "hashtags": "#안경김서림 #겨울꿀팁 #과학상식 #안경",
-    "files": [
-      "episodes/q007/out/01.jpg",
-      "episodes/q007/out/02.jpg",
-      "episodes/q007/out/03.jpg",
-      "episodes/q007/out/04.jpg",
-      "episodes/q007/out/05.jpg",
-      "episodes/q007/out/06.jpg"
-    ],
-    "kind": "carousel",
-    "no_fixed_tags": true,
-    "status": "승인",
-    "url": "",
-    "approved_at": "2026-12-04 22:55",
-    "approved_note": "2026-11-02 영주 자동 게시 지시 + 2026-12-01 '3.퀴즈 게시 시작' — 6장 직접 확인, 출처 확인(sources·verified)"
-  },
-  {
-    "id": "q007-reel",
-    "title": "김 서린 안경 (릴스)",
-    "caption": "안경에 김이 서리는 건 렌즈가 차가워서일까? 🔊 3초 안에 맞혀 보세요!\n\n맞히셨다면 O, 틀리셨다면 X — 댓글로 알려 주세요!",
-    "hashtags": "#안경김서림 #겨울꿀팁 #과학상식 #안경",
-    "files": [
-      "episodes/q007/reel/reel.mp4"
-    ],
-    "kind": "reel",
-    "no_fixed_tags": true,
-    "status": "게시완료",
-    "url": "https://www.instagram.com/reel/Dgn-aniqoMN/",
-    "approved_at": "2026-12-04 22:57",
-    "approved_note": "2026-11-02 영주 자동 게시 지시 + 2026-12-04 '릴스만' — 대표 프레임 확인, 음성 받아쓰기 대본과 일치",
-    "posted_at": "2026-12-07 07:55",
-    "memo": "API 게시 2026-12-07 07:55 media_id 18131027947925459"
-  },
-  {
-    "id": "q008",
-    "title": "겨울 정전기",
-    "caption": "문고리만 잡으면 찌릿! 겨울 정전기는 추워서 생길까요? ⚡ 정답과 줄이는 방법은 넘겨서 확인!\n\n맞히셨다면 O, 틀리셨다면 X — 댓글로 알려 주세요!",
-    "hashtags": "#정전기 #겨울철꿀팁 #생활과학 #오엑스퀴즈",
-    "files": [
-      "episodes/q008/out/01.jpg",
-      "episodes/q008/out/02.jpg",
-      "episodes/q008/out/03.jpg",
-      "episodes/q008/out/04.jpg",
-      "episodes/q008/out/05.jpg",
-      "episodes/q008/out/06.jpg"
-    ],
-    "kind": "carousel",
-    "no_fixed_tags": true,
-    "status": "승인",
-    "url": "",
-    "approved_at": "2026-12-05 22:56",
-    "approved_note": "2026-11-02 영주 자동 게시 지시 + 2026-12-04 '릴스만' — 6장 직접 확인, 출처 확인(sources·verified)"
-  },
-  {
-    "id": "q008-reel",
-    "title": "겨울 정전기 (릴스)",
-    "caption": "겨울 정전기, 추워서 생길까? 🔊 3초 안에 맞혀 보세요!\n\n맞히셨다면 O, 틀리셨다면 X — 댓글로 알려 주세요!",
-    "hashtags": "#정전기 #겨울철꿀팁 #생활과학 #오엑스퀴즈",
-    "files": [
-      "episodes/q008/reel/reel.mp4"
-    ],
-    "kind": "reel",
-    "no_fixed_tags": true,
-    "status": "게시완료",
-    "url": "https://www.instagram.com/reel/DgqjQTShvdy/",
-    "approved_at": "2026-12-05 23:00",
-    "approved_note": "2026-11-02 영주 자동 게시 지시 + 2026-12-04 '릴스만' — 대표 프레임 확인, 음성 받아쓰기 대본과 일치",
-    "posted_at": "2026-12-08 07:56",
-    "memo": "API 게시 2026-12-08 07:56 media_id 17972416290229871"
-  },
-  {
-    "id": "q009",
-    "title": "스마트폰 배터리",
-    "caption": "배터리 0%가 될 때까지 참았다가 충전하시나요? 🔋 정답과 이유는 넘겨서 확인!\n\n맞히셨다면 O, 틀리셨다면 X — 댓글로 알려 주세요!",
-    "hashtags": "#배터리관리 #스마트폰꿀팁 #충전습관 #폰상식",
-    "files": [
-      "episodes/q009/out/01.jpg",
-      "episodes/q009/out/02.jpg",
-      "episodes/q009/out/03.jpg",
-      "episodes/q009/out/04.jpg",
-      "episodes/q009/out/05.jpg",
-      "episodes/q009/out/06.jpg"
-    ],
-    "kind": "carousel",
-    "no_fixed_tags": true,
-    "status": "승인",
-    "url": "",
-    "approved_at": "2026-12-06 22:55",
-    "approved_note": "2026-11-02 영주 자동 게시 지시 + 2026-12-04 '릴스만' — 6장 직접 확인, 출처 확인(sources·verified)"
-  },
-  {
-    "id": "q009-reel",
-    "title": "스마트폰 배터리 (릴스)",
-    "caption": "0%까지 다 쓰고 충전해야 배터리가 오래 갈까? 🔊 3초 안에 맞혀 보세요!\n\n맞히셨다면 O, 틀리셨다면 X — 댓글로 알려 주세요!",
-    "hashtags": "#배터리관리 #스마트폰꿀팁 #충전습관 #폰상식",
-    "files": [
-      "episodes/q009/reel/reel.mp4"
-    ],
-    "kind": "reel",
-    "no_fixed_tags": true,
-    "status": "게시완료",
-    "url": "https://www.instagram.com/reel/DgtIGeHIIls/",
-    "approved_at": "2026-12-06 23:00",
-    "approved_note": "2026-11-02 영주 자동 게시 지시 + 2026-12-04 '릴스만' — 대표 프레임·음성 크기·빈 구간 확인(받아쓰기 검사는 Gemini 503으로 생략)",
-    "posted_at": "2026-12-09 07:56",
-    "memo": "API 게시 2026-12-09 07:56 media_id 18083732993401181"
-  },
-  {
-    "id": "q010",
-    "title": "냉장고 문 칸 우유",
-    "caption": "우유, 냉장고 문 칸에 두시나요? 🥛 정답과 이유는 넘겨서 확인!\n\n맞히셨다면 O, 틀리셨다면 X — 댓글로 알려 주세요!",
-    "hashtags": "#냉장고정리 #우유보관 #살림팁 #상식퀴즈",
-    "files": [
-      "episodes/q010/out/01.jpg",
-      "episodes/q010/out/02.jpg",
-      "episodes/q010/out/03.jpg",
-      "episodes/q010/out/04.jpg",
-      "episodes/q010/out/05.jpg",
-      "episodes/q010/out/06.jpg"
-    ],
-    "kind": "carousel",
-    "no_fixed_tags": true,
-    "status": "승인",
-    "url": "",
-    "approved_at": "2026-12-07 22:56",
-    "approved_note": "2026-11-02 영주 자동 게시 지시 + 2026-12-04 '릴스만' — 6장 직접 확인, 출처 확인(sources·verified)"
-  },
-  {
-    "id": "q010-reel",
-    "title": "냉장고 문 칸 우유 (릴스)",
-    "caption": "냉장고 문 칸, 우유 보관에 딱일까? 🔊 3초 안에 맞혀 보세요!\n\n맞히셨다면 O, 틀리셨다면 X — 댓글로 알려 주세요!",
-    "hashtags": "#냉장고정리 #우유보관 #살림팁 #상식퀴즈",
-    "files": [
-      "episodes/q010/reel/reel.mp4"
-    ],
-    "kind": "reel",
-    "no_fixed_tags": true,
-    "status": "게시완료",
-    "url": "https://www.instagram.com/reel/Dgvs0FXh5lH/",
-    "approved_at": "2026-12-07 22:59",
-    "approved_note": "2026-11-02 영주 자동 게시 지시 + 2026-12-04 '릴스만' — 대표 프레임 확인, 음성 받아쓰기 대본과 일치",
-    "posted_at": "2026-12-10 07:55",
-    "memo": "API 게시 2026-12-10 07:55 media_id 17901346776612779"
-  },
-  {
-    "id": "q011",
-    "title": "식빵 냉장 보관",
-    "caption": "식빵, 냉장고에 넣어 두시나요? 🍞 정답과 보관법은 넘겨서 확인!\n\n맞히셨다면 O, 틀리셨다면 X — 댓글로 알려 주세요!",
-    "hashtags": "#식빵보관 #빵보관법 #주방꿀팁 #OX상식",
-    "files": [
-      "episodes/q011/out/01.jpg",
-      "episodes/q011/out/02.jpg",
-      "episodes/q011/out/03.jpg",
-      "episodes/q011/out/04.jpg",
-      "episodes/q011/out/05.jpg",
-      "episodes/q011/out/06.jpg"
-    ],
-    "kind": "carousel",
-    "no_fixed_tags": true,
-    "status": "승인",
-    "url": "",
-    "approved_at": "2026-12-08 22:56",
-    "approved_note": "2026-11-02 영주 자동 게시 지시 + 2026-12-04 '릴스만' — 6장 직접 확인, 출처 확인(sources·verified)"
-  },
-  {
-    "id": "q011-reel",
-    "title": "식빵 냉장 보관 (릴스)",
-    "caption": "식빵, 냉장고에 넣으면 더 오래 말랑할까? 🔊 3초 안에 맞혀 보세요!\n\n맞히셨다면 O, 틀리셨다면 X — 댓글로 알려 주세요!",
-    "hashtags": "#식빵보관 #빵보관법 #주방꿀팁 #OX상식",
-    "files": [
-      "episodes/q011/reel/reel.mp4"
-    ],
-    "kind": "reel",
-    "no_fixed_tags": true,
-    "status": "게시완료",
-    "url": "https://www.instagram.com/reel/DgyRzGZB10-/",
-    "approved_at": "2026-12-08 22:59",
-    "approved_note": "2026-11-02 영주 자동 게시 지시 + 2026-12-04 '릴스만' — 대표 프레임 확인, 음성 받아쓰기 대본과 일치",
-    "posted_at": "2026-12-11 07:57",
-    "memo": "API 게시 2026-12-11 07:57 media_id 18006944381808495"
-  },
-  {
-    "id": "q012",
-    "title": "수도관 동파 예방",
-    "caption": "한파에 수도꼭지를 조금 틀어 두는 거, 효과 있을까요? 🚰 정답과 동파 예방법은 넘겨서 확인!\n\n맞히셨다면 O, 틀리셨다면 X — 댓글로 알려 주세요!",
-    "hashtags": "#동파예방 #한파대비 #겨울살림 #생활정보",
-    "files": [
-      "episodes/q012/out/01.jpg",
-      "episodes/q012/out/02.jpg",
-      "episodes/q012/out/03.jpg",
-      "episodes/q012/out/04.jpg",
-      "episodes/q012/out/05.jpg",
-      "episodes/q012/out/06.jpg"
-    ],
-    "kind": "carousel",
-    "no_fixed_tags": true,
-    "status": "승인",
-    "url": "",
-    "approved_at": "2026-12-09 22:56",
-    "approved_note": "2026-11-02 영주 자동 게시 지시 + 2026-12-04 '릴스만' — 6장 직접 확인, 출처 확인(sources·verified)"
-  },
-  {
-    "id": "q012-reel",
-    "title": "수도관 동파 예방 (릴스)",
-    "caption": "한파에 물 틀어 두기, 동파 예방일까 물 낭비일까? 🔊 3초 안에 맞혀 보세요!\n\n맞히셨다면 O, 틀리셨다면 X — 댓글로 알려 주세요!",
-    "hashtags": "#동파예방 #한파대비 #겨울살림 #생활정보",
-    "files": [
-      "episodes/q012/reel/reel.mp4"
-    ],
-    "kind": "reel",
-    "no_fixed_tags": true,
-    "status": "게시완료",
-    "url": "https://www.instagram.com/reel/Dg02Yr6BpsA/",
-    "approved_at": "2026-12-09 23:00",
-    "approved_note": "2026-11-02 영주 자동 게시 지시 + 2026-12-04 '릴스만' — 대표 프레임 확인, 음성 받아쓰기 대본과 일치",
-    "posted_at": "2026-12-12 07:55",
-    "memo": "API 게시 2026-12-12 07:55 media_id 17908343835362301"
-  },
-  {
-    "id": "q013",
-    "title": "금테 접시와 전자레인지",
-    "caption": "금테 두른 예쁜 접시, 전자레인지에 그대로 돌려도 될까요? 🍽️ 정답과 그릇 고르는 법은 넘겨서 확인!\n\n맞히셨다면 O, 틀리셨다면 X — 댓글로 알려 주세요!",
-    "hashtags": "#전자레인지 #그릇상식 #부엌꿀팁 #퀴즈한판",
-    "files": [
-      "episodes/q013/out/01.jpg",
-      "episodes/q013/out/02.jpg",
-      "episodes/q013/out/03.jpg",
-      "episodes/q013/out/04.jpg",
-      "episodes/q013/out/05.jpg",
-      "episodes/q013/out/06.jpg"
-    ],
-    "kind": "carousel",
-    "no_fixed_tags": true,
-    "status": "승인",
-    "url": "",
-    "approved_at": "2026-12-10 22:57",
-    "approved_note": "2026-11-02 영주 자동 게시 지시 — 6장 직접 확인(첫 장 줄바꿈 수정), 출처 확인(FDA·USDA·삼성·LG 검색 요약). 캐러셀은 중지 중이라 릴스 재료용"
-  },
-  {
-    "id": "q013-reel",
-    "title": "금테 접시와 전자레인지 (릴스)",
-    "caption": "금테 접시, 전자레인지에 돌려도 될까? 🔊 3초 안에 맞혀 보세요!\n\n맞히셨다면 O, 틀리셨다면 X — 댓글로 알려 주세요!",
-    "hashtags": "#전자레인지 #그릇상식 #부엌꿀팁 #퀴즈한판",
-    "files": [
-      "episodes/q013/reel/reel.mp4"
-    ],
-    "kind": "reel",
-    "no_fixed_tags": true,
-    "status": "게시완료",
-    "url": "https://www.instagram.com/reel/Dg3bHj8Nyb5/",
-    "approved_at": "2026-12-12 06:17",
-    "approved_note": "2026-11-02 영주 자동 게시 지시 + 2026-12-12 '릴스 길이를 25초 안팎으로' — 다섯 문장 판으로 다시 제작(24.1초). 프레임 6장·1.2초 넘는 무음 없음·음량(-14.9dB)·받아쓰기 대본 일치 확인",
-    "posted_at": "2026-12-13 07:54",
-    "memo": "API 게시 2026-12-13 07:54 media_id 17983879287136896"
-  },
-  {
-    "id": "q014",
-    "title": "기름에 붙은 불",
-    "caption": "프라이팬 기름에 불이 붙으면, 물부터 부어도 될까요? 🍳 정답과 대처법은 넘겨서 확인!\n\n맞히셨다면 O, 틀리셨다면 X — 댓글로 알려 주세요!",
-    "hashtags": "#주방안전 #화재예방 #기름화재 #안전상식",
-    "files": [
-      "episodes/q014/out/01.jpg",
-      "episodes/q014/out/02.jpg",
-      "episodes/q014/out/03.jpg",
-      "episodes/q014/out/04.jpg",
-      "episodes/q014/out/05.jpg",
-      "episodes/q014/out/06.jpg"
-    ],
-    "kind": "carousel",
-    "no_fixed_tags": true,
-    "status": "승인",
-    "url": "",
-    "approved_at": "2026-12-11 22:55",
-    "approved_note": "2026-11-02 영주 자동 게시 지시 — 6장 직접 확인, 출처 확인(경기도·광주 소방·케임브리지 소방서 등 검색 요약). 캐러셀은 중지 중이라 릴스 재료용"
-  },
-  {
-    "id": "q014-reel",
-    "title": "기름에 붙은 불 (릴스)",
-    "caption": "기름에 붙은 불, 물로 끄면 될까? 🔊 3초 안에 맞혀 보세요!\n\n맞히셨다면 O, 틀리셨다면 X — 댓글로 알려 주세요!",
-    "hashtags": "#주방안전 #화재예방 #기름화재 #안전상식",
-    "files": [
-      "episodes/q014/reel/reel.mp4"
-    ],
-    "kind": "reel",
-    "no_fixed_tags": true,
-    "status": "게시완료",
-    "url": "https://www.instagram.com/reel/Dg5_8Tzh9rT/",
-    "approved_at": "2026-12-12 08:32",
-    "approved_note": "2026-11-02 영주 자동 게시 지시 + 2026-12-12 '릴스 길이를 25초 안팎으로' — 다섯 문장 판으로 다시 제작(25.0초). 프레임 6장·1.2초 넘는 무음 없음·음량(-14.6dB)·받아쓰기 대본 일치 확인",
-    "posted_at": "2026-12-14 07:55",
-    "memo": "API 게시 2026-12-14 07:55 media_id 18118655873150319"
-  },
-  {
-    "id": "q015",
-    "title": "라텍스 매트리스와 전기장판",
-    "caption": "푹신한 라텍스 매트리스 위에 전기장판까지 깔면 더 따뜻할까요? 🔌 정답과 안전하게 쓰는 법은 넘겨서 확인!\n\n맞히셨다면 O, 틀리셨다면 X — 댓글로 알려 주세요!",
-    "hashtags": "#전기장판 #라텍스매트리스 #겨울철안전 #생활안전퀴즈",
-    "files": [
-      "episodes/q015/out/01.jpg",
-      "episodes/q015/out/02.jpg",
-      "episodes/q015/out/03.jpg",
-      "episodes/q015/out/04.jpg",
-      "episodes/q015/out/05.jpg",
-      "episodes/q015/out/06.jpg"
-    ],
-    "kind": "carousel",
-    "no_fixed_tags": true,
-    "status": "승인",
-    "url": "",
-    "approved_at": "2026-12-12 22:56",
-    "approved_note": "2026-11-02 영주 자동 게시 지시 — 6장 직접 확인(넘침·줄바꿈 없음). 캐러셀은 중지 중(CAROUSEL_PAUSED)"
-  },
-  {
-    "id": "q015-reel",
-    "title": "라텍스 매트리스와 전기장판 (릴스)",
-    "caption": "라텍스 매트리스 위 전기장판, 괜찮을까? 🔊 3초 안에 맞혀 보세요!\n\n전기장판 쓰는 가족에게도 보내 주세요. 맞히셨다면 O, 틀리셨다면 X — 댓글로!",
-    "hashtags": "#전기장판 #라텍스매트리스 #겨울철안전 #생활안전퀴즈",
-    "files": [
-      "episodes/q015/reel/reel.mp4"
-    ],
-    "kind": "reel",
-    "no_fixed_tags": true,
-    "status": "게시완료",
-    "url": "https://www.instagram.com/reel/Dg8kuLwhcG3/",
-    "approved_at": "2026-12-12 23:00",
-    "approved_note": "2026-11-02 영주 자동 게시 지시 — 21.9초(25초 안팎), 프레임 6장·무음(1.2초 넘는 구간 없음)·음량 -15.4dB·받아쓰기 대본 일치 확인",
-    "posted_at": "2026-12-15 07:55",
-    "memo": "API 게시 2026-12-15 07:55 media_id 18034100846692167"
-  },
-  {
-    "id": "q016",
-    "title": "가득 찬 컵 속 얼음",
-    "caption": "물이 찰랑찰랑한 컵에 얼음이 떠 있어요. 얼음이 다 녹으면 물이 넘칠까요? 🧊 정답과 이유는 넘겨서 확인!\n\n맞히셨다면 O, 틀리셨다면 X — 댓글로 알려 주세요!",
-    "hashtags": "#과학퀴즈 #얼음실험 #아르키메데스 #상식한입",
-    "files": [
-      "episodes/q016/out/01.jpg",
-      "episodes/q016/out/02.jpg",
-      "episodes/q016/out/03.jpg",
-      "episodes/q016/out/04.jpg",
-      "episodes/q016/out/05.jpg",
-      "episodes/q016/out/06.jpg"
-    ],
-    "kind": "carousel",
-    "no_fixed_tags": true,
-    "status": "승인",
-    "url": "",
-    "approved_at": "2026-12-13 22:57",
-    "approved_note": "2026-11-02 영주 자동 게시 지시 — 6장 직접 확인(넘침·줄바꿈 없음). 캐러셀은 중지 중(CAROUSEL_PAUSED)"
-  },
-  {
-    "id": "q016-reel",
-    "title": "가득 찬 컵 속 얼음 (릴스)",
-    "caption": "물 가득한 컵 속 얼음, 다 녹으면 넘칠까? 🔊 3초 안에 맞혀 보세요!\n\n과학 좋아하는 친구에게도 보내 주세요. 맞히셨다면 O, 틀리셨다면 X — 댓글로!",
-    "hashtags": "#과학퀴즈 #얼음실험 #아르키메데스 #상식한입",
-    "files": [
-      "episodes/q016/reel/reel.mp4"
-    ],
-    "kind": "reel",
-    "no_fixed_tags": true,
-    "status": "게시완료",
-    "url": "https://www.instagram.com/reel/Dg_JiGYPTh4/",
-    "approved_at": "2026-12-13 22:58",
-    "approved_note": "2026-11-02 영주 자동 게시 지시 — 24.5초, 프레임 6장·무음(1.2초 넘는 구간 없음)·음량 -15.7dB·받아쓰기 대본 일치 확인",
-    "posted_at": "2026-12-16 07:55",
-    "memo": "API 게시 2026-12-16 07:55 media_id 18020762252987863"
-  },
-  {
-    "id": "q017",
-    "title": "빙판길 주머니 속 손",
-    "caption": "꽁꽁 언 빙판길 출근길, 손이 시려서 주머니에 쏙 넣고 걸어도 괜찮을까요? 🧤 정답과 안전하게 걷는 법은 넘겨서 확인!\n\n맞히셨다면 O, 틀리셨다면 X — 댓글로 알려 주세요!",
-    "hashtags": "#빙판길 #낙상예방 #겨울출근길 #안전상식퀴즈",
-    "files": [
-      "episodes/q017/out/01.jpg",
-      "episodes/q017/out/02.jpg",
-      "episodes/q017/out/03.jpg",
-      "episodes/q017/out/04.jpg",
-      "episodes/q017/out/05.jpg",
-      "episodes/q017/out/06.jpg"
-    ],
-    "kind": "carousel",
-    "no_fixed_tags": true,
-    "status": "승인",
-    "url": "",
-    "approved_at": "2026-12-14 22:56",
-    "approved_note": "2026-11-02 영주 자동 게시 지시 — 6장 직접 확인(넘침·줄바꿈 없음). 캐러셀은 중지 중(CAROUSEL_PAUSED)"
-  },
-  {
-    "id": "q017-reel",
-    "title": "빙판길 주머니 속 손 (릴스)",
-    "caption": "빙판길에서 주머니에 손 넣고 걸어도 될까? 🔊 3초 안에 맞혀 보세요!\n\n출근길 가족에게도 보내 주세요. 맞히셨다면 O, 틀리셨다면 X — 댓글로!",
-    "hashtags": "#빙판길 #낙상예방 #겨울출근길 #안전상식퀴즈",
-    "files": [
-      "episodes/q017/reel/reel.mp4"
-    ],
-    "kind": "reel",
-    "no_fixed_tags": true,
-    "status": "게시완료",
-    "url": "https://www.instagram.com/reel/DhBuTwPBBU-/",
-    "approved_at": "2026-12-14 22:57",
-    "approved_note": "2026-11-02 영주 자동 게시 지시 — 22.5초, 프레임 6장·무음(1.2초 넘는 구간 없음)·음량 -15.5dB·받아쓰기 대본 일치 확인",
-    "posted_at": "2026-12-17 07:55",
-    "memo": "API 게시 2026-12-17 07:55 media_id 18108830573641267"
-  },
-  {
-    "id": "q018",
-    "title": "폭설에 갇힌 차",
-    "caption": "펑펑 내리는 눈에 차가 꼼짝도 안 한다면, 차를 두고 걸어 나가는 게 나을까요? 🚗 정답과 그때 할 일은 넘겨서 확인!\n\n맞히셨다면 O, 틀리셨다면 X — 댓글로 알려 주세요!",
-    "hashtags": "#폭설 #대설주의보 #겨울운전 #생활안전상식",
-    "files": [
-      "episodes/q018/out/01.jpg",
-      "episodes/q018/out/02.jpg",
-      "episodes/q018/out/03.jpg",
-      "episodes/q018/out/04.jpg",
-      "episodes/q018/out/05.jpg",
-      "episodes/q018/out/06.jpg"
-    ],
-    "kind": "carousel",
-    "no_fixed_tags": true,
-    "status": "승인",
-    "url": "",
-    "approved_at": "2026-12-15 22:56",
-    "approved_note": "2026-11-02 영주 자동 게시 지시 — 6장 직접 확인(넘침·줄바꿈 없음). 캐러셀은 중지 중(CAROUSEL_PAUSED)"
-  },
-  {
-    "id": "q018-reel",
-    "title": "폭설에 갇힌 차 (릴스)",
-    "caption": "폭설에 갇힌 차, 걸어서 나가야 할까? 🔊 3초 안에 맞혀 보세요!\n\n겨울에 운전하는 가족에게도 보내 주세요. 맞히셨다면 O, 틀리셨다면 X — 댓글로!",
-    "hashtags": "#폭설 #대설주의보 #겨울운전 #생활안전상식",
-    "files": [
-      "episodes/q018/reel/reel.mp4"
-    ],
-    "kind": "reel",
-    "no_fixed_tags": true,
-    "status": "게시완료",
-    "url": "https://www.instagram.com/reel/DhETG2egTf8/",
-    "approved_at": "2026-12-15 22:59",
-    "approved_note": "2026-11-02 영주 자동 게시 지시 — 22.9초, 프레임 6장·무음(1.2초 넘는 구간 없음)·음량 -15.0dB·받아쓰기 대본 일치('119'는 '일일구'로 읽힘) 확인",
-    "posted_at": "2026-12-18 07:55",
-    "memo": "API 게시 2026-12-18 07:55 media_id 18125695687961323"
-  },
-  {
-    "id": "q019",
-    "title": "고구마 냉장 보관",
-    "caption": "겨울이면 한 박스씩 사는 고구마, 냉장고에 넣어 두면 더 오래갈까요? 🍠 정답과 보관법은 넘겨서 확인!\n\n맞히셨다면 O, 틀리셨다면 X — 댓글로 알려 주세요!",
-    "hashtags": "#고구마보관 #겨울간식 #식재료보관법 #부엌상식",
-    "files": [
-      "episodes/q019/out/01.jpg",
-      "episodes/q019/out/02.jpg",
-      "episodes/q019/out/03.jpg",
-      "episodes/q019/out/04.jpg",
-      "episodes/q019/out/05.jpg",
-      "episodes/q019/out/06.jpg"
-    ],
-    "kind": "carousel",
-    "no_fixed_tags": true,
-    "status": "승인",
-    "url": "",
-    "approved_at": "2026-12-16 22:58",
-    "approved_note": "2026-11-02 영주 자동 게시 지시 — 6장 직접 확인(넘침·줄바꿈 없음). 캐러셀은 중지 중(CAROUSEL_PAUSED)"
-  },
-  {
-    "id": "q019-reel",
-    "title": "고구마 냉장 보관 (릴스)",
-    "caption": "고구마, 냉장고에 넣으면 오래갈까? 🔊 3초 안에 맞혀 보세요!\n\n고구마 한 박스 산 친구에게도 보내 주세요. 맞히셨다면 O, 틀리셨다면 X — 댓글로!",
-    "hashtags": "#고구마보관 #겨울간식 #식재료보관법 #부엌상식",
-    "files": [
-      "episodes/q019/reel/reel.mp4"
-    ],
-    "kind": "reel",
-    "no_fixed_tags": true,
-    "status": "게시완료",
-    "url": "https://www.instagram.com/reel/DhG4AZCyG3e/",
-    "approved_at": "2026-12-16 23:00",
-    "approved_note": "2026-11-02 영주 자동 게시 지시 — 22.8초, 대표 프레임 6장·무음 구간 없음·평균 -15.3dB·받아쓰기 대본과 일치 확인",
-    "posted_at": "2026-12-19 07:56",
-    "memo": "API 게시 2026-12-19 07:56 media_id 18102461246240384"
-  },
-  {
-    "id": "q020",
-    "title": "전자레인지로 데운 물",
-    "caption": "전자레인지로 물만 데웠는데, 꺼내는 순간 갑자기 끓어 넘칠 수 있을까요? ☕ 정답과 이유는 넘겨서 확인!\n\n맞히셨다면 O, 틀리셨다면 X — 댓글로 알려 주세요!",
-    "hashtags": "#전자레인지사용법 #부엌안전 #화상주의 #과학퀴즈",
-    "files": [
-      "episodes/q020/out/01.jpg",
-      "episodes/q020/out/02.jpg",
-      "episodes/q020/out/03.jpg",
-      "episodes/q020/out/04.jpg",
-      "episodes/q020/out/05.jpg",
-      "episodes/q020/out/06.jpg"
-    ],
-    "kind": "carousel",
-    "no_fixed_tags": true,
-    "status": "승인",
-    "url": "",
-    "approved_at": "2026-12-17 22:57",
-    "approved_note": "2026-11-02 영주 자동 게시 지시 — 6장 직접 확인(넘침·줄바꿈 없음). 캐러셀은 중지 중(CAROUSEL_PAUSED)"
-  },
-  {
-    "id": "q020-reel",
-    "title": "전자레인지로 데운 물 (릴스)",
-    "caption": "전자레인지로 데운 물, 갑자기 끓어 넘칠 수 있다? 🔊 3초 안에 맞혀 보세요!\n\n물 데워 커피 타는 사람에게도 보내 주세요. 맞히셨다면 O, 틀리셨다면 X — 댓글로!",
-    "hashtags": "#전자레인지사용법 #부엌안전 #화상주의 #과학퀴즈",
-    "files": [
-      "episodes/q020/reel/reel.mp4"
-    ],
-    "kind": "reel",
-    "no_fixed_tags": true,
-    "status": "게시완료",
-    "url": "https://www.instagram.com/reel/DhJcwEdzOE3/",
-    "approved_at": "2026-12-17 23:00",
-    "approved_note": "2026-11-02 영주 자동 게시 지시 — 24.0초, 대표 프레임 6장·무음 구간 없음·평균 -15.3dB·받아쓰기 대본과 일치 확인",
-    "posted_at": "2026-12-20 07:55",
-    "memo": "API 게시 2026-12-20 07:55 media_id 17910285444350238"
-  },
-  {
-    "id": "q021",
-    "title": "전기히터와 멀티탭",
-    "caption": "추운 날 꺼내 쓰는 전기히터, 멀티탭에 꽂아 써도 괜찮을까요? 🔌 정답과 안전하게 쓰는 법은 넘겨서 확인!\n\n맞히셨다면 O, 틀리셨다면 X — 댓글로 알려 주세요!",
-    "hashtags": "#전기히터 #멀티탭안전 #겨울화재예방 #난방기안전",
-    "files": [
-      "episodes/q021/out/01.jpg",
-      "episodes/q021/out/02.jpg",
-      "episodes/q021/out/03.jpg",
-      "episodes/q021/out/04.jpg",
-      "episodes/q021/out/05.jpg",
-      "episodes/q021/out/06.jpg"
-    ],
-    "kind": "carousel",
-    "no_fixed_tags": true,
-    "status": "승인",
-    "url": "",
-    "approved_at": "2026-12-18 22:58",
-    "approved_note": "2026-11-02 영주 자동 게시 지시 — 6장 직접 확인(넘침·줄바꿈 없음). 캐러셀은 중지 중(CAROUSEL_PAUSED)"
-  },
-  {
-    "id": "q021-reel",
-    "title": "전기히터와 멀티탭 (릴스)",
-    "caption": "전기히터, 멀티탭에 꽂아 써도 될까? 🔊 3초 안에 맞혀 보세요!\n\n멀티탭에 히터 꽂아 둔 가족에게도 보내 주세요. 맞히셨다면 O, 틀리셨다면 X — 댓글로!",
-    "hashtags": "#전기히터 #멀티탭안전 #겨울화재예방 #난방기안전",
-    "files": [
-      "episodes/q021/reel/reel.mp4"
-    ],
-    "kind": "reel",
-    "no_fixed_tags": true,
-    "status": "게시완료",
-    "url": "https://www.instagram.com/reel/DhMBglqhLm6/",
-    "approved_at": "2026-12-18 23:23",
-    "approved_note": "2026-11-02 영주 자동 게시 지시 — 21.4초, 대표 프레임·무음 구간 없음·평균 -15.4dB·받아쓰기 대본과 일치 확인(넷째 줄은 '끄고 나가요'로 읽혀 문장을 바꿔 다시 만듦)",
-    "posted_at": "2026-12-21 07:55",
-    "memo": "API 게시 2026-12-21 07:55 media_id 18192131890449589"
-  },
-  {
-    "id": "q022",
-    "title": "불 위에 냄비 두고 자리 비우기",
-    "caption": "가스레인지에 냄비 올려 두고, 잠깐 다른 일 해도 괜찮을까요? 🍲 정답과 주방 화재 막는 법은 넘겨서 확인!\n\n맞히셨다면 O, 틀리셨다면 X — 댓글로 알려 주세요!",
-    "hashtags": "#주방화재 #가스레인지 #요리안전 #불조심",
-    "files": [
-      "episodes/q022/out/01.jpg",
-      "episodes/q022/out/02.jpg",
-      "episodes/q022/out/03.jpg",
-      "episodes/q022/out/04.jpg",
-      "episodes/q022/out/05.jpg",
-      "episodes/q022/out/06.jpg"
-    ],
-    "kind": "carousel",
-    "no_fixed_tags": true,
-    "status": "승인",
-    "url": "",
-    "approved_at": "2026-12-19 22:58",
-    "approved_note": "2026-11-02 영주 자동 게시 지시 — 6장 직접 확인(넘침·줄바꿈 없음, 4장 문구 고친 뒤 다시 확인). 캐러셀은 중지 중(CAROUSEL_PAUSED)"
-  },
-  {
-    "id": "q022-reel",
-    "title": "불 위에 냄비 두고 자리 비우기 (릴스)",
-    "caption": "가스레인지에 냄비 올려 두고 잠깐 자리 비워도 될까? 🔊 3초 안에 맞혀 보세요!\n\n국 올려 두고 딴 일 하는 가족에게도 보내 주세요. 맞히셨다면 O, 틀리셨다면 X — 댓글로!",
-    "hashtags": "#주방화재 #가스레인지 #요리안전 #불조심",
-    "files": [
-      "episodes/q022/reel/reel.mp4"
-    ],
-    "kind": "reel",
-    "no_fixed_tags": true,
-    "status": "게시완료",
-    "url": "https://www.instagram.com/reel/DhOmW4-hgGt/",
-    "approved_at": "2026-12-19 23:03",
-    "approved_note": "2026-11-02 영주 자동 게시 지시 — 20.8초, 대표 프레임 6장·무음 구간 없음·평균 -15.6dB·받아쓰기 대본과 일치 확인(둘째 줄은 모델 3개 중 2개가 글자 그대로, 1개는 같은 뜻)",
-    "posted_at": "2026-12-22 07:55",
-    "memo": "API 게시 2026-12-22 07:55 media_id 18141540703634523"
-  },
-  {
-    "id": "q023",
-    "title": "일산화탄소 냄새",
-    "caption": "보일러·난로 켜는 겨울, 일산화탄소가 새면 냄새로 알아챌 수 있을까요? 💨 정답과 대비하는 법은 넘겨서 확인!\n\n맞히셨다면 O, 틀리셨다면 X — 댓글로 알려 주세요!",
-    "hashtags": "#일산화탄소 #가스안전 #겨울철안전수칙 #보일러점검",
-    "files": [
-      "episodes/q023/out/01.jpg",
-      "episodes/q023/out/02.jpg",
-      "episodes/q023/out/03.jpg",
-      "episodes/q023/out/04.jpg",
-      "episodes/q023/out/05.jpg",
-      "episodes/q023/out/06.jpg"
-    ],
-    "kind": "carousel",
-    "no_fixed_tags": true,
-    "status": "승인",
-    "url": "",
-    "approved_at": "2026-12-20 22:57",
-    "approved_note": "2026-11-02 영주 자동 게시 지시 — 6장 직접 확인(넘침·줄바꿈 없음). 캐러셀은 중지 중(CAROUSEL_PAUSED)"
-  },
-  {
-    "id": "q023-reel",
-    "title": "일산화탄소 냄새 (릴스)",
-    "caption": "일산화탄소, 냄새로 알아챌 수 있을까? 🔊 3초 안에 맞혀 보세요!\n\n보일러 켜고 자는 가족에게도 보내 주세요. 맞히셨다면 O, 틀리셨다면 X — 댓글로!",
-    "hashtags": "#일산화탄소 #가스안전 #겨울철안전수칙 #보일러점검",
-    "files": [
-      "episodes/q023/reel/reel.mp4"
-    ],
-    "kind": "reel",
-    "no_fixed_tags": true,
-    "status": "게시완료",
-    "url": "https://www.instagram.com/reel/DhRLHRzt0t6/",
-    "approved_at": "2026-12-20 22:58",
-    "approved_note": "2026-11-02 영주 자동 게시 지시 — B안 20.2초, 대표 프레임(첫 화면 두 줄 확인)·무음 구간 없음·평균 -15.3dB·받아쓰기 대본과 일치 확인",
-    "posted_at": "2026-12-23 07:55",
-    "memo": "API 게시 2026-12-23 07:55 media_id 18162373999482936"
-  },
-  {
-    "id": "q024",
-    "title": "트리 전구 켜 두고 자기",
-    "caption": "크리스마스 트리 전구, 예뻐서 밤새 켜 두고 자도 괜찮을까요? 🎄 정답과 안전하게 즐기는 법은 넘겨서 확인!\n\n맞히셨다면 O, 틀리셨다면 X — 댓글로 알려 주세요!",
-    "hashtags": "#크리스마스트리 #트리전구 #연말안전 #성탄절",
-    "files": [
-      "episodes/q024/out/01.jpg",
-      "episodes/q024/out/02.jpg",
-      "episodes/q024/out/03.jpg",
-      "episodes/q024/out/04.jpg",
-      "episodes/q024/out/05.jpg",
-      "episodes/q024/out/06.jpg"
-    ],
-    "kind": "carousel",
-    "no_fixed_tags": true,
-    "status": "승인",
-    "url": "",
-    "approved_at": "2026-12-21 22:57",
-    "approved_note": "2026-11-02 영주 자동 게시 지시 — 6장 직접 확인(넘침·줄바꿈 없음). 캐러셀은 중지 중이라 올리지 않음"
-  },
-  {
-    "id": "q024-reel",
-    "title": "트리 전구 켜 두고 자기 (릴스)",
-    "caption": "크리스마스 트리 전구, 켜 둔 채 자도 될까? 🔊 3초 안에 맞혀 보세요!\n\n트리 켜 두고 자는 친구에게도 보내 주세요. 맞히셨다면 O, 틀리셨다면 X — 댓글로!",
-    "hashtags": "#크리스마스트리 #트리전구 #연말안전 #성탄절",
-    "files": [
-      "episodes/q024/reel/reel.mp4"
-    ],
-    "kind": "reel",
-    "no_fixed_tags": true,
-    "status": "게시완료",
-    "url": "https://www.instagram.com/reel/DhTv6IjxCKh/",
-    "approved_at": "2026-12-21 22:58",
-    "approved_note": "2026-11-02 영주 자동 게시 지시 — A안(짝수 회차), 20.1초, 프레임·무음 없음·음량 -15.6dB·받아쓰기 대본과 일치 확인",
-    "posted_at": "2026-12-24 07:55",
-    "memo": "API 게시 2026-12-24 07:55 media_id 18100489715175605"
-  },
-  {
-    "id": "q025",
-    "title": "촛불 켜 두고 자리 비우기",
-    "caption": "향초·촛불, 잠깐 다녀올 거면 켜 둬도 괜찮을까요? 🕯️ 정답과 안전하게 쓰는 법은 넘겨서 확인!\n\n맞히셨다면 O, 틀리셨다면 X — 댓글로 알려 주세요!",
-    "hashtags": "#향초 #캔들 #촛불안전 #연말파티 #화재예방",
-    "files": [
-      "episodes/q025/out/01.jpg",
-      "episodes/q025/out/02.jpg",
-      "episodes/q025/out/03.jpg",
-      "episodes/q025/out/04.jpg",
-      "episodes/q025/out/05.jpg",
-      "episodes/q025/out/06.jpg"
-    ],
-    "kind": "carousel",
-    "no_fixed_tags": true,
-    "status": "승인",
-    "url": "",
-    "approved_at": "2026-12-22 22:56",
-    "approved_note": "2026-11-02 영주 자동 게시 지시 — 6장 직접 확인(넘침·줄바꿈 없음). 캐러셀은 중지 중이라 올리지 않음"
-  },
-  {
-    "id": "q025-reel",
-    "title": "촛불 켜 두고 자리 비우기 (릴스)",
-    "caption": "촛불, 잠깐이면 켜 둔 채 자리 비워도 될까? 🔊 3초 안에 맞혀 보세요!\n\n향초 좋아하는 친구에게도 보내 주세요. 맞히셨다면 O, 틀리셨다면 X — 댓글로!",
-    "hashtags": "#향초 #캔들 #촛불안전 #연말파티 #화재예방",
-    "files": [
-      "episodes/q025/reel/reel.mp4"
-    ],
-    "kind": "reel",
-    "no_fixed_tags": true,
-    "status": "게시완료",
-    "url": "https://www.instagram.com/reel/DhWUzCuhM13/",
-    "approved_at": "2026-12-22 22:57",
-    "approved_note": "2026-11-02 영주 자동 게시 지시 — B안(홀수 회차), 21.0초, 첫 화면 두 줄·프레임·무음 없음·음량 -14.8dB·받아쓰기 대본과 일치 확인",
-    "posted_at": "2026-12-25 07:56",
-    "memo": "API 게시 2026-12-25 07:56 media_id 18115092428633058"
-  },
-  {
-    "id": "q026",
-    "title": "전기장판 접어서 보관하기",
-    "caption": "전기장판, 자리 차지한다고 착착 접어서 넣어 두셨나요? 🛏️ 정답과 안전하게 보관하는 법은 넘겨서 확인!\n\n맞히셨다면 O, 틀리셨다면 X — 댓글로 알려 주세요!",
-    "hashtags": "#전기장판 #전기요 #난방용품 #살림꿀팁",
-    "files": [
-      "episodes/q026/out/01.jpg",
-      "episodes/q026/out/02.jpg",
-      "episodes/q026/out/03.jpg",
-      "episodes/q026/out/04.jpg",
-      "episodes/q026/out/05.jpg",
-      "episodes/q026/out/06.jpg"
-    ],
-    "kind": "carousel",
-    "no_fixed_tags": true,
-    "status": "승인",
-    "url": "",
-    "approved_at": "2026-12-23 22:58",
-    "approved_note": "2026-11-02 영주 자동 게시 지시 — 6장 직접 확인(5장 줄바꿈 고침). 캐러셀은 중지 중이라 올리지 않음"
-  },
-  {
-    "id": "q026-reel",
-    "title": "전기장판 접어서 보관하기 (릴스)",
-    "caption": "전기장판, 접어서 보관해도 될까? 🔊 3초 안에 맞혀 보세요!\n\n전기장판 쓰는 가족에게도 보내 주세요. 맞히셨다면 O, 틀리셨다면 X — 댓글로!",
-    "hashtags": "#전기장판 #전기요 #난방용품 #살림꿀팁",
-    "files": [
-      "episodes/q026/reel/reel.mp4"
-    ],
-    "kind": "reel",
-    "no_fixed_tags": true,
-    "status": "게시완료",
-    "url": "https://www.instagram.com/reel/DhY5j0DBJA7/",
-    "approved_at": "2026-12-23 22:59",
-    "approved_note": "2026-11-02 영주 자동 게시 지시 — A안(짝수 회차), 20.6초, 프레임·무음 없음·음량 -15.6dB·받아쓰기 대본과 일치 확인",
-    "posted_at": "2026-12-26 07:56",
-    "memo": "API 게시 2026-12-26 07:56 media_id 18134950130512336"
-  },
-  {
-    "id": "q027",
-    "title": "소화기에도 기한이 있을까",
-    "caption": "집 구석에 있는 소화기, 언제 샀는지 기억나시나요? 🧯 소화기에도 쓰는 기한이 있을까요? 정답과 법 조항은 넘겨서 확인!\n\n맞히셨다면 O, 틀리셨다면 X — 댓글로 알려 주세요!",
-    "hashtags": "#소화기 #소방안전 #생활법률 #연말대청소",
-    "files": [
-      "episodes/q027/out/01.jpg",
-      "episodes/q027/out/02.jpg",
-      "episodes/q027/out/03.jpg",
-      "episodes/q027/out/04.jpg",
-      "episodes/q027/out/05.jpg",
-      "episodes/q027/out/06.jpg"
-    ],
-    "kind": "carousel",
-    "no_fixed_tags": true,
-    "status": "승인",
-    "url": "",
-    "approved_at": "2026-12-24 22:59",
-    "approved_note": "2026-11-02 영주 자동 게시 지시 — 6장 직접 확인(넘침·줄바꿈 없음), 법령 원문 확인. 캐러셀은 중지 중이라 올리지 않음"
-  },
-  {
-    "id": "q027-reel",
-    "title": "소화기에도 기한이 있을까 (릴스)",
-    "caption": "소화기에도 쓰는 기한이 있을까? 🔊 3초 안에 맞혀 보세요!\n\n소화기 확인할 가족에게도 보내 주세요. 맞히셨다면 O, 틀리셨다면 X — 댓글로!",
-    "hashtags": "#소화기 #소방안전 #생활법률 #연말대청소",
-    "files": [
-      "episodes/q027/reel/reel.mp4"
-    ],
-    "kind": "reel",
-    "no_fixed_tags": true,
-    "status": "게시완료",
-    "url": "https://www.instagram.com/reel/DhbeQSahses/",
-    "approved_at": "2026-12-24 23:00",
-    "approved_note": "2026-11-02 영주 자동 게시 지시 — B안(홀수 회차), 20.0초, 첫 화면 두 줄·프레임·무음 없음·음량 -15.7dB·받아쓰기 대본과 일치 확인",
-    "posted_at": "2026-12-27 07:55",
-    "memo": "API 게시 2026-12-27 07:55 media_id 17891997708626763"
-  },
-  {
-    "id": "q028",
-    "title": "모임 음식 실온에 두기",
-    "caption": "연말 모임 상차림, 겨울이니까 식탁에 계속 둬도 괜찮을까요? 🍗 정답과 남은 음식 보관법은 넘겨서 확인!\n\n맞히셨다면 O, 틀리셨다면 X — 댓글로 알려 주세요!",
-    "hashtags": "#연말모임 #홈파티 #식중독예방 #남은음식보관",
-    "files": [
-      "episodes/q028/out/01.jpg",
-      "episodes/q028/out/02.jpg",
-      "episodes/q028/out/03.jpg",
-      "episodes/q028/out/04.jpg",
-      "episodes/q028/out/05.jpg",
-      "episodes/q028/out/06.jpg"
-    ],
-    "kind": "carousel",
-    "no_fixed_tags": true,
-    "status": "승인",
-    "url": "",
-    "approved_at": "2026-12-25 22:58",
-    "approved_note": "2026-11-02 영주 자동 게시 지시 — 6장 직접 확인(넘침·줄바꿈 없음, 출처에 없는 팁 1개 교체). 캐러셀은 중지 중이라 올리지 않음"
-  },
-  {
-    "id": "q028-reel",
-    "title": "모임 음식 실온에 두기 (릴스)",
-    "caption": "모임 음식, 실온에 반나절 둬도 괜찮을까? 🔊 3초 안에 맞혀 보세요!\n\n연말 모임 준비하는 친구에게도 보내 주세요. 맞히셨다면 O, 틀리셨다면 X — 댓글로!",
-    "hashtags": "#연말모임 #홈파티 #식중독예방 #남은음식보관",
-    "files": [
-      "episodes/q028/reel/reel.mp4"
-    ],
-    "kind": "reel",
-    "no_fixed_tags": true,
-    "status": "게시완료",
-    "url": "https://www.instagram.com/reel/DheDILpPDJC/",
-    "approved_at": "2026-12-25 23:00",
-    "approved_note": "2026-11-02 영주 자동 게시 지시 — A안(짝수 회차), 20.0초, 프레임·무음 없음·음량 -15.2dB·받아쓰기 확인(첫 줄 '모임'을 한 모델이 '남은/무침'으로 들었으나 두 모델은 '모임'으로 받아씀)",
-    "posted_at": "2026-12-28 07:55",
-    "memo": "API 게시 2026-12-28 07:55 media_id 18003307428107099"
-  },
-  {
-    "id": "q029",
-    "title": "버너보다 큰 불판 올리기",
-    "caption": "연말 고기 파티, 휴대용 버너에 큰 불판 올리면 한 번에 많이 굽겠죠? 🔥 그런데 정말 괜찮을까요? 정답은 넘겨서 확인!\n\n맞히셨다면 O, 틀리셨다면 X — 댓글로 알려 주세요!",
-    "hashtags": "#휴대용버너 #부탄가스 #가스안전 #캠핑요리 #고기파티",
-    "files": [
-      "episodes/q029/out/01.jpg",
-      "episodes/q029/out/02.jpg",
-      "episodes/q029/out/03.jpg",
-      "episodes/q029/out/04.jpg",
-      "episodes/q029/out/05.jpg",
-      "episodes/q029/out/06.jpg"
-    ],
-    "kind": "carousel",
-    "no_fixed_tags": true,
-    "status": "승인",
-    "url": "",
-    "approved_at": "2026-12-26 22:57",
-    "approved_note": "2026-11-02 영주 자동 게시 지시 — 6장 직접 확인(넘침·줄바꿈 없음, 4장 표현을 출처에 맞춤). 캐러셀은 중지 중이라 올리지 않음"
-  },
-  {
-    "id": "q029-reel",
-    "title": "버너보다 큰 불판 올리기 (릴스)",
-    "caption": "휴대용 버너보다 큰 불판, 올려 써도 될까? 🔊 3초 안에 맞혀 보세요!\n\n고기 파티 하는 친구에게도 보내 주세요. 맞히셨다면 O, 틀리셨다면 X — 댓글로!",
-    "hashtags": "#휴대용버너 #부탄가스 #가스안전 #캠핑요리 #고기파티",
-    "files": [
-      "episodes/q029/reel/reel.mp4"
-    ],
-    "kind": "reel",
-    "no_fixed_tags": true,
-    "status": "게시완료",
-    "url": "https://www.instagram.com/reel/Dhgn8_Xgaqc/",
-    "approved_at": "2026-12-26 22:59",
-    "approved_note": "2026-11-02 영주 자동 게시 지시 — B안(홀수 회차), 20.6초, 첫 화면 두 줄·카운트다운·설명 장 프레임·무음 없음·음량 -15.4dB·받아쓰기 대본과 일치 확인",
-    "posted_at": "2026-12-29 07:56",
-    "memo": "API 게시 2026-12-29 07:56 media_id 18119055422163511"
-  },
-  {
-    "id": "q030",
-    "title": "떡이 목에 걸렸을 때",
-    "caption": "떡국 먹다 떡이 목에 걸렸는데 기침은 나온다면, 바로 하임리히법을 해야 할까요? 🍡 정답과 순서는 넘겨서 확인!\n\n맞히셨다면 O, 틀리셨다면 X — 댓글로 알려 주세요!",
-    "hashtags": "#하임리히법 #응급처치 #떡국 #새해안전",
-    "files": [
-      "episodes/q030/out/01.jpg",
-      "episodes/q030/out/02.jpg",
-      "episodes/q030/out/03.jpg",
-      "episodes/q030/out/04.jpg",
-      "episodes/q030/out/05.jpg",
-      "episodes/q030/out/06.jpg"
-    ],
-    "kind": "carousel",
-    "no_fixed_tags": true,
-    "status": "승인",
-    "url": "",
-    "approved_at": "2026-12-27 22:58",
-    "approved_note": "2026-11-02 영주 자동 게시 지시 — 6장 직접 확인(넘침·줄바꿈 없음). 캐러셀은 중지 중이라 올리지 않음"
-  },
-  {
-    "id": "q030-reel",
-    "title": "떡이 목에 걸렸을 때 (릴스)",
-    "caption": "떡이 걸려도 기침이 나면, 바로 하임리히법? 🔊 3초 안에 맞혀 보세요!\n\n부모님께도 꼭 보내 주세요. 맞히셨다면 O, 틀리셨다면 X — 댓글로!",
-    "hashtags": "#하임리히법 #응급처치 #떡국 #새해안전",
-    "files": [
-      "episodes/q030/reel/reel.mp4"
-    ],
-    "kind": "reel",
-    "no_fixed_tags": true,
-    "status": "승인",
-    "url": "",
-    "approved_at": "2026-12-27 23:00",
-    "approved_note": "2026-11-02 영주 자동 게시 지시 — A안(짝수 회차), 21.4초, 프레임·무음 없음·음량 -15.5dB·받아쓰기 대본과 일치 확인",
-    "memo": "2026-12-29 영주 'B안' 결정에 따라 첫 화면을 B안으로 다시 만듦(20.6초, 음성 그대로, 프레임·카운트다운·무음·음량 -15.3dB 확인)"
-  },
-  {
-    "id": "q031",
-    "title": "가습기 남은 물에 새 물 채우기",
-    "caption": "어제 쓰던 가습기, 물이 조금 남았으면 그냥 더 부어서 쓰시나요? 💧 정답과 관리법은 넘겨서 확인!\n\n맞히셨다면 O, 틀리셨다면 X — 댓글로 알려 주세요!",
-    "hashtags": "#가습기 #가습기관리 #겨울살림 #실내습도",
-    "files": [
-      "episodes/q031/out/01.jpg",
-      "episodes/q031/out/02.jpg",
-      "episodes/q031/out/03.jpg",
-      "episodes/q031/out/04.jpg",
-      "episodes/q031/out/05.jpg",
-      "episodes/q031/out/06.jpg"
-    ],
-    "kind": "carousel",
-    "no_fixed_tags": true,
-    "status": "승인",
-    "url": "",
-    "approved_at": "2026-12-28 22:58",
-    "approved_note": "2026-11-02 영주 자동 게시 지시 — 6장 직접 확인(넘침·줄바꿈 없음). 캐러셀은 중지 중이라 올리지 않음"
-  },
-  {
-    "id": "q031-reel",
-    "title": "가습기 남은 물에 새 물 채우기 (릴스)",
-    "caption": "가습기 남은 물에 새 물만 채워도 될까? 🔊 3초 안에 맞혀 보세요!\n\n가습기 켜고 자는 친구에게도 보내 주세요. 맞히셨다면 O, 틀리셨다면 X — 댓글로!",
-    "hashtags": "#가습기 #가습기관리 #겨울살림 #실내습도",
-    "files": [
-      "episodes/q031/reel/reel.mp4"
-    ],
-    "kind": "reel",
-    "no_fixed_tags": true,
-    "status": "승인",
-    "url": "",
-    "approved_at": "2026-12-28 22:59",
-    "approved_note": "2026-11-02 영주 자동 게시 지시 — B안(홀수 회차), 20.4초, 첫 화면 두 줄·프레임·무음 없음·음량 -15.0dB·받아쓰기 대본과 일치 확인"
-  }
+ {
+  "id": "ep001",
+  "title": "PC 없이 인스타툰 계정 하나 만들 수 있을까?",
+  "caption": "폰만으로 인스타툰 계정을 굴릴 수 있을까? 해 보니 처음 설정은 PC가 필요했어요.\n\n실제 순서\n1) 인스타 크리에이터 계정\n2) 페이스북 페이지 연결\n3) Meta 개발자 앱 + 페이지 토큰\n4) GitHub Actions 예약 게시\n5) Cloudflare Pages 이미지 주소\n\n걸린 시간 약 50분 · 추가 비용 0원 (실제 기록, 원래 쓰던 구독은 제외)\n이름 후보는 두 번 퇴짜 놓고 세 번째에 골랐고, 첫 핸들 'solo.inc' 는 이미 쓰이고 있어서 @soloinc.official 로.\n\n쓴 도구: Claude(대본·설정 안내), 무료 이미지 생성 모델(그림), Meta Graph API, GitHub Actions, Cloudflare Pages\n핵심 프롬프트 일부: \"simple clean black line art, single accent color warm orange\"\n\n나중에 따라 하실 분은 저장해 두세요.",
+  "hashtags": "#AI부업 #1인기업 #업무자동화 #일상툰",
+  "files": [
+   "episodes/ep001/out/01.jpg",
+   "episodes/ep001/out/02.jpg",
+   "episodes/ep001/out/03.jpg",
+   "episodes/ep001/out/04.jpg",
+   "episodes/ep001/out/05.jpg",
+   "episodes/ep001/out/06.jpg"
+  ],
+  "kind": "carousel",
+  "status": "게시완료",
+  "url": "https://www.instagram.com/p/DfQOPCFmV55/",
+  "approved_at": "2026-11-02 20:58",
+  "approved_note": "2026-11-02 채팅: 영주 '삭제했어요, 다시 올려 주세요' (말풍선 그림 기준 배치본)",
+  "memo": "API 게시 2026-11-02 22:37 media_id 18094834799176680 / 첫 게시 https://www.instagram.com/p/DfPbgqFjs8k/ 는 말풍선 위치 문제로 영주가 2026-11-02 앱에서 삭제 → 재게시 / API 게시 2026-11-03 06:00 media_id 18118720384994757"
+ },
+ {
+  "id": "ep001-reel",
+  "title": "폰으로 인스타툰 계정 만들기 (릴스)",
+  "caption": "폰만으로 인스타툰 계정, 혼자 굴릴 수 있을까? 20초 요약.\n\n이름 후보 두 번 퇴짜 → 세 번째에 고른 이름은 이미 누가 쓰는 중 → 자동 게시까지 연결할 곳만 5군데.\n걸린 시간 약 50분 · 추가 비용 0원 (실제 기록, 원래 쓰던 구독 제외)\n\n그림은 전부 코드로 그렸고, 목소리는 AI 음성이에요.\n쓴 도구: Claude(대본·코드 애니메이션), Gemini(음성), GitHub Actions, Cloudflare Pages\n\n컷별 과정은 앞 게시물에 있어요. 따라 하실 분은 저장해 두세요.",
+  "hashtags": "#AI부업 #1인기업 #업무자동화 #코드애니메이션",
+  "files": [
+   "reels/episodes/20261102-sample/out/reel.mp4"
+  ],
+  "kind": "reel",
+  "status": "게시완료",
+  "url": "https://www.instagram.com/reel/DfPgz1Mhxqz/",
+  "numbers_source": "ep001 과 같음(커밋 시각 21:01→21:47 KST, 새 결제 없음 — 영주 확인)",
+  "approved_at": "2026-11-02 14:20",
+  "approved_note": "2026-11-02 채팅: 영주 '캐릭터 시안 승인, 릴스도 자동 게시해줘' 지시",
+  "memo": "API 게시 2026-11-02 23:24 media_id 18145591831609186"
+ },
+ {
+  "id": "tn001",
+  "title": "간식 봉지 소리",
+  "caption": "바스락 한 번에 0.1초 만에 달려오는 보리, 관심 없는 척하던 버터는… 이미 봉지 위에 😼\n\n우리 집 아이는 보리파인가요, 버터파인가요? 댓글로 알려 주세요!",
+  "hashtags": "#강아지 #고양이 #포메라니안 #브리티시숏헤어",
+  "files": [
+   "episodes/tn001/out/01.jpg",
+   "episodes/tn001/out/02.jpg",
+   "episodes/tn001/out/03.jpg",
+   "episodes/tn001/out/04.jpg",
+   "episodes/tn001/out/05.jpg",
+   "episodes/tn001/out/06.jpg"
+  ],
+  "kind": "carousel",
+  "status": "게시완료",
+  "url": "https://www.instagram.com/p/DfYjjiUDqPm/",
+  "approved_at": "2026-11-06 02:38",
+  "approved_note": "2026-11-06 채팅: 영주 '1편 삭제했어요, 새 틀로 다시 올려 주세요'",
+  "memo": "API 게시 2026-11-06 02:16 media_id 18090170435506446 / 첫 게시 https://www.instagram.com/p/DfXi9EdjUjx/ 는 만화 틀 v2 적용을 위해 영주가 2026-11-06 앱에서 삭제 → 재게시 / API 게시 2026-11-06 11:40 media_id 18169910686470736"
+ },
+ {
+  "id": "tn002",
+  "title": "비싼 침대 vs 택배 상자",
+  "caption": "큰맘 먹고 새 침대를 사 줬더니… 둘 다 택배 상자로 출근 📦\n\n우리 집 아이도 비싼 장난감보다 상자파인가요? 댓글로 알려 주세요!",
+  "hashtags": "#강아지 #고양이 #포메라니안 #브리티시숏헤어",
+  "files": [
+   "episodes/tn002/out/01.jpg",
+   "episodes/tn002/out/02.jpg",
+   "episodes/tn002/out/03.jpg",
+   "episodes/tn002/out/04.jpg",
+   "episodes/tn002/out/05.jpg",
+   "episodes/tn002/out/06.jpg"
+  ],
+  "kind": "carousel",
+  "status": "게시완료",
+  "url": "https://www.instagram.com/p/DfaK1K5l0vj/",
+  "approved_at": "2026-11-06 02:21",
+  "approved_note": "2026-11-06 자동 제작(라이브러리 A 방식), 자동 게시 지시(2026-11-02)에 따라 Claude 승인 — 19:47 예약 게시",
+  "memo": "API 게시 2026-11-07 02:42 media_id 18120250352078878"
+ },
+ {
+  "id": "tn003",
+  "title": "\"산…\"까지만 말했는데",
+  "caption": "\"산…\" 한 글자에 현관까지 0.1초 🐶 그런데 창밖엔 비가… ☔\n\n우리 집 아이도 '산책' 단어 금지인가요? 댓글로 알려 주세요!",
+  "hashtags": "#강아지 #고양이 #포메라니안 #브리티시숏헤어",
+  "files": [
+   "episodes/tn003/out/01.jpg",
+   "episodes/tn003/out/02.jpg",
+   "episodes/tn003/out/03.jpg",
+   "episodes/tn003/out/04.jpg",
+   "episodes/tn003/out/05.jpg",
+   "episodes/tn003/out/06.jpg"
+  ],
+  "kind": "carousel",
+  "status": "게시완료",
+  "url": "https://www.instagram.com/p/DfcoeIdk1xm/",
+  "approved_at": "2026-11-06 02:42",
+  "approved_note": "2026-11-06 채팅: 영주 '3편도 사진 묶음으로' — 자동 게시 지시(2026-11-02)에 따라 Claude 승인, 예약 게시",
+  "memo": "API 게시 2026-11-08 01:40 media_id 18183719077425969"
+ },
+ {
+  "id": "tn004",
+  "title": "재택근무 방해 공작",
+  "caption": "집사 재택근무 날 = 보리·버터 출근하는 날 💻\n\n우리 집 아이도 노트북 위가 제일 좋아하나요? 댓글로 알려 주세요!",
+  "hashtags": "#강아지 #고양이 #포메라니안 #브리티시숏헤어",
+  "files": [
+   "episodes/tn004/out/01.jpg",
+   "episodes/tn004/out/02.jpg",
+   "episodes/tn004/out/03.jpg",
+   "episodes/tn004/out/04.jpg",
+   "episodes/tn004/out/05.jpg",
+   "episodes/tn004/out/06.jpg"
+  ],
+  "kind": "carousel",
+  "status": "게시완료",
+  "url": "https://www.instagram.com/p/DffON_ZDy4R/",
+  "approved_at": "2026-11-06 04:15",
+  "approved_note": "2026-11-06 채팅: 영주 '조합을 활용하여 미리 최대한 많이 생성' — 자동 게시 지시(2026-11-02)에 따라 Claude 승인, 하루 1편 예약 게시",
+  "memo": "API 게시 2026-11-09 01:48 media_id 18356230393268127"
+ },
+ {
+  "id": "tn005",
+  "title": "밥 시간 1분 전",
+  "caption": "밥 시간 1분 전, 보리는 절망하고 버터는 품위를 지키… 려다 실패 🍚\n\n우리 집 아이는 몇 분 전부터 밥 달라고 하나요? 댓글로 알려 주세요!",
+  "hashtags": "#강아지 #고양이 #포메라니안 #브리티시숏헤어",
+  "files": [
+   "episodes/tn005/out/01.jpg",
+   "episodes/tn005/out/02.jpg",
+   "episodes/tn005/out/03.jpg",
+   "episodes/tn005/out/04.jpg",
+   "episodes/tn005/out/05.jpg",
+   "episodes/tn005/out/06.jpg"
+  ],
+  "kind": "carousel",
+  "status": "게시완료",
+  "url": "https://www.instagram.com/p/DfiRqMUly2u/",
+  "approved_at": "2026-11-06 04:16",
+  "approved_note": "2026-11-06 채팅: 영주 '조합을 활용하여 미리 최대한 많이 생성' — 자동 게시 지시(2026-11-02)에 따라 Claude 승인, 하루 1편 예약 게시",
+  "memo": "API 게시 2026-11-10 06:16 media_id 17910706227571964"
+ },
+ {
+  "id": "tn006",
+  "title": "첫 만남",
+  "caption": "처음엔 하악질, 다음 날엔 코 뽀뽀 🐶🐱 보리와 버터의 첫 만남\n\n우리 집 아이들은 처음 만났을 때 어땠나요? 댓글로 알려 주세요!",
+  "hashtags": "#강아지 #고양이 #포메라니안 #브리티시숏헤어",
+  "files": [
+   "episodes/tn006/out/01.jpg",
+   "episodes/tn006/out/02.jpg",
+   "episodes/tn006/out/03.jpg",
+   "episodes/tn006/out/04.jpg",
+   "episodes/tn006/out/05.jpg",
+   "episodes/tn006/out/06.jpg"
+  ],
+  "kind": "carousel",
+  "status": "게시완료",
+  "url": "https://www.instagram.com/p/DfkiMNuDaov/",
+  "approved_at": "2026-11-06 04:17",
+  "approved_note": "2026-11-06 채팅: 영주 '조합을 활용하여 미리 최대한 많이 생성' — 자동 게시 지시(2026-11-02)에 따라 Claude 승인, 하루 1편 예약 게시",
+  "memo": "API 게시 2026-11-11 03:19 media_id 18439115629181177"
+ },
+ {
+  "id": "tn007",
+  "title": "보물 자랑",
+  "caption": "보물 자랑하다가 보물 뺏긴 보리 🧸 버터는 오늘도 한 수 위\n\n우리 집 아이의 최애 장난감은 뭔가요? 댓글로 알려 주세요!",
+  "hashtags": "#강아지 #고양이 #포메라니안 #브리티시숏헤어",
+  "files": [
+   "episodes/tn007/out/01.jpg",
+   "episodes/tn007/out/02.jpg",
+   "episodes/tn007/out/03.jpg",
+   "episodes/tn007/out/04.jpg",
+   "episodes/tn007/out/05.jpg",
+   "episodes/tn007/out/06.jpg"
+  ],
+  "kind": "carousel",
+  "status": "게시완료",
+  "url": "https://www.instagram.com/p/DfmS0UdmmMt/",
+  "approved_at": "2026-11-06 04:18",
+  "approved_note": "2026-11-06 채팅: 영주 '조합을 활용하여 미리 최대한 많이 생성' — 자동 게시 지시(2026-11-02)에 따라 Claude 승인, 하루 1편 예약 게시",
+  "posted_at": "2026-11-11 19:43",
+  "memo": "API 게시 2026-11-11 19:43 media_id 18133602034876175"
+ },
+ {
+  "id": "tn008",
+  "title": "숨바꼭질",
+  "caption": "숨바꼭질 중 엉덩이만 숨긴 보리, 그리고 같이 들켜 버린 버터 🙈\n\n우리 집 아이는 어디에 숨나요? 댓글로 알려 주세요!",
+  "hashtags": "#강아지 #고양이 #포메라니안 #브리티시숏헤어",
+  "files": [
+   "episodes/tn008/out/01.jpg",
+   "episodes/tn008/out/02.jpg",
+   "episodes/tn008/out/03.jpg",
+   "episodes/tn008/out/04.jpg",
+   "episodes/tn008/out/05.jpg",
+   "episodes/tn008/out/06.jpg"
+  ],
+  "kind": "carousel",
+  "status": "게시완료",
+  "url": "https://www.instagram.com/p/Dfo3wrwkz2J/",
+  "approved_at": "2026-11-06 04:19",
+  "approved_note": "2026-11-06 채팅: 영주 '조합을 활용하여 미리 최대한 많이 생성' — 자동 게시 지시(2026-11-02)에 따라 Claude 승인, 하루 1편 예약 게시",
+  "posted_at": "2026-11-12 19:44",
+  "memo": "API 게시 2026-11-12 19:44 media_id 18117592541035087"
+ },
+ {
+  "id": "tn009",
+  "title": "매트는 하나",
+  "caption": "매트는 하나, 주인은 둘 🛏️ 결국 오늘도 꼭 붙어서 낮잠\n\n우리 집 아이들도 자리싸움 하나요? 댓글로 알려 주세요!",
+  "hashtags": "#강아지 #고양이 #포메라니안 #브리티시숏헤어",
+  "files": [
+   "episodes/tn009/out/01.jpg",
+   "episodes/tn009/out/02.jpg",
+   "episodes/tn009/out/03.jpg",
+   "episodes/tn009/out/04.jpg",
+   "episodes/tn009/out/05.jpg",
+   "episodes/tn009/out/06.jpg"
+  ],
+  "kind": "carousel",
+  "status": "게시완료",
+  "url": "https://www.instagram.com/p/DfrdHYTFMUe/",
+  "approved_at": "2026-11-06 04:20",
+  "approved_note": "2026-11-06 채팅: 영주 '조합을 활용하여 미리 최대한 많이 생성' — 자동 게시 지시(2026-11-02)에 따라 Claude 승인, 하루 1편 예약 게시",
+  "posted_at": "2026-11-13 19:49",
+  "memo": "API 게시 2026-11-13 19:49 media_id 18120930667784911"
+ },
+ {
+  "id": "tn004-reel",
+  "title": "재택근무 방해 공작 (릴스)",
+  "caption": "회의 중에 난입한 강아지와 고양이 🔊 소리 켜고 보세요!\n\n집사 재택근무 날 = 보리·버터 출근하는 날 💻\n\n우리 집 아이도 노트북 위가 제일 좋아하나요? 댓글로 알려 주세요!",
+  "hashtags": "#강아지 #고양이 #포메라니안 #브리티시숏헤어",
+  "files": [
+   "episodes/tn004/reel/reel.mp4"
+  ],
+  "kind": "reel",
+  "status": "게시완료",
+  "url": "https://www.instagram.com/reel/DfmAnTdSL4k/",
+  "approved_at": "2026-11-11 08:02",
+  "approved_note": "2026-11-11 채팅: 영주 '전부'(릴스 병행·훅 제목·게시 시간 수정) — 자동 게시 지시에 따라 Claude 승인",
+  "posted_at": "2026-11-11 17:04",
+  "memo": "API 게시 2026-11-11 17:04 media_id 17896971642615478"
+ },
+ {
+  "id": "tn010",
+  "title": "집사 나간 지 5분",
+  "caption": "집사가 나간 지 5분, 보리는 벌써 세상이 끝났고 버터는 '지나가던 길'이래요 🚪\n\n우리 집 아이는 외출하면 어디서 기다리나요? 댓글로 알려 주세요!",
+  "hashtags": "#강아지 #고양이 #포메라니안 #브리티시숏헤어",
+  "files": [
+   "episodes/tn010/out/01.jpg",
+   "episodes/tn010/out/02.jpg",
+   "episodes/tn010/out/03.jpg",
+   "episodes/tn010/out/04.jpg",
+   "episodes/tn010/out/05.jpg",
+   "episodes/tn010/out/06.jpg"
+  ],
+  "kind": "carousel",
+  "status": "게시완료",
+  "url": "https://www.instagram.com/p/DfuBSjlDXsz/",
+  "approved_at": "2026-11-11 10:44",
+  "approved_note": "2026-11-11 예약 작업 5단계(승인 2편 이하 → 사진 묶음으로 다음 편 제작), 자동 게시 지시에 따라 Claude 승인",
+  "posted_at": "2026-11-14 19:44",
+  "memo": "API 게시 2026-11-14 19:44 media_id 18131639431860610"
+ },
+ {
+  "id": "tn005-reel",
+  "title": "밥 시간 1분 전 (릴스)",
+  "caption": "밥 시간 1분 전 세상이 무너진 강아지 🔊 소리 켜고 보세요!\n\n밥 시간 1분 전, 보리는 절망하고 버터는 품위를 지키… 려다 실패 🍚\n\n우리 집 아이는 몇 분 전부터 밥 달라고 하나요? 댓글로 알려 주세요!",
+  "hashtags": "#강아지 #고양이 #포메라니안 #브리티시숏헤어",
+  "files": [
+   "episodes/tn005/reel/reel.mp4"
+  ],
+  "kind": "reel",
+  "status": "게시완료",
+  "url": "https://www.instagram.com/reel/Dfo4F5LMyx9/",
+  "approved_at": "2026-11-12 10:45",
+  "approved_note": "2026-11-12 예약 작업 — 영주 2026-11-11 '전부'(릴스 병행), 자동 게시 지시에 따라 Claude 승인",
+  "posted_at": "2026-11-12 19:48",
+  "memo": "API 게시 2026-11-12 19:48 media_id 18122411029965868"
+ },
+ {
+  "id": "tn011",
+  "title": "버터 경비대",
+  "caption": "오후 2시, 버터 경비대 순찰 시간 🐾 수상한 솜뭉치는 검문 대상입니다\n\n우리 집 경비 담당은 누구인가요? 댓글로 알려 주세요!",
+  "hashtags": "#댕댕이 #냥스타그램 #멍냥이 #반려동물일상",
+  "files": [
+   "episodes/tn011/out/01.jpg",
+   "episodes/tn011/out/02.jpg",
+   "episodes/tn011/out/03.jpg",
+   "episodes/tn011/out/04.jpg",
+   "episodes/tn011/out/05.jpg",
+   "episodes/tn011/out/06.jpg"
+  ],
+  "kind": "carousel",
+  "status": "중지",
+  "url": "",
+  "approved_at": "2026-11-12 10:49",
+  "approved_note": "2026-11-12 예약 작업 5단계(승인 2편 이하 → 사진 묶음으로 다음 편 제작), 자동 게시 지시에 따라 Claude 승인",
+  "memo": "2026-11-15 19:4x 게시 2회 실패(IG 2207051 '행동이 차단되었습니다') → 해시태그를 바꾸고 보조 예약·다음 날 재시도 / 2026-12-01 영주 '삭제(중지)' — 생활 퀴즈로 전환, 게시하지 않음"
+ },
+ {
+  "id": "tn012",
+  "title": "목욕하는 날",
+  "caption": "'목욕' 한마디에 보리는 신나고, 버터는 상자 속으로 증발 🛁📦\n\n우리 집 아이는 목욕을 좋아하나요, 도망가나요? 댓글로 알려 주세요!",
+  "hashtags": "#강아지일상 #고양이일상 #포메 #브숏",
+  "files": [
+   "episodes/tn012/out/01.jpg",
+   "episodes/tn012/out/02.jpg",
+   "episodes/tn012/out/03.jpg",
+   "episodes/tn012/out/04.jpg",
+   "episodes/tn012/out/05.jpg",
+   "episodes/tn012/out/06.jpg"
+  ],
+  "kind": "carousel",
+  "status": "중지",
+  "url": "",
+  "approved_at": "2026-11-13 10:50",
+  "approved_note": "2026-11-13 예약 작업 5단계(승인 2편 이하 → 사진 묶음으로 다음 편 제작), 자동 게시 지시에 따라 Claude 승인",
+  "memo": "2026-12-01 영주 '삭제(중지)' — 생활 퀴즈로 전환, 게시하지 않음"
+ },
+ {
+  "id": "tn006-reel",
+  "title": "첫 만남 (릴스)",
+  "caption": "하악질에서 코 뽀뽀까지 하루 🔊 소리 켜고 보세요!\n\n처음엔 하악질, 다음 날엔 코 뽀뽀 🐶🐱 보리와 버터의 첫 만남\n\n우리 집 아이들은 처음 만났을 때 어땠나요? 댓글로 알려 주세요!",
+  "hashtags": "#강아지 #고양이 #포메라니안 #브리티시숏헤어",
+  "files": [
+   "episodes/tn006/reel/reel.mp4"
+  ],
+  "kind": "reel",
+  "status": "게시완료",
+  "url": "https://www.instagram.com/reel/DfuBng9t3YK/",
+  "approved_at": "2026-11-14 10:44",
+  "approved_note": "2026-11-14 예약 작업 — 영주 2026-11-11 '전부'(릴스 병행), 자동 게시 지시에 따라 Claude 승인",
+  "posted_at": "2026-11-14 19:47",
+  "memo": "API 게시 2026-11-14 19:47 media_id 17998669356022883"
+ },
+ {
+  "id": "tn013",
+  "title": "집사 깨우기 작전",
+  "caption": "아침 6시 집사 깨우기 작전 ⏰ 그런데 깨우던 둘이 먼저 잠들었어요\n\n우리 집 아이는 아침에 어떻게 깨우나요? 댓글로 알려 주세요!",
+  "hashtags": "#멍스타그램 #냥이 #강아지고양이 #집사일상",
+  "files": [
+   "episodes/tn013/out/01.jpg",
+   "episodes/tn013/out/02.jpg",
+   "episodes/tn013/out/03.jpg",
+   "episodes/tn013/out/04.jpg",
+   "episodes/tn013/out/05.jpg",
+   "episodes/tn013/out/06.jpg"
+  ],
+  "kind": "carousel",
+  "status": "중지",
+  "url": "",
+  "approved_at": "2026-11-14 10:48",
+  "approved_note": "2026-11-14 예약 작업 5단계(승인 2편 이하 → 사진 묶음으로 다음 편 제작), 자동 게시 지시에 따라 Claude 승인",
+  "memo": "2026-12-01 영주 '삭제(중지)' — 생활 퀴즈로 전환, 게시하지 않음"
+ },
+ {
+  "id": "tn007-reel",
+  "title": "보물 자랑 (릴스)",
+  "caption": "보물 자랑했다가 다 뺏긴 강아지 🔊 소리 켜고 보세요!\n\n보물 자랑하다가 보물 뺏긴 보리 🧸 버터는 오늘도 한 수 위\n\n우리 집 아이의 최애 장난감은 뭔가요? 댓글로 알려 주세요!",
+  "hashtags": "#강아지 #고양이 #포메라니안 #브리티시숏헤어",
+  "files": [
+   "episodes/tn007/reel/reel.mp4"
+  ],
+  "kind": "reel",
+  "status": "게시완료",
+  "url": "https://www.instagram.com/reel/DfwmKzXhdPW/",
+  "approved_at": "2026-11-15 10:43",
+  "approved_note": "2026-11-15 예약 작업 — 영주 2026-11-11 '전부'(릴스 병행), 자동 게시 지시에 따라 Claude 승인",
+  "posted_at": "2026-11-15 19:45",
+  "memo": "API 게시 2026-11-15 19:45 media_id 18118070012522498"
+ },
+ {
+  "id": "tn008-reel",
+  "title": "숨바꼭질 (릴스)",
+  "caption": "엉덩이만 숨긴 숨바꼭질 천재 🔊 소리 켜고 보세요!\n\n숨바꼭질 중 엉덩이만 숨긴 보리, 그리고 같이 들켜 버린 버터 🙈\n\n우리 집 아이는 어디에 숨나요? 댓글로 알려 주세요!",
+  "hashtags": "#강아지릴스 #고양이릴스 #멍냥이 #숨바꼭질",
+  "files": [
+   "episodes/tn008/reel/reel.mp4"
+  ],
+  "kind": "reel",
+  "status": "게시완료",
+  "url": "https://www.instagram.com/reel/DfzLMBfAFOY/",
+  "approved_at": "2026-11-16 10:43",
+  "approved_note": "2026-11-16 예약 작업 — 영주 2026-11-11 '전부'(릴스 병행), 자동 게시 지시에 따라 Claude 승인",
+  "posted_at": "2026-11-16 19:47",
+  "memo": "API 게시 2026-11-16 19:47 media_id 18109608404370027"
+ },
+ {
+  "id": "tn009-reel",
+  "title": "매트는 하나 (릴스)",
+  "caption": "침대는 하나 주인은 둘 🔊 소리 켜고 보세요!\n\n매트는 하나, 주인은 둘 🛏️ 결국 오늘도 꼭 붙어서 낮잠\n\n우리 집 아이들도 자리싸움 하나요? 댓글로 알려 주세요!",
+  "hashtags": "#강아지고양이 #멍냥일상 #낮잠 #반려동물릴스",
+  "files": [
+   "episodes/tn009/reel/reel.mp4"
+  ],
+  "kind": "reel",
+  "status": "게시완료",
+  "url": "https://www.instagram.com/reel/Df1v0prOokm/",
+  "approved_at": "2026-11-17 10:43",
+  "approved_note": "2026-11-17 예약 작업 — 영주 2026-11-11 '전부'(릴스 병행), 자동 게시 지시에 따라 Claude 승인",
+  "posted_at": "2026-11-17 19:46",
+  "memo": "API 게시 2026-11-17 19:46 media_id 18102831371430336"
+ },
+ {
+  "id": "tn010-reel",
+  "title": "집사 나간 지 5분 (릴스)",
+  "caption": "집사 나간 지 5분 벌써 현관 앞 대기 중 🔊 소리 켜고 보세요!\n\n집사가 나간 지 5분, 보리는 벌써 세상이 끝났고 버터는 '지나가던 길'이래요 🚪\n\n우리 집 아이는 외출하면 어디서 기다리나요? 댓글로 알려 주세요!",
+  "hashtags": "#강아지일상 #고양이일상 #분리불안 #집사기다리는중",
+  "files": [
+   "episodes/tn010/reel/reel.mp4"
+  ],
+  "kind": "reel",
+  "status": "게시완료",
+  "url": "https://www.instagram.com/reel/Df4Uumcg4P8/",
+  "approved_at": "2026-11-18 10:44",
+  "approved_note": "2026-11-18 예약 작업 — 영주 2026-11-11 '전부'(릴스 병행), 자동 게시 지시에 따라 Claude 승인",
+  "posted_at": "2026-11-18 19:47",
+  "memo": "API 게시 2026-11-18 19:47 media_id 18021301103969021"
+ },
+ {
+  "id": "tn012-reel",
+  "title": "목욕하는 날 (릴스)",
+  "caption": "'목욕' 한마디에 증발한 고양이 🔊 소리 켜고 보세요!\n\n'목욕' 한마디에 보리는 신나고, 버터는 상자 속으로 증발 🛁📦\n\n우리 집 아이는 목욕을 좋아하나요, 도망가나요? 댓글로 알려 주세요!",
+  "hashtags": "#강아지목욕 #고양이숨기 #멍냥이 #반려동물일상",
+  "files": [
+   "episodes/tn012/reel/reel.mp4"
+  ],
+  "kind": "reel",
+  "status": "게시완료",
+  "url": "https://www.instagram.com/reel/Df65lyLtL1P/",
+  "approved_at": "2026-11-19 10:42",
+  "approved_note": "2026-11-19 예약 작업 — 영주 2026-11-11 '전부'(릴스 병행), 자동 게시 지시에 따라 Claude 승인",
+  "posted_at": "2026-11-19 19:47",
+  "memo": "API 게시 2026-11-19 19:47 media_id 18196410631397253"
+ },
+ {
+  "id": "tn013-reel",
+  "title": "집사 깨우기 작전 (릴스)",
+  "caption": "아침 6시 집사 깨우기 작전 🔊 소리 켜고 보세요!\n\n아침 6시 집사 깨우기 작전 ⏰ 그런데 깨우던 둘이 먼저 잠들었어요\n\n우리 집 아이는 아침에 어떻게 깨우나요? 댓글로 알려 주세요!",
+  "hashtags": "#강아지고양이 #아침루틴 #집사일상 #멍냥이",
+  "files": [
+   "episodes/tn013/reel/reel.mp4"
+  ],
+  "kind": "reel",
+  "status": "게시완료",
+  "url": "https://www.instagram.com/reel/Df9ePGXBQEl/",
+  "approved_at": "2026-11-20 10:43",
+  "approved_note": "2026-11-20 예약 작업 — 영주 2026-11-11 '전부'(릴스 병행), 자동 게시 지시에 따라 Claude 승인",
+  "posted_at": "2026-11-20 19:46",
+  "memo": "API 게시 2026-11-20 19:46 media_id 17986537763901061"
+ },
+ {
+  "id": "tn014",
+  "title": "택배 왔다",
+  "caption": "택배가 오면 제일 바쁜 건 보리와 버터 📦 그런데 안에 든 건…\n\n우리 집 아이는 상자와 내용물 중 뭘 더 좋아하나요? 댓글로 알려 주세요!",
+  "hashtags": "#택배왔다 #강아지고양이 #상자냥이 #멍냥일상",
+  "files": [
+   "episodes/tn014/out/01.jpg",
+   "episodes/tn014/out/02.jpg",
+   "episodes/tn014/out/03.jpg",
+   "episodes/tn014/out/04.jpg",
+   "episodes/tn014/out/05.jpg",
+   "episodes/tn014/out/06.jpg"
+  ],
+  "kind": "carousel",
+  "status": "중지",
+  "url": "",
+  "approved_at": "2026-11-20 10:47",
+  "approved_note": "2026-11-20 예약 작업 — 릴스를 이어 가려고 사진 묶음으로 다음 편 제작(캐러셀은 일시 중지 중이라 대기), 자동 게시 지시에 따라 Claude 승인",
+  "memo": "2026-12-01 영주 '삭제(중지)' — 생활 퀴즈로 전환, 게시하지 않음"
+ },
+ {
+  "id": "tn014-reel",
+  "title": "택배 왔다 (릴스)",
+  "caption": "택배가 오면 제일 바쁜 둘 🔊 소리 켜고 보세요!\n\n택배가 오면 제일 바쁜 건 보리와 버터 📦 그런데 안에 든 건…\n\n우리 집 아이는 상자와 내용물 중 뭘 더 좋아하나요? 댓글로 알려 주세요!",
+  "hashtags": "#택배왔다 #강아지고양이 #상자냥이 #멍냥일상",
+  "files": [
+   "episodes/tn014/reel/reel.mp4"
+  ],
+  "kind": "reel",
+  "status": "게시완료",
+  "url": "https://www.instagram.com/reel/DgAC730RmRe/",
+  "approved_at": "2026-11-21 10:43",
+  "approved_note": "2026-11-21 예약 작업 — 영주 2026-11-11 '전부'(릴스 병행), 자동 게시 지시에 따라 Claude 승인",
+  "posted_at": "2026-11-21 19:45",
+  "memo": "API 게시 2026-11-21 19:45 media_id 17914143927305679"
+ },
+ {
+  "id": "tn015",
+  "title": "보리의 소원",
+  "caption": "캣타워에 올라가고 싶은 보리, 그리고 결국 내려와 준 버터 🐾\n\n우리 집 아이들은 어디서 같이 쉬나요? 댓글로 알려 주세요!",
+  "hashtags": "#캣타워 #강아지고양이 #멍냥이 #반려동물일상",
+  "files": [
+   "episodes/tn015/out/01.jpg",
+   "episodes/tn015/out/02.jpg",
+   "episodes/tn015/out/03.jpg",
+   "episodes/tn015/out/04.jpg",
+   "episodes/tn015/out/05.jpg",
+   "episodes/tn015/out/06.jpg"
+  ],
+  "kind": "carousel",
+  "status": "중지",
+  "url": "",
+  "approved_at": "2026-11-21 10:46",
+  "approved_note": "2026-11-21 예약 작업 — 릴스를 이어 가려고 사진 묶음으로 다음 편 제작(캐러셀은 일시 중지 중이라 대기), 자동 게시 지시에 따라 Claude 승인",
+  "memo": "2026-12-01 영주 '삭제(중지)' — 생활 퀴즈로 전환, 게시하지 않음"
+ },
+ {
+  "id": "tn015-reel",
+  "title": "보리의 소원 (릴스)",
+  "caption": "캣타워에 올라가고 싶은 강아지 🔊 소리 켜고 보세요!\n\n캣타워에 올라가고 싶은 보리, 그리고 결국 내려와 준 버터 🐾\n\n우리 집 아이들은 어디서 같이 쉬나요? 댓글로 알려 주세요!",
+  "hashtags": "#캣타워 #강아지고양이 #멍냥이 #반려동물일상",
+  "files": [
+   "episodes/tn015/reel/reel.mp4"
+  ],
+  "kind": "reel",
+  "status": "게시완료",
+  "url": "https://www.instagram.com/reel/DgCn0ODKvQO/",
+  "approved_at": "2026-11-22 10:43",
+  "approved_note": "2026-11-22 예약 작업 — 영주 2026-11-11 '전부'(릴스 병행), 자동 게시 지시에 따라 Claude 승인",
+  "posted_at": "2026-11-22 19:46",
+  "memo": "API 게시 2026-11-22 19:46 media_id 18122196409961128"
+ },
+ {
+  "id": "tn016",
+  "title": "간식 서랍",
+  "caption": "간식 서랍 앞 작전 회의 🍪 기다리기, 직접 열기, 뇌물… 결국 통한 건?\n\n우리 집 아이는 간식 달라고 어떻게 조르나요? 댓글로 알려 주세요!",
+  "hashtags": "#간식타임 #강아지고양이 #멍냥이 #반려동물일상",
+  "files": [
+   "episodes/tn016/out/01.jpg",
+   "episodes/tn016/out/02.jpg",
+   "episodes/tn016/out/03.jpg",
+   "episodes/tn016/out/04.jpg",
+   "episodes/tn016/out/05.jpg",
+   "episodes/tn016/out/06.jpg"
+  ],
+  "kind": "carousel",
+  "status": "중지",
+  "url": "",
+  "approved_at": "2026-11-22 10:47",
+  "approved_note": "2026-11-22 예약 작업 — 릴스를 이어 가려고 사진 묶음으로 다음 편 제작(캐러셀은 일시 중지 중이라 대기), 자동 게시 지시에 따라 Claude 승인",
+  "memo": "2026-12-01 영주 '삭제(중지)' — 생활 퀴즈로 전환, 게시하지 않음"
+ },
+ {
+  "id": "q001-reel",
+  "title": "바나나 냉장 보관 (릴스)",
+  "caption": "바나나, 냉장고에 넣으면 빨리 상할까? 🔊 3초 안에 맞혀 보세요!\n\n알고 있었다면 O, 처음 알았다면 X — 댓글로 알려 주세요!",
+  "hashtags": "#생활꿀팁 #OX퀴즈 #바나나보관 #살림팁",
+  "files": [
+   "episodes/q001/reel/reel.mp4"
+  ],
+  "kind": "reel",
+  "no_fixed_tags": true,
+  "status": "게시완료",
+  "url": "https://www.instagram.com/reel/DgYkS9KMhg_/",
+  "approved_at": "2026-11-30 19:46",
+  "approved_note": "2026-12-01 영주 채팅 '1.승인 3.퀴즈 게시 시작' — 샘플 승인",
+  "posted_at": "2026-12-01 08:18",
+  "memo": "API 게시 2026-12-01 08:18 media_id 18101824661674668"
+ },
+ {
+  "id": "q001",
+  "title": "바나나 냉장 보관",
+  "caption": "바나나를 냉장고에 넣으면 빨리 상할까요? 🍌 정답과 이유는 넘겨서 확인!\n\n알고 있었다면 O, 처음 알았다면 X — 댓글로 알려 주세요!",
+  "hashtags": "#생활꿀팁 #OX퀴즈 #바나나보관 #살림팁",
+  "files": [
+   "episodes/q001/out/01.jpg",
+   "episodes/q001/out/02.jpg",
+   "episodes/q001/out/03.jpg",
+   "episodes/q001/out/04.jpg",
+   "episodes/q001/out/05.jpg",
+   "episodes/q001/out/06.jpg"
+  ],
+  "kind": "carousel",
+  "no_fixed_tags": true,
+  "status": "승인",
+  "url": "",
+  "approved_at": "2026-11-30 19:46",
+  "approved_note": "2026-12-01 영주 채팅 '1.승인 3.퀴즈 게시 시작' — 샘플 승인"
+ },
+ {
+  "id": "q002",
+  "title": "깜빡이는 초록불",
+  "caption": "초록불이 깜빡일 때, 건너기 시작해도 될까요? 🚦 정답과 법 조항은 넘겨서 확인!\n\n알고 있었다면 O, 처음 알았다면 X — 댓글로 알려 주세요!",
+  "hashtags": "#교통안전 #OX퀴즈 #횡단보도 #생활상식",
+  "files": [
+   "episodes/q002/out/01.jpg",
+   "episodes/q002/out/02.jpg",
+   "episodes/q002/out/03.jpg",
+   "episodes/q002/out/04.jpg",
+   "episodes/q002/out/05.jpg",
+   "episodes/q002/out/06.jpg"
+  ],
+  "kind": "carousel",
+  "no_fixed_tags": true,
+  "status": "승인",
+  "url": "",
+  "approved_at": "2026-11-30 19:46",
+  "approved_note": "2026-12-01 영주 채팅 '1.승인 3.퀴즈 게시 시작' — 샘플 승인"
+ },
+ {
+  "id": "q003",
+  "title": "양파 눈물",
+  "caption": "양파 썰 때마다 눈물 펑펑 😭 차갑게 해서 썰면 덜할까요? 정답과 이유는 넘겨서 확인!\n\n여러분만의 눈물 안 나는 비법이 있다면 댓글로 알려 주세요!",
+  "hashtags": "#주방꿀팁 #요리상식 #양파손질 #자취요리",
+  "files": [
+   "episodes/q003/out/01.jpg",
+   "episodes/q003/out/02.jpg",
+   "episodes/q003/out/03.jpg",
+   "episodes/q003/out/04.jpg",
+   "episodes/q003/out/05.jpg",
+   "episodes/q003/out/06.jpg"
+  ],
+  "kind": "carousel",
+  "no_fixed_tags": true,
+  "status": "승인",
+  "url": "",
+  "approved_at": "2026-11-30 22:54",
+  "approved_note": "2026-12-01 아침 예약 작업 — 출처 확인 후 제작, 자동 게시 지시(2026-11-02)·영주 '퀴즈 게시 시작'(2026-12-01)에 따라 Claude 승인"
+ },
+ {
+  "id": "q002-reel",
+  "title": "깜빡이는 초록불 (릴스)",
+  "caption": "초록불이 깜빡일 때, 건너기 시작해도 될까? 🔊 3초 안에 맞혀 보세요!\n\n알고 있었다면 O, 처음 알았다면 X — 댓글로 알려 주세요!",
+  "hashtags": "#교통안전 #OX퀴즈 #횡단보도 #생활상식",
+  "files": [
+   "episodes/q002/reel/reel.mp4"
+  ],
+  "kind": "reel",
+  "no_fixed_tags": true,
+  "status": "게시완료",
+  "url": "https://www.instagram.com/reel/DgbGurwRfhT/",
+  "approved_at": "2026-12-01 22:54",
+  "approved_note": "2026-12-02 아침 예약 작업 — 프레임·음성 확인, 자동 게시 지시(2026-11-02)·영주 '퀴즈 게시 시작'(2026-12-01)에 따라 Claude 승인",
+  "posted_at": "2026-12-02 07:58",
+  "memo": "API 게시 2026-12-02 07:58 media_id 18223690705348835"
+ },
+ {
+  "id": "q003-reel",
+  "title": "양파 눈물 (릴스)",
+  "caption": "양파 썰 때 눈물, 차갑게 하면 줄어들까? 🔊 3초 안에 맞혀 보세요!\n\n알고 있었다면 O, 처음 알았다면 X — 댓글로 알려 주세요!",
+  "hashtags": "#주방꿀팁 #요리상식 #양파손질 #자취요리",
+  "files": [
+   "episodes/q003/reel/reel.mp4"
+  ],
+  "kind": "reel",
+  "no_fixed_tags": true,
+  "status": "게시완료",
+  "url": "https://www.instagram.com/reel/Dgdre7vhnnh/",
+  "approved_at": "2026-12-01 22:58",
+  "approved_note": "2026-12-02 아침 예약 작업 — 미리 제작·프레임 확인, 자동 게시 지시(2026-11-02)·영주 '퀴즈 게시 시작'(2026-12-01)에 따라 Claude 승인(다음 날 게시)",
+  "posted_at": "2026-12-03 07:57",
+  "memo": "API 게시 2026-12-03 07:57 media_id 18102338429221090"
+ },
+ {
+  "id": "q004",
+  "title": "얼음과 소금",
+  "caption": "얼음에 소금을 뿌리면 더 차가워질까요, 덜 차가워질까요? 🧊 정답과 원리는 넘겨서 확인!\n\n맞히셨다면 O, 틀리셨다면 X — 댓글로 알려 주세요!",
+  "hashtags": "#과학퀴즈 #상식퀴즈 #생활과학 #얼음",
+  "files": [
+   "episodes/q004/out/01.jpg",
+   "episodes/q004/out/02.jpg",
+   "episodes/q004/out/03.jpg",
+   "episodes/q004/out/04.jpg",
+   "episodes/q004/out/05.jpg",
+   "episodes/q004/out/06.jpg"
+  ],
+  "kind": "carousel",
+  "no_fixed_tags": true,
+  "status": "승인",
+  "url": "",
+  "approved_at": "2026-12-01 23:00",
+  "approved_note": "2026-12-02 아침 예약 작업 — 출처 확인 후 제작, 자동 게시 지시(2026-11-02)·영주 '퀴즈 게시 시작'(2026-12-01)에 따라 Claude 승인"
+ },
+ {
+  "id": "q004-reel",
+  "title": "얼음과 소금 (릴스)",
+  "caption": "얼음에 소금을 뿌리면 더 차가워질까? 🔊 3초 안에 맞혀 보세요!\n\n맞히셨다면 O, 틀리셨다면 X — 댓글로 알려 주세요!",
+  "hashtags": "#과학퀴즈 #상식퀴즈 #생활과학 #얼음",
+  "files": [
+   "episodes/q004/reel/reel.mp4"
+  ],
+  "kind": "reel",
+  "no_fixed_tags": true,
+  "status": "게시완료",
+  "url": "https://www.instagram.com/reel/DggQHNsSMyJ/",
+  "approved_at": "2026-12-02 22:58",
+  "approved_note": "2026-11-02 영주 자동 게시 지시 + 2026-12-01 '3.퀴즈 게시 시작' — 대표 프레임·음성 크기 확인(받아쓰기 검사는 Gemini 503으로 생략)",
+  "posted_at": "2026-12-04 07:56",
+  "memo": "API 게시 2026-12-04 07:56 media_id 17922095823549744"
+ },
+ {
+  "id": "q005",
+  "title": "수건 쉰내",
+  "caption": "빨았는데도 수건에서 쉰내가 난다면, 범인은 누구일까요? 🧺 정답과 예방법은 넘겨서 확인!\n\n맞히셨다면 O, 틀리셨다면 X — 댓글로 알려 주세요!",
+  "hashtags": "#수건쉰내 #빨래꿀팁 #살림상식 #생활퀴즈",
+  "files": [
+   "episodes/q005/out/01.jpg",
+   "episodes/q005/out/02.jpg",
+   "episodes/q005/out/03.jpg",
+   "episodes/q005/out/04.jpg",
+   "episodes/q005/out/05.jpg",
+   "episodes/q005/out/06.jpg"
+  ],
+  "kind": "carousel",
+  "no_fixed_tags": true,
+  "status": "승인",
+  "url": "",
+  "approved_at": "2026-12-02 23:00",
+  "approved_note": "2026-11-02 영주 자동 게시 지시 + 2026-12-01 '3.퀴즈 게시 시작' — 6장 직접 확인, 출처 확인(sources·verified)"
+ },
+ {
+  "id": "q005-reel",
+  "title": "수건 쉰내 (릴스)",
+  "caption": "빨아도 나는 수건 쉰내, 세균 때문일까? 🔊 3초 안에 맞혀 보세요!\n\n맞히셨다면 O, 틀리셨다면 X — 댓글로 알려 주세요!",
+  "hashtags": "#수건쉰내 #빨래꿀팁 #살림상식 #생활퀴즈",
+  "files": [
+   "episodes/q005/reel/reel.mp4"
+  ],
+  "kind": "reel",
+  "no_fixed_tags": true,
+  "status": "게시완료",
+  "url": "https://www.instagram.com/reel/Dgi0yWzzmxu/",
+  "approved_at": "2026-12-03 22:56",
+  "approved_note": "2026-11-02 영주 자동 게시 지시 + 2026-12-01 '3.퀴즈 게시 시작' — 대표 프레임 확인, 음성 받아쓰기 대본과 일치",
+  "posted_at": "2026-12-05 07:55",
+  "memo": "API 게시 2026-12-05 07:55 media_id 18122889542472032"
+ },
+ {
+  "id": "q006",
+  "title": "냉동실 얼음",
+  "caption": "냉동실에 오래 둔 얼음, 안 녹았으니 그대로일까요? 🧊 정답과 이유는 넘겨서 확인!\n\n맞히셨다면 O, 틀리셨다면 X — 댓글로 알려 주세요!",
+  "hashtags": "#얼음보관 #냉동실정리 #주방상식 #퀴즈타임",
+  "files": [
+   "episodes/q006/out/01.jpg",
+   "episodes/q006/out/02.jpg",
+   "episodes/q006/out/03.jpg",
+   "episodes/q006/out/04.jpg",
+   "episodes/q006/out/05.jpg",
+   "episodes/q006/out/06.jpg"
+  ],
+  "kind": "carousel",
+  "no_fixed_tags": true,
+  "status": "승인",
+  "url": "",
+  "approved_at": "2026-12-03 22:57",
+  "approved_note": "2026-11-02 영주 자동 게시 지시 + 2026-12-01 '3.퀴즈 게시 시작' — 6장 직접 확인, 출처 확인(sources·verified)"
+ },
+ {
+  "id": "q006-reel",
+  "title": "냉동실 얼음 (릴스)",
+  "caption": "냉동실에 오래 둔 얼음, 그대로일까? 🔊 3초 안에 맞혀 보세요!\n\n맞히셨다면 O, 틀리셨다면 X — 댓글로 알려 주세요!",
+  "hashtags": "#얼음보관 #냉동실정리 #주방상식 #퀴즈타임",
+  "files": [
+   "episodes/q006/reel/reel.mp4"
+  ],
+  "kind": "reel",
+  "no_fixed_tags": true,
+  "status": "게시완료",
+  "url": "https://www.instagram.com/reel/DglZoj7u71g/",
+  "approved_at": "2026-12-03 23:00",
+  "approved_note": "2026-11-02 영주 자동 게시 지시 + 2026-12-01 '3.퀴즈 게시 시작' — 대표 프레임·음성 크기 확인(받아쓰기 검사는 Gemini 503으로 생략)",
+  "posted_at": "2026-12-06 07:55",
+  "memo": "API 게시 2026-12-06 07:55 media_id 18154717945520547"
+ },
+ {
+  "id": "q007",
+  "title": "김 서린 안경",
+  "caption": "추운 밖에서 들어오자마자 뿌옇게 되는 안경, 이유가 뭘까요? 👓 정답과 해결법은 넘겨서 확인!\n\n맞히셨다면 O, 틀리셨다면 X — 댓글로 알려 주세요!",
+  "hashtags": "#안경김서림 #겨울꿀팁 #과학상식 #안경",
+  "files": [
+   "episodes/q007/out/01.jpg",
+   "episodes/q007/out/02.jpg",
+   "episodes/q007/out/03.jpg",
+   "episodes/q007/out/04.jpg",
+   "episodes/q007/out/05.jpg",
+   "episodes/q007/out/06.jpg"
+  ],
+  "kind": "carousel",
+  "no_fixed_tags": true,
+  "status": "승인",
+  "url": "",
+  "approved_at": "2026-12-04 22:55",
+  "approved_note": "2026-11-02 영주 자동 게시 지시 + 2026-12-01 '3.퀴즈 게시 시작' — 6장 직접 확인, 출처 확인(sources·verified)"
+ },
+ {
+  "id": "q007-reel",
+  "title": "김 서린 안경 (릴스)",
+  "caption": "안경에 김이 서리는 건 렌즈가 차가워서일까? 🔊 3초 안에 맞혀 보세요!\n\n맞히셨다면 O, 틀리셨다면 X — 댓글로 알려 주세요!",
+  "hashtags": "#안경김서림 #겨울꿀팁 #과학상식 #안경",
+  "files": [
+   "episodes/q007/reel/reel.mp4"
+  ],
+  "kind": "reel",
+  "no_fixed_tags": true,
+  "status": "게시완료",
+  "url": "https://www.instagram.com/reel/Dgn-aniqoMN/",
+  "approved_at": "2026-12-04 22:57",
+  "approved_note": "2026-11-02 영주 자동 게시 지시 + 2026-12-04 '릴스만' — 대표 프레임 확인, 음성 받아쓰기 대본과 일치",
+  "posted_at": "2026-12-07 07:55",
+  "memo": "API 게시 2026-12-07 07:55 media_id 18131027947925459"
+ },
+ {
+  "id": "q008",
+  "title": "겨울 정전기",
+  "caption": "문고리만 잡으면 찌릿! 겨울 정전기는 추워서 생길까요? ⚡ 정답과 줄이는 방법은 넘겨서 확인!\n\n맞히셨다면 O, 틀리셨다면 X — 댓글로 알려 주세요!",
+  "hashtags": "#정전기 #겨울철꿀팁 #생활과학 #오엑스퀴즈",
+  "files": [
+   "episodes/q008/out/01.jpg",
+   "episodes/q008/out/02.jpg",
+   "episodes/q008/out/03.jpg",
+   "episodes/q008/out/04.jpg",
+   "episodes/q008/out/05.jpg",
+   "episodes/q008/out/06.jpg"
+  ],
+  "kind": "carousel",
+  "no_fixed_tags": true,
+  "status": "승인",
+  "url": "",
+  "approved_at": "2026-12-05 22:56",
+  "approved_note": "2026-11-02 영주 자동 게시 지시 + 2026-12-04 '릴스만' — 6장 직접 확인, 출처 확인(sources·verified)"
+ },
+ {
+  "id": "q008-reel",
+  "title": "겨울 정전기 (릴스)",
+  "caption": "겨울 정전기, 추워서 생길까? 🔊 3초 안에 맞혀 보세요!\n\n맞히셨다면 O, 틀리셨다면 X — 댓글로 알려 주세요!",
+  "hashtags": "#정전기 #겨울철꿀팁 #생활과학 #오엑스퀴즈",
+  "files": [
+   "episodes/q008/reel/reel.mp4"
+  ],
+  "kind": "reel",
+  "no_fixed_tags": true,
+  "status": "게시완료",
+  "url": "https://www.instagram.com/reel/DgqjQTShvdy/",
+  "approved_at": "2026-12-05 23:00",
+  "approved_note": "2026-11-02 영주 자동 게시 지시 + 2026-12-04 '릴스만' — 대표 프레임 확인, 음성 받아쓰기 대본과 일치",
+  "posted_at": "2026-12-08 07:56",
+  "memo": "API 게시 2026-12-08 07:56 media_id 17972416290229871"
+ },
+ {
+  "id": "q009",
+  "title": "스마트폰 배터리",
+  "caption": "배터리 0%가 될 때까지 참았다가 충전하시나요? 🔋 정답과 이유는 넘겨서 확인!\n\n맞히셨다면 O, 틀리셨다면 X — 댓글로 알려 주세요!",
+  "hashtags": "#배터리관리 #스마트폰꿀팁 #충전습관 #폰상식",
+  "files": [
+   "episodes/q009/out/01.jpg",
+   "episodes/q009/out/02.jpg",
+   "episodes/q009/out/03.jpg",
+   "episodes/q009/out/04.jpg",
+   "episodes/q009/out/05.jpg",
+   "episodes/q009/out/06.jpg"
+  ],
+  "kind": "carousel",
+  "no_fixed_tags": true,
+  "status": "승인",
+  "url": "",
+  "approved_at": "2026-12-06 22:55",
+  "approved_note": "2026-11-02 영주 자동 게시 지시 + 2026-12-04 '릴스만' — 6장 직접 확인, 출처 확인(sources·verified)"
+ },
+ {
+  "id": "q009-reel",
+  "title": "스마트폰 배터리 (릴스)",
+  "caption": "0%까지 다 쓰고 충전해야 배터리가 오래 갈까? 🔊 3초 안에 맞혀 보세요!\n\n맞히셨다면 O, 틀리셨다면 X — 댓글로 알려 주세요!",
+  "hashtags": "#배터리관리 #스마트폰꿀팁 #충전습관 #폰상식",
+  "files": [
+   "episodes/q009/reel/reel.mp4"
+  ],
+  "kind": "reel",
+  "no_fixed_tags": true,
+  "status": "게시완료",
+  "url": "https://www.instagram.com/reel/DgtIGeHIIls/",
+  "approved_at": "2026-12-06 23:00",
+  "approved_note": "2026-11-02 영주 자동 게시 지시 + 2026-12-04 '릴스만' — 대표 프레임·음성 크기·빈 구간 확인(받아쓰기 검사는 Gemini 503으로 생략)",
+  "posted_at": "2026-12-09 07:56",
+  "memo": "API 게시 2026-12-09 07:56 media_id 18083732993401181"
+ },
+ {
+  "id": "q010",
+  "title": "냉장고 문 칸 우유",
+  "caption": "우유, 냉장고 문 칸에 두시나요? 🥛 정답과 이유는 넘겨서 확인!\n\n맞히셨다면 O, 틀리셨다면 X — 댓글로 알려 주세요!",
+  "hashtags": "#냉장고정리 #우유보관 #살림팁 #상식퀴즈",
+  "files": [
+   "episodes/q010/out/01.jpg",
+   "episodes/q010/out/02.jpg",
+   "episodes/q010/out/03.jpg",
+   "episodes/q010/out/04.jpg",
+   "episodes/q010/out/05.jpg",
+   "episodes/q010/out/06.jpg"
+  ],
+  "kind": "carousel",
+  "no_fixed_tags": true,
+  "status": "승인",
+  "url": "",
+  "approved_at": "2026-12-07 22:56",
+  "approved_note": "2026-11-02 영주 자동 게시 지시 + 2026-12-04 '릴스만' — 6장 직접 확인, 출처 확인(sources·verified)"
+ },
+ {
+  "id": "q010-reel",
+  "title": "냉장고 문 칸 우유 (릴스)",
+  "caption": "냉장고 문 칸, 우유 보관에 딱일까? 🔊 3초 안에 맞혀 보세요!\n\n맞히셨다면 O, 틀리셨다면 X — 댓글로 알려 주세요!",
+  "hashtags": "#냉장고정리 #우유보관 #살림팁 #상식퀴즈",
+  "files": [
+   "episodes/q010/reel/reel.mp4"
+  ],
+  "kind": "reel",
+  "no_fixed_tags": true,
+  "status": "게시완료",
+  "url": "https://www.instagram.com/reel/Dgvs0FXh5lH/",
+  "approved_at": "2026-12-07 22:59",
+  "approved_note": "2026-11-02 영주 자동 게시 지시 + 2026-12-04 '릴스만' — 대표 프레임 확인, 음성 받아쓰기 대본과 일치",
+  "posted_at": "2026-12-10 07:55",
+  "memo": "API 게시 2026-12-10 07:55 media_id 17901346776612779"
+ },
+ {
+  "id": "q011",
+  "title": "식빵 냉장 보관",
+  "caption": "식빵, 냉장고에 넣어 두시나요? 🍞 정답과 보관법은 넘겨서 확인!\n\n맞히셨다면 O, 틀리셨다면 X — 댓글로 알려 주세요!",
+  "hashtags": "#식빵보관 #빵보관법 #주방꿀팁 #OX상식",
+  "files": [
+   "episodes/q011/out/01.jpg",
+   "episodes/q011/out/02.jpg",
+   "episodes/q011/out/03.jpg",
+   "episodes/q011/out/04.jpg",
+   "episodes/q011/out/05.jpg",
+   "episodes/q011/out/06.jpg"
+  ],
+  "kind": "carousel",
+  "no_fixed_tags": true,
+  "status": "승인",
+  "url": "",
+  "approved_at": "2026-12-08 22:56",
+  "approved_note": "2026-11-02 영주 자동 게시 지시 + 2026-12-04 '릴스만' — 6장 직접 확인, 출처 확인(sources·verified)"
+ },
+ {
+  "id": "q011-reel",
+  "title": "식빵 냉장 보관 (릴스)",
+  "caption": "식빵, 냉장고에 넣으면 더 오래 말랑할까? 🔊 3초 안에 맞혀 보세요!\n\n맞히셨다면 O, 틀리셨다면 X — 댓글로 알려 주세요!",
+  "hashtags": "#식빵보관 #빵보관법 #주방꿀팁 #OX상식",
+  "files": [
+   "episodes/q011/reel/reel.mp4"
+  ],
+  "kind": "reel",
+  "no_fixed_tags": true,
+  "status": "게시완료",
+  "url": "https://www.instagram.com/reel/DgyRzGZB10-/",
+  "approved_at": "2026-12-08 22:59",
+  "approved_note": "2026-11-02 영주 자동 게시 지시 + 2026-12-04 '릴스만' — 대표 프레임 확인, 음성 받아쓰기 대본과 일치",
+  "posted_at": "2026-12-11 07:57",
+  "memo": "API 게시 2026-12-11 07:57 media_id 18006944381808495"
+ },
+ {
+  "id": "q012",
+  "title": "수도관 동파 예방",
+  "caption": "한파에 수도꼭지를 조금 틀어 두는 거, 효과 있을까요? 🚰 정답과 동파 예방법은 넘겨서 확인!\n\n맞히셨다면 O, 틀리셨다면 X — 댓글로 알려 주세요!",
+  "hashtags": "#동파예방 #한파대비 #겨울살림 #생활정보",
+  "files": [
+   "episodes/q012/out/01.jpg",
+   "episodes/q012/out/02.jpg",
+   "episodes/q012/out/03.jpg",
+   "episodes/q012/out/04.jpg",
+   "episodes/q012/out/05.jpg",
+   "episodes/q012/out/06.jpg"
+  ],
+  "kind": "carousel",
+  "no_fixed_tags": true,
+  "status": "승인",
+  "url": "",
+  "approved_at": "2026-12-09 22:56",
+  "approved_note": "2026-11-02 영주 자동 게시 지시 + 2026-12-04 '릴스만' — 6장 직접 확인, 출처 확인(sources·verified)"
+ },
+ {
+  "id": "q012-reel",
+  "title": "수도관 동파 예방 (릴스)",
+  "caption": "한파에 물 틀어 두기, 동파 예방일까 물 낭비일까? 🔊 3초 안에 맞혀 보세요!\n\n맞히셨다면 O, 틀리셨다면 X — 댓글로 알려 주세요!",
+  "hashtags": "#동파예방 #한파대비 #겨울살림 #생활정보",
+  "files": [
+   "episodes/q012/reel/reel.mp4"
+  ],
+  "kind": "reel",
+  "no_fixed_tags": true,
+  "status": "게시완료",
+  "url": "https://www.instagram.com/reel/Dg02Yr6BpsA/",
+  "approved_at": "2026-12-09 23:00",
+  "approved_note": "2026-11-02 영주 자동 게시 지시 + 2026-12-04 '릴스만' — 대표 프레임 확인, 음성 받아쓰기 대본과 일치",
+  "posted_at": "2026-12-12 07:55",
+  "memo": "API 게시 2026-12-12 07:55 media_id 17908343835362301"
+ },
+ {
+  "id": "q013",
+  "title": "금테 접시와 전자레인지",
+  "caption": "금테 두른 예쁜 접시, 전자레인지에 그대로 돌려도 될까요? 🍽️ 정답과 그릇 고르는 법은 넘겨서 확인!\n\n맞히셨다면 O, 틀리셨다면 X — 댓글로 알려 주세요!",
+  "hashtags": "#전자레인지 #그릇상식 #부엌꿀팁 #퀴즈한판",
+  "files": [
+   "episodes/q013/out/01.jpg",
+   "episodes/q013/out/02.jpg",
+   "episodes/q013/out/03.jpg",
+   "episodes/q013/out/04.jpg",
+   "episodes/q013/out/05.jpg",
+   "episodes/q013/out/06.jpg"
+  ],
+  "kind": "carousel",
+  "no_fixed_tags": true,
+  "status": "승인",
+  "url": "",
+  "approved_at": "2026-12-10 22:57",
+  "approved_note": "2026-11-02 영주 자동 게시 지시 — 6장 직접 확인(첫 장 줄바꿈 수정), 출처 확인(FDA·USDA·삼성·LG 검색 요약). 캐러셀은 중지 중이라 릴스 재료용"
+ },
+ {
+  "id": "q013-reel",
+  "title": "금테 접시와 전자레인지 (릴스)",
+  "caption": "금테 접시, 전자레인지에 돌려도 될까? 🔊 3초 안에 맞혀 보세요!\n\n맞히셨다면 O, 틀리셨다면 X — 댓글로 알려 주세요!",
+  "hashtags": "#전자레인지 #그릇상식 #부엌꿀팁 #퀴즈한판",
+  "files": [
+   "episodes/q013/reel/reel.mp4"
+  ],
+  "kind": "reel",
+  "no_fixed_tags": true,
+  "status": "게시완료",
+  "url": "https://www.instagram.com/reel/Dg3bHj8Nyb5/",
+  "approved_at": "2026-12-12 06:17",
+  "approved_note": "2026-11-02 영주 자동 게시 지시 + 2026-12-12 '릴스 길이를 25초 안팎으로' — 다섯 문장 판으로 다시 제작(24.1초). 프레임 6장·1.2초 넘는 무음 없음·음량(-14.9dB)·받아쓰기 대본 일치 확인",
+  "posted_at": "2026-12-13 07:54",
+  "memo": "API 게시 2026-12-13 07:54 media_id 17983879287136896"
+ },
+ {
+  "id": "q014",
+  "title": "기름에 붙은 불",
+  "caption": "프라이팬 기름에 불이 붙으면, 물부터 부어도 될까요? 🍳 정답과 대처법은 넘겨서 확인!\n\n맞히셨다면 O, 틀리셨다면 X — 댓글로 알려 주세요!",
+  "hashtags": "#주방안전 #화재예방 #기름화재 #안전상식",
+  "files": [
+   "episodes/q014/out/01.jpg",
+   "episodes/q014/out/02.jpg",
+   "episodes/q014/out/03.jpg",
+   "episodes/q014/out/04.jpg",
+   "episodes/q014/out/05.jpg",
+   "episodes/q014/out/06.jpg"
+  ],
+  "kind": "carousel",
+  "no_fixed_tags": true,
+  "status": "승인",
+  "url": "",
+  "approved_at": "2026-12-11 22:55",
+  "approved_note": "2026-11-02 영주 자동 게시 지시 — 6장 직접 확인, 출처 확인(경기도·광주 소방·케임브리지 소방서 등 검색 요약). 캐러셀은 중지 중이라 릴스 재료용"
+ },
+ {
+  "id": "q014-reel",
+  "title": "기름에 붙은 불 (릴스)",
+  "caption": "기름에 붙은 불, 물로 끄면 될까? 🔊 3초 안에 맞혀 보세요!\n\n맞히셨다면 O, 틀리셨다면 X — 댓글로 알려 주세요!",
+  "hashtags": "#주방안전 #화재예방 #기름화재 #안전상식",
+  "files": [
+   "episodes/q014/reel/reel.mp4"
+  ],
+  "kind": "reel",
+  "no_fixed_tags": true,
+  "status": "게시완료",
+  "url": "https://www.instagram.com/reel/Dg5_8Tzh9rT/",
+  "approved_at": "2026-12-12 08:32",
+  "approved_note": "2026-11-02 영주 자동 게시 지시 + 2026-12-12 '릴스 길이를 25초 안팎으로' — 다섯 문장 판으로 다시 제작(25.0초). 프레임 6장·1.2초 넘는 무음 없음·음량(-14.6dB)·받아쓰기 대본 일치 확인",
+  "posted_at": "2026-12-14 07:55",
+  "memo": "API 게시 2026-12-14 07:55 media_id 18118655873150319"
+ },
+ {
+  "id": "q015",
+  "title": "라텍스 매트리스와 전기장판",
+  "caption": "푹신한 라텍스 매트리스 위에 전기장판까지 깔면 더 따뜻할까요? 🔌 정답과 안전하게 쓰는 법은 넘겨서 확인!\n\n맞히셨다면 O, 틀리셨다면 X — 댓글로 알려 주세요!",
+  "hashtags": "#전기장판 #라텍스매트리스 #겨울철안전 #생활안전퀴즈",
+  "files": [
+   "episodes/q015/out/01.jpg",
+   "episodes/q015/out/02.jpg",
+   "episodes/q015/out/03.jpg",
+   "episodes/q015/out/04.jpg",
+   "episodes/q015/out/05.jpg",
+   "episodes/q015/out/06.jpg"
+  ],
+  "kind": "carousel",
+  "no_fixed_tags": true,
+  "status": "승인",
+  "url": "",
+  "approved_at": "2026-12-12 22:56",
+  "approved_note": "2026-11-02 영주 자동 게시 지시 — 6장 직접 확인(넘침·줄바꿈 없음). 캐러셀은 중지 중(CAROUSEL_PAUSED)"
+ },
+ {
+  "id": "q015-reel",
+  "title": "라텍스 매트리스와 전기장판 (릴스)",
+  "caption": "라텍스 매트리스 위 전기장판, 괜찮을까? 🔊 3초 안에 맞혀 보세요!\n\n전기장판 쓰는 가족에게도 보내 주세요. 맞히셨다면 O, 틀리셨다면 X — 댓글로!",
+  "hashtags": "#전기장판 #라텍스매트리스 #겨울철안전 #생활안전퀴즈",
+  "files": [
+   "episodes/q015/reel/reel.mp4"
+  ],
+  "kind": "reel",
+  "no_fixed_tags": true,
+  "status": "게시완료",
+  "url": "https://www.instagram.com/reel/Dg8kuLwhcG3/",
+  "approved_at": "2026-12-12 23:00",
+  "approved_note": "2026-11-02 영주 자동 게시 지시 — 21.9초(25초 안팎), 프레임 6장·무음(1.2초 넘는 구간 없음)·음량 -15.4dB·받아쓰기 대본 일치 확인",
+  "posted_at": "2026-12-15 07:55",
+  "memo": "API 게시 2026-12-15 07:55 media_id 18034100846692167"
+ },
+ {
+  "id": "q016",
+  "title": "가득 찬 컵 속 얼음",
+  "caption": "물이 찰랑찰랑한 컵에 얼음이 떠 있어요. 얼음이 다 녹으면 물이 넘칠까요? 🧊 정답과 이유는 넘겨서 확인!\n\n맞히셨다면 O, 틀리셨다면 X — 댓글로 알려 주세요!",
+  "hashtags": "#과학퀴즈 #얼음실험 #아르키메데스 #상식한입",
+  "files": [
+   "episodes/q016/out/01.jpg",
+   "episodes/q016/out/02.jpg",
+   "episodes/q016/out/03.jpg",
+   "episodes/q016/out/04.jpg",
+   "episodes/q016/out/05.jpg",
+   "episodes/q016/out/06.jpg"
+  ],
+  "kind": "carousel",
+  "no_fixed_tags": true,
+  "status": "승인",
+  "url": "",
+  "approved_at": "2026-12-13 22:57",
+  "approved_note": "2026-11-02 영주 자동 게시 지시 — 6장 직접 확인(넘침·줄바꿈 없음). 캐러셀은 중지 중(CAROUSEL_PAUSED)"
+ },
+ {
+  "id": "q016-reel",
+  "title": "가득 찬 컵 속 얼음 (릴스)",
+  "caption": "물 가득한 컵 속 얼음, 다 녹으면 넘칠까? 🔊 3초 안에 맞혀 보세요!\n\n과학 좋아하는 친구에게도 보내 주세요. 맞히셨다면 O, 틀리셨다면 X — 댓글로!",
+  "hashtags": "#과학퀴즈 #얼음실험 #아르키메데스 #상식한입",
+  "files": [
+   "episodes/q016/reel/reel.mp4"
+  ],
+  "kind": "reel",
+  "no_fixed_tags": true,
+  "status": "게시완료",
+  "url": "https://www.instagram.com/reel/Dg_JiGYPTh4/",
+  "approved_at": "2026-12-13 22:58",
+  "approved_note": "2026-11-02 영주 자동 게시 지시 — 24.5초, 프레임 6장·무음(1.2초 넘는 구간 없음)·음량 -15.7dB·받아쓰기 대본 일치 확인",
+  "posted_at": "2026-12-16 07:55",
+  "memo": "API 게시 2026-12-16 07:55 media_id 18020762252987863"
+ },
+ {
+  "id": "q017",
+  "title": "빙판길 주머니 속 손",
+  "caption": "꽁꽁 언 빙판길 출근길, 손이 시려서 주머니에 쏙 넣고 걸어도 괜찮을까요? 🧤 정답과 안전하게 걷는 법은 넘겨서 확인!\n\n맞히셨다면 O, 틀리셨다면 X — 댓글로 알려 주세요!",
+  "hashtags": "#빙판길 #낙상예방 #겨울출근길 #안전상식퀴즈",
+  "files": [
+   "episodes/q017/out/01.jpg",
+   "episodes/q017/out/02.jpg",
+   "episodes/q017/out/03.jpg",
+   "episodes/q017/out/04.jpg",
+   "episodes/q017/out/05.jpg",
+   "episodes/q017/out/06.jpg"
+  ],
+  "kind": "carousel",
+  "no_fixed_tags": true,
+  "status": "승인",
+  "url": "",
+  "approved_at": "2026-12-14 22:56",
+  "approved_note": "2026-11-02 영주 자동 게시 지시 — 6장 직접 확인(넘침·줄바꿈 없음). 캐러셀은 중지 중(CAROUSEL_PAUSED)"
+ },
+ {
+  "id": "q017-reel",
+  "title": "빙판길 주머니 속 손 (릴스)",
+  "caption": "빙판길에서 주머니에 손 넣고 걸어도 될까? 🔊 3초 안에 맞혀 보세요!\n\n출근길 가족에게도 보내 주세요. 맞히셨다면 O, 틀리셨다면 X — 댓글로!",
+  "hashtags": "#빙판길 #낙상예방 #겨울출근길 #안전상식퀴즈",
+  "files": [
+   "episodes/q017/reel/reel.mp4"
+  ],
+  "kind": "reel",
+  "no_fixed_tags": true,
+  "status": "게시완료",
+  "url": "https://www.instagram.com/reel/DhBuTwPBBU-/",
+  "approved_at": "2026-12-14 22:57",
+  "approved_note": "2026-11-02 영주 자동 게시 지시 — 22.5초, 프레임 6장·무음(1.2초 넘는 구간 없음)·음량 -15.5dB·받아쓰기 대본 일치 확인",
+  "posted_at": "2026-12-17 07:55",
+  "memo": "API 게시 2026-12-17 07:55 media_id 18108830573641267"
+ },
+ {
+  "id": "q018",
+  "title": "폭설에 갇힌 차",
+  "caption": "펑펑 내리는 눈에 차가 꼼짝도 안 한다면, 차를 두고 걸어 나가는 게 나을까요? 🚗 정답과 그때 할 일은 넘겨서 확인!\n\n맞히셨다면 O, 틀리셨다면 X — 댓글로 알려 주세요!",
+  "hashtags": "#폭설 #대설주의보 #겨울운전 #생활안전상식",
+  "files": [
+   "episodes/q018/out/01.jpg",
+   "episodes/q018/out/02.jpg",
+   "episodes/q018/out/03.jpg",
+   "episodes/q018/out/04.jpg",
+   "episodes/q018/out/05.jpg",
+   "episodes/q018/out/06.jpg"
+  ],
+  "kind": "carousel",
+  "no_fixed_tags": true,
+  "status": "승인",
+  "url": "",
+  "approved_at": "2026-12-15 22:56",
+  "approved_note": "2026-11-02 영주 자동 게시 지시 — 6장 직접 확인(넘침·줄바꿈 없음). 캐러셀은 중지 중(CAROUSEL_PAUSED)"
+ },
+ {
+  "id": "q018-reel",
+  "title": "폭설에 갇힌 차 (릴스)",
+  "caption": "폭설에 갇힌 차, 걸어서 나가야 할까? 🔊 3초 안에 맞혀 보세요!\n\n겨울에 운전하는 가족에게도 보내 주세요. 맞히셨다면 O, 틀리셨다면 X — 댓글로!",
+  "hashtags": "#폭설 #대설주의보 #겨울운전 #생활안전상식",
+  "files": [
+   "episodes/q018/reel/reel.mp4"
+  ],
+  "kind": "reel",
+  "no_fixed_tags": true,
+  "status": "게시완료",
+  "url": "https://www.instagram.com/reel/DhETG2egTf8/",
+  "approved_at": "2026-12-15 22:59",
+  "approved_note": "2026-11-02 영주 자동 게시 지시 — 22.9초, 프레임 6장·무음(1.2초 넘는 구간 없음)·음량 -15.0dB·받아쓰기 대본 일치('119'는 '일일구'로 읽힘) 확인",
+  "posted_at": "2026-12-18 07:55",
+  "memo": "API 게시 2026-12-18 07:55 media_id 18125695687961323"
+ },
+ {
+  "id": "q019",
+  "title": "고구마 냉장 보관",
+  "caption": "겨울이면 한 박스씩 사는 고구마, 냉장고에 넣어 두면 더 오래갈까요? 🍠 정답과 보관법은 넘겨서 확인!\n\n맞히셨다면 O, 틀리셨다면 X — 댓글로 알려 주세요!",
+  "hashtags": "#고구마보관 #겨울간식 #식재료보관법 #부엌상식",
+  "files": [
+   "episodes/q019/out/01.jpg",
+   "episodes/q019/out/02.jpg",
+   "episodes/q019/out/03.jpg",
+   "episodes/q019/out/04.jpg",
+   "episodes/q019/out/05.jpg",
+   "episodes/q019/out/06.jpg"
+  ],
+  "kind": "carousel",
+  "no_fixed_tags": true,
+  "status": "승인",
+  "url": "",
+  "approved_at": "2026-12-16 22:58",
+  "approved_note": "2026-11-02 영주 자동 게시 지시 — 6장 직접 확인(넘침·줄바꿈 없음). 캐러셀은 중지 중(CAROUSEL_PAUSED)"
+ },
+ {
+  "id": "q019-reel",
+  "title": "고구마 냉장 보관 (릴스)",
+  "caption": "고구마, 냉장고에 넣으면 오래갈까? 🔊 3초 안에 맞혀 보세요!\n\n고구마 한 박스 산 친구에게도 보내 주세요. 맞히셨다면 O, 틀리셨다면 X — 댓글로!",
+  "hashtags": "#고구마보관 #겨울간식 #식재료보관법 #부엌상식",
+  "files": [
+   "episodes/q019/reel/reel.mp4"
+  ],
+  "kind": "reel",
+  "no_fixed_tags": true,
+  "status": "게시완료",
+  "url": "https://www.instagram.com/reel/DhG4AZCyG3e/",
+  "approved_at": "2026-12-16 23:00",
+  "approved_note": "2026-11-02 영주 자동 게시 지시 — 22.8초, 대표 프레임 6장·무음 구간 없음·평균 -15.3dB·받아쓰기 대본과 일치 확인",
+  "posted_at": "2026-12-19 07:56",
+  "memo": "API 게시 2026-12-19 07:56 media_id 18102461246240384"
+ },
+ {
+  "id": "q020",
+  "title": "전자레인지로 데운 물",
+  "caption": "전자레인지로 물만 데웠는데, 꺼내는 순간 갑자기 끓어 넘칠 수 있을까요? ☕ 정답과 이유는 넘겨서 확인!\n\n맞히셨다면 O, 틀리셨다면 X — 댓글로 알려 주세요!",
+  "hashtags": "#전자레인지사용법 #부엌안전 #화상주의 #과학퀴즈",
+  "files": [
+   "episodes/q020/out/01.jpg",
+   "episodes/q020/out/02.jpg",
+   "episodes/q020/out/03.jpg",
+   "episodes/q020/out/04.jpg",
+   "episodes/q020/out/05.jpg",
+   "episodes/q020/out/06.jpg"
+  ],
+  "kind": "carousel",
+  "no_fixed_tags": true,
+  "status": "승인",
+  "url": "",
+  "approved_at": "2026-12-17 22:57",
+  "approved_note": "2026-11-02 영주 자동 게시 지시 — 6장 직접 확인(넘침·줄바꿈 없음). 캐러셀은 중지 중(CAROUSEL_PAUSED)"
+ },
+ {
+  "id": "q020-reel",
+  "title": "전자레인지로 데운 물 (릴스)",
+  "caption": "전자레인지로 데운 물, 갑자기 끓어 넘칠 수 있다? 🔊 3초 안에 맞혀 보세요!\n\n물 데워 커피 타는 사람에게도 보내 주세요. 맞히셨다면 O, 틀리셨다면 X — 댓글로!",
+  "hashtags": "#전자레인지사용법 #부엌안전 #화상주의 #과학퀴즈",
+  "files": [
+   "episodes/q020/reel/reel.mp4"
+  ],
+  "kind": "reel",
+  "no_fixed_tags": true,
+  "status": "게시완료",
+  "url": "https://www.instagram.com/reel/DhJcwEdzOE3/",
+  "approved_at": "2026-12-17 23:00",
+  "approved_note": "2026-11-02 영주 자동 게시 지시 — 24.0초, 대표 프레임 6장·무음 구간 없음·평균 -15.3dB·받아쓰기 대본과 일치 확인",
+  "posted_at": "2026-12-20 07:55",
+  "memo": "API 게시 2026-12-20 07:55 media_id 17910285444350238"
+ },
+ {
+  "id": "q021",
+  "title": "전기히터와 멀티탭",
+  "caption": "추운 날 꺼내 쓰는 전기히터, 멀티탭에 꽂아 써도 괜찮을까요? 🔌 정답과 안전하게 쓰는 법은 넘겨서 확인!\n\n맞히셨다면 O, 틀리셨다면 X — 댓글로 알려 주세요!",
+  "hashtags": "#전기히터 #멀티탭안전 #겨울화재예방 #난방기안전",
+  "files": [
+   "episodes/q021/out/01.jpg",
+   "episodes/q021/out/02.jpg",
+   "episodes/q021/out/03.jpg",
+   "episodes/q021/out/04.jpg",
+   "episodes/q021/out/05.jpg",
+   "episodes/q021/out/06.jpg"
+  ],
+  "kind": "carousel",
+  "no_fixed_tags": true,
+  "status": "승인",
+  "url": "",
+  "approved_at": "2026-12-18 22:58",
+  "approved_note": "2026-11-02 영주 자동 게시 지시 — 6장 직접 확인(넘침·줄바꿈 없음). 캐러셀은 중지 중(CAROUSEL_PAUSED)"
+ },
+ {
+  "id": "q021-reel",
+  "title": "전기히터와 멀티탭 (릴스)",
+  "caption": "전기히터, 멀티탭에 꽂아 써도 될까? 🔊 3초 안에 맞혀 보세요!\n\n멀티탭에 히터 꽂아 둔 가족에게도 보내 주세요. 맞히셨다면 O, 틀리셨다면 X — 댓글로!",
+  "hashtags": "#전기히터 #멀티탭안전 #겨울화재예방 #난방기안전",
+  "files": [
+   "episodes/q021/reel/reel.mp4"
+  ],
+  "kind": "reel",
+  "no_fixed_tags": true,
+  "status": "게시완료",
+  "url": "https://www.instagram.com/reel/DhMBglqhLm6/",
+  "approved_at": "2026-12-18 23:23",
+  "approved_note": "2026-11-02 영주 자동 게시 지시 — 21.4초, 대표 프레임·무음 구간 없음·평균 -15.4dB·받아쓰기 대본과 일치 확인(넷째 줄은 '끄고 나가요'로 읽혀 문장을 바꿔 다시 만듦)",
+  "posted_at": "2026-12-21 07:55",
+  "memo": "API 게시 2026-12-21 07:55 media_id 18192131890449589"
+ },
+ {
+  "id": "q022",
+  "title": "불 위에 냄비 두고 자리 비우기",
+  "caption": "가스레인지에 냄비 올려 두고, 잠깐 다른 일 해도 괜찮을까요? 🍲 정답과 주방 화재 막는 법은 넘겨서 확인!\n\n맞히셨다면 O, 틀리셨다면 X — 댓글로 알려 주세요!",
+  "hashtags": "#주방화재 #가스레인지 #요리안전 #불조심",
+  "files": [
+   "episodes/q022/out/01.jpg",
+   "episodes/q022/out/02.jpg",
+   "episodes/q022/out/03.jpg",
+   "episodes/q022/out/04.jpg",
+   "episodes/q022/out/05.jpg",
+   "episodes/q022/out/06.jpg"
+  ],
+  "kind": "carousel",
+  "no_fixed_tags": true,
+  "status": "승인",
+  "url": "",
+  "approved_at": "2026-12-19 22:58",
+  "approved_note": "2026-11-02 영주 자동 게시 지시 — 6장 직접 확인(넘침·줄바꿈 없음, 4장 문구 고친 뒤 다시 확인). 캐러셀은 중지 중(CAROUSEL_PAUSED)"
+ },
+ {
+  "id": "q022-reel",
+  "title": "불 위에 냄비 두고 자리 비우기 (릴스)",
+  "caption": "가스레인지에 냄비 올려 두고 잠깐 자리 비워도 될까? 🔊 3초 안에 맞혀 보세요!\n\n국 올려 두고 딴 일 하는 가족에게도 보내 주세요. 맞히셨다면 O, 틀리셨다면 X — 댓글로!",
+  "hashtags": "#주방화재 #가스레인지 #요리안전 #불조심",
+  "files": [
+   "episodes/q022/reel/reel.mp4"
+  ],
+  "kind": "reel",
+  "no_fixed_tags": true,
+  "status": "게시완료",
+  "url": "https://www.instagram.com/reel/DhOmW4-hgGt/",
+  "approved_at": "2026-12-19 23:03",
+  "approved_note": "2026-11-02 영주 자동 게시 지시 — 20.8초, 대표 프레임 6장·무음 구간 없음·평균 -15.6dB·받아쓰기 대본과 일치 확인(둘째 줄은 모델 3개 중 2개가 글자 그대로, 1개는 같은 뜻)",
+  "posted_at": "2026-12-22 07:55",
+  "memo": "API 게시 2026-12-22 07:55 media_id 18141540703634523"
+ },
+ {
+  "id": "q023",
+  "title": "일산화탄소 냄새",
+  "caption": "보일러·난로 켜는 겨울, 일산화탄소가 새면 냄새로 알아챌 수 있을까요? 💨 정답과 대비하는 법은 넘겨서 확인!\n\n맞히셨다면 O, 틀리셨다면 X — 댓글로 알려 주세요!",
+  "hashtags": "#일산화탄소 #가스안전 #겨울철안전수칙 #보일러점검",
+  "files": [
+   "episodes/q023/out/01.jpg",
+   "episodes/q023/out/02.jpg",
+   "episodes/q023/out/03.jpg",
+   "episodes/q023/out/04.jpg",
+   "episodes/q023/out/05.jpg",
+   "episodes/q023/out/06.jpg"
+  ],
+  "kind": "carousel",
+  "no_fixed_tags": true,
+  "status": "승인",
+  "url": "",
+  "approved_at": "2026-12-20 22:57",
+  "approved_note": "2026-11-02 영주 자동 게시 지시 — 6장 직접 확인(넘침·줄바꿈 없음). 캐러셀은 중지 중(CAROUSEL_PAUSED)"
+ },
+ {
+  "id": "q023-reel",
+  "title": "일산화탄소 냄새 (릴스)",
+  "caption": "일산화탄소, 냄새로 알아챌 수 있을까? 🔊 3초 안에 맞혀 보세요!\n\n보일러 켜고 자는 가족에게도 보내 주세요. 맞히셨다면 O, 틀리셨다면 X — 댓글로!",
+  "hashtags": "#일산화탄소 #가스안전 #겨울철안전수칙 #보일러점검",
+  "files": [
+   "episodes/q023/reel/reel.mp4"
+  ],
+  "kind": "reel",
+  "no_fixed_tags": true,
+  "status": "게시완료",
+  "url": "https://www.instagram.com/reel/DhRLHRzt0t6/",
+  "approved_at": "2026-12-20 22:58",
+  "approved_note": "2026-11-02 영주 자동 게시 지시 — B안 20.2초, 대표 프레임(첫 화면 두 줄 확인)·무음 구간 없음·평균 -15.3dB·받아쓰기 대본과 일치 확인",
+  "posted_at": "2026-12-23 07:55",
+  "memo": "API 게시 2026-12-23 07:55 media_id 18162373999482936"
+ },
+ {
+  "id": "q024",
+  "title": "트리 전구 켜 두고 자기",
+  "caption": "크리스마스 트리 전구, 예뻐서 밤새 켜 두고 자도 괜찮을까요? 🎄 정답과 안전하게 즐기는 법은 넘겨서 확인!\n\n맞히셨다면 O, 틀리셨다면 X — 댓글로 알려 주세요!",
+  "hashtags": "#크리스마스트리 #트리전구 #연말안전 #성탄절",
+  "files": [
+   "episodes/q024/out/01.jpg",
+   "episodes/q024/out/02.jpg",
+   "episodes/q024/out/03.jpg",
+   "episodes/q024/out/04.jpg",
+   "episodes/q024/out/05.jpg",
+   "episodes/q024/out/06.jpg"
+  ],
+  "kind": "carousel",
+  "no_fixed_tags": true,
+  "status": "승인",
+  "url": "",
+  "approved_at": "2026-12-21 22:57",
+  "approved_note": "2026-11-02 영주 자동 게시 지시 — 6장 직접 확인(넘침·줄바꿈 없음). 캐러셀은 중지 중이라 올리지 않음"
+ },
+ {
+  "id": "q024-reel",
+  "title": "트리 전구 켜 두고 자기 (릴스)",
+  "caption": "크리스마스 트리 전구, 켜 둔 채 자도 될까? 🔊 3초 안에 맞혀 보세요!\n\n트리 켜 두고 자는 친구에게도 보내 주세요. 맞히셨다면 O, 틀리셨다면 X — 댓글로!",
+  "hashtags": "#크리스마스트리 #트리전구 #연말안전 #성탄절",
+  "files": [
+   "episodes/q024/reel/reel.mp4"
+  ],
+  "kind": "reel",
+  "no_fixed_tags": true,
+  "status": "게시완료",
+  "url": "https://www.instagram.com/reel/DhTv6IjxCKh/",
+  "approved_at": "2026-12-21 22:58",
+  "approved_note": "2026-11-02 영주 자동 게시 지시 — A안(짝수 회차), 20.1초, 프레임·무음 없음·음량 -15.6dB·받아쓰기 대본과 일치 확인",
+  "posted_at": "2026-12-24 07:55",
+  "memo": "API 게시 2026-12-24 07:55 media_id 18100489715175605"
+ },
+ {
+  "id": "q025",
+  "title": "촛불 켜 두고 자리 비우기",
+  "caption": "향초·촛불, 잠깐 다녀올 거면 켜 둬도 괜찮을까요? 🕯️ 정답과 안전하게 쓰는 법은 넘겨서 확인!\n\n맞히셨다면 O, 틀리셨다면 X — 댓글로 알려 주세요!",
+  "hashtags": "#향초 #캔들 #촛불안전 #연말파티 #화재예방",
+  "files": [
+   "episodes/q025/out/01.jpg",
+   "episodes/q025/out/02.jpg",
+   "episodes/q025/out/03.jpg",
+   "episodes/q025/out/04.jpg",
+   "episodes/q025/out/05.jpg",
+   "episodes/q025/out/06.jpg"
+  ],
+  "kind": "carousel",
+  "no_fixed_tags": true,
+  "status": "승인",
+  "url": "",
+  "approved_at": "2026-12-22 22:56",
+  "approved_note": "2026-11-02 영주 자동 게시 지시 — 6장 직접 확인(넘침·줄바꿈 없음). 캐러셀은 중지 중이라 올리지 않음"
+ },
+ {
+  "id": "q025-reel",
+  "title": "촛불 켜 두고 자리 비우기 (릴스)",
+  "caption": "촛불, 잠깐이면 켜 둔 채 자리 비워도 될까? 🔊 3초 안에 맞혀 보세요!\n\n향초 좋아하는 친구에게도 보내 주세요. 맞히셨다면 O, 틀리셨다면 X — 댓글로!",
+  "hashtags": "#향초 #캔들 #촛불안전 #연말파티 #화재예방",
+  "files": [
+   "episodes/q025/reel/reel.mp4"
+  ],
+  "kind": "reel",
+  "no_fixed_tags": true,
+  "status": "게시완료",
+  "url": "https://www.instagram.com/reel/DhWUzCuhM13/",
+  "approved_at": "2026-12-22 22:57",
+  "approved_note": "2026-11-02 영주 자동 게시 지시 — B안(홀수 회차), 21.0초, 첫 화면 두 줄·프레임·무음 없음·음량 -14.8dB·받아쓰기 대본과 일치 확인",
+  "posted_at": "2026-12-25 07:56",
+  "memo": "API 게시 2026-12-25 07:56 media_id 18115092428633058"
+ },
+ {
+  "id": "q026",
+  "title": "전기장판 접어서 보관하기",
+  "caption": "전기장판, 자리 차지한다고 착착 접어서 넣어 두셨나요? 🛏️ 정답과 안전하게 보관하는 법은 넘겨서 확인!\n\n맞히셨다면 O, 틀리셨다면 X — 댓글로 알려 주세요!",
+  "hashtags": "#전기장판 #전기요 #난방용품 #살림꿀팁",
+  "files": [
+   "episodes/q026/out/01.jpg",
+   "episodes/q026/out/02.jpg",
+   "episodes/q026/out/03.jpg",
+   "episodes/q026/out/04.jpg",
+   "episodes/q026/out/05.jpg",
+   "episodes/q026/out/06.jpg"
+  ],
+  "kind": "carousel",
+  "no_fixed_tags": true,
+  "status": "승인",
+  "url": "",
+  "approved_at": "2026-12-23 22:58",
+  "approved_note": "2026-11-02 영주 자동 게시 지시 — 6장 직접 확인(5장 줄바꿈 고침). 캐러셀은 중지 중이라 올리지 않음"
+ },
+ {
+  "id": "q026-reel",
+  "title": "전기장판 접어서 보관하기 (릴스)",
+  "caption": "전기장판, 접어서 보관해도 될까? 🔊 3초 안에 맞혀 보세요!\n\n전기장판 쓰는 가족에게도 보내 주세요. 맞히셨다면 O, 틀리셨다면 X — 댓글로!",
+  "hashtags": "#전기장판 #전기요 #난방용품 #살림꿀팁",
+  "files": [
+   "episodes/q026/reel/reel.mp4"
+  ],
+  "kind": "reel",
+  "no_fixed_tags": true,
+  "status": "게시완료",
+  "url": "https://www.instagram.com/reel/DhY5j0DBJA7/",
+  "approved_at": "2026-12-23 22:59",
+  "approved_note": "2026-11-02 영주 자동 게시 지시 — A안(짝수 회차), 20.6초, 프레임·무음 없음·음량 -15.6dB·받아쓰기 대본과 일치 확인",
+  "posted_at": "2026-12-26 07:56",
+  "memo": "API 게시 2026-12-26 07:56 media_id 18134950130512336"
+ },
+ {
+  "id": "q027",
+  "title": "소화기에도 기한이 있을까",
+  "caption": "집 구석에 있는 소화기, 언제 샀는지 기억나시나요? 🧯 소화기에도 쓰는 기한이 있을까요? 정답과 법 조항은 넘겨서 확인!\n\n맞히셨다면 O, 틀리셨다면 X — 댓글로 알려 주세요!",
+  "hashtags": "#소화기 #소방안전 #생활법률 #연말대청소",
+  "files": [
+   "episodes/q027/out/01.jpg",
+   "episodes/q027/out/02.jpg",
+   "episodes/q027/out/03.jpg",
+   "episodes/q027/out/04.jpg",
+   "episodes/q027/out/05.jpg",
+   "episodes/q027/out/06.jpg"
+  ],
+  "kind": "carousel",
+  "no_fixed_tags": true,
+  "status": "승인",
+  "url": "",
+  "approved_at": "2026-12-24 22:59",
+  "approved_note": "2026-11-02 영주 자동 게시 지시 — 6장 직접 확인(넘침·줄바꿈 없음), 법령 원문 확인. 캐러셀은 중지 중이라 올리지 않음"
+ },
+ {
+  "id": "q027-reel",
+  "title": "소화기에도 기한이 있을까 (릴스)",
+  "caption": "소화기에도 쓰는 기한이 있을까? 🔊 3초 안에 맞혀 보세요!\n\n소화기 확인할 가족에게도 보내 주세요. 맞히셨다면 O, 틀리셨다면 X — 댓글로!",
+  "hashtags": "#소화기 #소방안전 #생활법률 #연말대청소",
+  "files": [
+   "episodes/q027/reel/reel.mp4"
+  ],
+  "kind": "reel",
+  "no_fixed_tags": true,
+  "status": "게시완료",
+  "url": "https://www.instagram.com/reel/DhbeQSahses/",
+  "approved_at": "2026-12-24 23:00",
+  "approved_note": "2026-11-02 영주 자동 게시 지시 — B안(홀수 회차), 20.0초, 첫 화면 두 줄·프레임·무음 없음·음량 -15.7dB·받아쓰기 대본과 일치 확인",
+  "posted_at": "2026-12-27 07:55",
+  "memo": "API 게시 2026-12-27 07:55 media_id 17891997708626763"
+ },
+ {
+  "id": "q028",
+  "title": "모임 음식 실온에 두기",
+  "caption": "연말 모임 상차림, 겨울이니까 식탁에 계속 둬도 괜찮을까요? 🍗 정답과 남은 음식 보관법은 넘겨서 확인!\n\n맞히셨다면 O, 틀리셨다면 X — 댓글로 알려 주세요!",
+  "hashtags": "#연말모임 #홈파티 #식중독예방 #남은음식보관",
+  "files": [
+   "episodes/q028/out/01.jpg",
+   "episodes/q028/out/02.jpg",
+   "episodes/q028/out/03.jpg",
+   "episodes/q028/out/04.jpg",
+   "episodes/q028/out/05.jpg",
+   "episodes/q028/out/06.jpg"
+  ],
+  "kind": "carousel",
+  "no_fixed_tags": true,
+  "status": "승인",
+  "url": "",
+  "approved_at": "2026-12-25 22:58",
+  "approved_note": "2026-11-02 영주 자동 게시 지시 — 6장 직접 확인(넘침·줄바꿈 없음, 출처에 없는 팁 1개 교체). 캐러셀은 중지 중이라 올리지 않음"
+ },
+ {
+  "id": "q028-reel",
+  "title": "모임 음식 실온에 두기 (릴스)",
+  "caption": "모임 음식, 실온에 반나절 둬도 괜찮을까? 🔊 3초 안에 맞혀 보세요!\n\n연말 모임 준비하는 친구에게도 보내 주세요. 맞히셨다면 O, 틀리셨다면 X — 댓글로!",
+  "hashtags": "#연말모임 #홈파티 #식중독예방 #남은음식보관",
+  "files": [
+   "episodes/q028/reel/reel.mp4"
+  ],
+  "kind": "reel",
+  "no_fixed_tags": true,
+  "status": "게시완료",
+  "url": "https://www.instagram.com/reel/DheDILpPDJC/",
+  "approved_at": "2026-12-25 23:00",
+  "approved_note": "2026-11-02 영주 자동 게시 지시 — A안(짝수 회차), 20.0초, 프레임·무음 없음·음량 -15.2dB·받아쓰기 확인(첫 줄 '모임'을 한 모델이 '남은/무침'으로 들었으나 두 모델은 '모임'으로 받아씀)",
+  "posted_at": "2026-12-28 07:55",
+  "memo": "API 게시 2026-12-28 07:55 media_id 18003307428107099"
+ },
+ {
+  "id": "q029",
+  "title": "버너보다 큰 불판 올리기",
+  "caption": "연말 고기 파티, 휴대용 버너에 큰 불판 올리면 한 번에 많이 굽겠죠? 🔥 그런데 정말 괜찮을까요? 정답은 넘겨서 확인!\n\n맞히셨다면 O, 틀리셨다면 X — 댓글로 알려 주세요!",
+  "hashtags": "#휴대용버너 #부탄가스 #가스안전 #캠핑요리 #고기파티",
+  "files": [
+   "episodes/q029/out/01.jpg",
+   "episodes/q029/out/02.jpg",
+   "episodes/q029/out/03.jpg",
+   "episodes/q029/out/04.jpg",
+   "episodes/q029/out/05.jpg",
+   "episodes/q029/out/06.jpg"
+  ],
+  "kind": "carousel",
+  "no_fixed_tags": true,
+  "status": "승인",
+  "url": "",
+  "approved_at": "2026-12-26 22:57",
+  "approved_note": "2026-11-02 영주 자동 게시 지시 — 6장 직접 확인(넘침·줄바꿈 없음, 4장 표현을 출처에 맞춤). 캐러셀은 중지 중이라 올리지 않음"
+ },
+ {
+  "id": "q029-reel",
+  "title": "버너보다 큰 불판 올리기 (릴스)",
+  "caption": "휴대용 버너보다 큰 불판, 올려 써도 될까? 🔊 3초 안에 맞혀 보세요!\n\n고기 파티 하는 친구에게도 보내 주세요. 맞히셨다면 O, 틀리셨다면 X — 댓글로!",
+  "hashtags": "#휴대용버너 #부탄가스 #가스안전 #캠핑요리 #고기파티",
+  "files": [
+   "episodes/q029/reel/reel.mp4"
+  ],
+  "kind": "reel",
+  "no_fixed_tags": true,
+  "status": "게시완료",
+  "url": "https://www.instagram.com/reel/Dhgn8_Xgaqc/",
+  "approved_at": "2026-12-26 22:59",
+  "approved_note": "2026-11-02 영주 자동 게시 지시 — B안(홀수 회차), 20.6초, 첫 화면 두 줄·카운트다운·설명 장 프레임·무음 없음·음량 -15.4dB·받아쓰기 대본과 일치 확인",
+  "posted_at": "2026-12-29 07:56",
+  "memo": "API 게시 2026-12-29 07:56 media_id 18119055422163511"
+ },
+ {
+  "id": "q030",
+  "title": "떡이 목에 걸렸을 때",
+  "caption": "떡국 먹다 떡이 목에 걸렸는데 기침은 나온다면, 바로 하임리히법을 해야 할까요? 🍡 정답과 순서는 넘겨서 확인!\n\n맞히셨다면 O, 틀리셨다면 X — 댓글로 알려 주세요!",
+  "hashtags": "#하임리히법 #응급처치 #떡국 #새해안전",
+  "files": [
+   "episodes/q030/out/01.jpg",
+   "episodes/q030/out/02.jpg",
+   "episodes/q030/out/03.jpg",
+   "episodes/q030/out/04.jpg",
+   "episodes/q030/out/05.jpg",
+   "episodes/q030/out/06.jpg"
+  ],
+  "kind": "carousel",
+  "no_fixed_tags": true,
+  "status": "승인",
+  "url": "",
+  "approved_at": "2026-12-27 22:58",
+  "approved_note": "2026-11-02 영주 자동 게시 지시 — 6장 직접 확인(넘침·줄바꿈 없음). 캐러셀은 중지 중이라 올리지 않음"
+ },
+ {
+  "id": "q030-reel",
+  "title": "떡이 목에 걸렸을 때 (릴스)",
+  "caption": "떡이 걸려도 기침이 나면, 바로 하임리히법? 🔊 3초 안에 맞혀 보세요!\n\n부모님께도 꼭 보내 주세요. 맞히셨다면 O, 틀리셨다면 X — 댓글로!",
+  "hashtags": "#하임리히법 #응급처치 #떡국 #새해안전",
+  "files": [
+   "episodes/q030/reel/reel.mp4"
+  ],
+  "kind": "reel",
+  "no_fixed_tags": true,
+  "status": "승인",
+  "url": "",
+  "approved_at": "2026-12-27 23:00",
+  "approved_note": "2026-11-02 영주 자동 게시 지시 — A안(짝수 회차), 21.4초, 프레임·무음 없음·음량 -15.5dB·받아쓰기 대본과 일치 확인",
+  "memo": "2026-12-29 영주 'B안' 결정에 따라 첫 화면을 B안으로 다시 만듦(20.6초, 음성 그대로, 프레임·카운트다운·무음·음량 -15.3dB 확인)"
+ },
+ {
+  "id": "q031",
+  "title": "가습기 남은 물에 새 물 채우기",
+  "caption": "어제 쓰던 가습기, 물이 조금 남았으면 그냥 더 부어서 쓰시나요? 💧 정답과 관리법은 넘겨서 확인!\n\n맞히셨다면 O, 틀리셨다면 X — 댓글로 알려 주세요!",
+  "hashtags": "#가습기 #가습기관리 #겨울살림 #실내습도",
+  "files": [
+   "episodes/q031/out/01.jpg",
+   "episodes/q031/out/02.jpg",
+   "episodes/q031/out/03.jpg",
+   "episodes/q031/out/04.jpg",
+   "episodes/q031/out/05.jpg",
+   "episodes/q031/out/06.jpg"
+  ],
+  "kind": "carousel",
+  "no_fixed_tags": true,
+  "status": "승인",
+  "url": "",
+  "approved_at": "2026-12-28 22:58",
+  "approved_note": "2026-11-02 영주 자동 게시 지시 — 6장 직접 확인(넘침·줄바꿈 없음). 캐러셀은 중지 중이라 올리지 않음"
+ },
+ {
+  "id": "q031-reel",
+  "title": "가습기 남은 물에 새 물 채우기 (릴스)",
+  "caption": "가습기 남은 물에 새 물만 채워도 될까? 🔊 3초 안에 맞혀 보세요!\n\n가습기 켜고 자는 친구에게도 보내 주세요. 맞히셨다면 O, 틀리셨다면 X — 댓글로!",
+  "hashtags": "#가습기 #가습기관리 #겨울살림 #실내습도",
+  "files": [
+   "episodes/q031/reel/reel.mp4"
+  ],
+  "kind": "reel",
+  "no_fixed_tags": true,
+  "status": "승인",
+  "url": "",
+  "approved_at": "2026-12-28 22:59",
+  "approved_note": "2026-11-02 영주 자동 게시 지시 — B안(홀수 회차), 20.4초, 첫 화면 두 줄·프레임·무음 없음·음량 -15.0dB·받아쓰기 대본과 일치 확인"
+ }
 ]
