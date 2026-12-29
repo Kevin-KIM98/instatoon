@@ -1,7 +1,30 @@
 {
- "fetched_at": "2026-12-29 20:39",
+ "fetched_at": "2026-12-30 07:56",
  "note": "",
  "media": [
+  {
+   "ledger_id": "q030-reel",
+   "permalink": "https://www.instagram.com/reel/DhjMsEAKZs7/",
+   "type": "REELS",
+   "timestamp": "2026-12-29T22:55:21+0000",
+   "likes": 0,
+   "comments": 0,
+   "caption_head": "떡이 걸려도 기침이 나면, 바로 하임리히법? 🔊 3초 안에 맞혀 보세요!",
+   "shared_to_feed": true,
+   "comment_enabled": true,
+   "has_media_url": true,
+   "has_thumbnail": true,
+   "boost": {
+    "eligible_to_boost": true
+   },
+   "views": 0,
+   "reach": 0,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 0,
+   "ig_reels_avg_watch_time": 0,
+   "ig_reels_video_view_total_time": 0
+  },
   {
    "ledger_id": "q029-reel",
    "permalink": "https://www.instagram.com/reel/Dhgn8_Xgaqc/",
@@ -17,13 +40,13 @@
    "boost": {
     "eligible_to_boost": true
    },
-   "views": 16,
-   "reach": 17,
+   "views": 19,
+   "reach": 20,
    "saved": 0,
    "shares": 0,
    "total_interactions": 0,
-   "ig_reels_avg_watch_time": 2851,
-   "ig_reels_video_view_total_time": 45624
+   "ig_reels_avg_watch_time": 2536,
+   "ig_reels_video_view_total_time": 48197
   },
   {
    "ledger_id": "q028-reel",
@@ -894,27 +917,6 @@
    "total_interactions": 0,
    "ig_reels_avg_watch_time": 1354,
    "ig_reels_video_view_total_time": 142219
-  },
-  {
-   "ledger_id": "",
-   "permalink": "https://www.instagram.com/p/Dfwl-41AGr6/",
-   "type": "FEED",
-   "timestamp": "2026-11-15T10:43:25+0000",
-   "likes": 0,
-   "comments": 0,
-   "caption_head": "오후 2시, 버터 경비대 순찰 시간 🚨 수상한 솜뭉치는 검문 대상입니다",
-   "shared_to_feed": null,
-   "comment_enabled": true,
-   "has_media_url": true,
-   "has_thumbnail": false,
-   "boost": {
-    "eligible_to_boost": true
-   },
-   "views": 5,
-   "reach": 1,
-   "saved": 0,
-   "shares": 0,
-   "total_interactions": 0
   }
  ]
 }
