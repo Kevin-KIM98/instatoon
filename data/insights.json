@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-30 07:56",
+ "fetched_at": "2026-12-30 20:39",
  "note": "",
  "media": [
   {
@@ -17,13 +17,13 @@
    "boost": {
     "eligible_to_boost": true
    },
-   "views": 0,
-   "reach": 0,
+   "views": 113,
+   "reach": 107,
    "saved": 0,
    "shares": 0,
    "total_interactions": 0,
-   "ig_reels_avg_watch_time": 0,
-   "ig_reels_video_view_total_time": 0
+   "ig_reels_avg_watch_time": 4023,
+   "ig_reels_video_view_total_time": 422498
   },
   {
    "ledger_id": "q029-reel",
@@ -45,8 +45,8 @@
    "saved": 0,
    "shares": 0,
    "total_interactions": 0,
-   "ig_reels_avg_watch_time": 2536,
-   "ig_reels_video_view_total_time": 48197
+   "ig_reels_avg_watch_time": 2571,
+   "ig_reels_video_view_total_time": 51421
   },
   {
    "ledger_id": "q028-reel",
