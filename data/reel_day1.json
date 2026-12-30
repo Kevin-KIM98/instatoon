@@ -235,5 +235,18 @@
   "comments": 0,
   "flag": "노출 없음",
   "opening": "B"
+ },
+ "q030-reel": {
+  "measured_at": "2026-12-31 07:56",
+  "age_h": 24,
+  "views": 113,
+  "reach": 107,
+  "avg_watch_s": 4.0,
+  "saved": 0,
+  "shares": 0,
+  "likes": 0,
+  "comments": 0,
+  "flag": "",
+  "opening": "B"
  }
 }
