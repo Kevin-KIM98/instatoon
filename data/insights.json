@@ -1,7 +1,30 @@
 {
- "fetched_at": "2026-12-30 20:39",
+ "fetched_at": "2026-12-31 07:56",
  "note": "",
  "media": [
+  {
+   "ledger_id": "q031-reel",
+   "permalink": "https://www.instagram.com/reel/Dhlxhmdh9JR/",
+   "type": "REELS",
+   "timestamp": "2026-12-30T22:55:47+0000",
+   "likes": 0,
+   "comments": 0,
+   "caption_head": "가습기 남은 물에 새 물만 채워도 될까? 🔊 3초 안에 맞혀 보세요!",
+   "shared_to_feed": true,
+   "comment_enabled": true,
+   "has_media_url": true,
+   "has_thumbnail": true,
+   "boost": {
+    "eligible_to_boost": true
+   },
+   "views": 0,
+   "reach": 0,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 0,
+   "ig_reels_avg_watch_time": 0,
+   "ig_reels_video_view_total_time": 0
+  },
   {
    "ledger_id": "q030-reel",
    "permalink": "https://www.instagram.com/reel/DhjMsEAKZs7/",
@@ -894,29 +917,6 @@
    "saved": 0,
    "shares": 0,
    "total_interactions": 0
-  },
-  {
-   "ledger_id": "tn007-reel",
-   "permalink": "https://www.instagram.com/reel/DfwmKzXhdPW/",
-   "type": "REELS",
-   "timestamp": "2026-11-15T10:45:26+0000",
-   "likes": 0,
-   "comments": 0,
-   "caption_head": "보물 자랑했다가 다 뺏긴 강아지 🔊 소리 켜고 보세요!",
-   "shared_to_feed": true,
-   "comment_enabled": true,
-   "has_media_url": true,
-   "has_thumbnail": true,
-   "boost": {
-    "eligible_to_boost": true
-   },
-   "views": 110,
-   "reach": 103,
-   "saved": 0,
-   "shares": 0,
-   "total_interactions": 0,
-   "ig_reels_avg_watch_time": 1354,
-   "ig_reels_video_view_total_time": 142219
   }
  ]
 }

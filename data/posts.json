@@ -1675,10 +1675,12 @@
   ],
   "kind": "reel",
   "no_fixed_tags": true,
-  "status": "승인",
-  "url": "",
+  "status": "게시완료",
+  "url": "https://www.instagram.com/reel/Dhlxhmdh9JR/",
   "approved_at": "2026-12-28 22:59",
-  "approved_note": "2026-11-02 영주 자동 게시 지시 — B안(홀수 회차), 20.4초, 첫 화면 두 줄·프레임·무음 없음·음량 -15.0dB·받아쓰기 대본과 일치 확인"
+  "approved_note": "2026-11-02 영주 자동 게시 지시 — B안(홀수 회차), 20.4초, 첫 화면 두 줄·프레임·무음 없음·음량 -15.0dB·받아쓰기 대본과 일치 확인",
+  "posted_at": "2026-12-31 07:55",
+  "memo": "API 게시 2026-12-31 07:55 media_id 18229502221359046"
  },
  {
   "id": "q032",
