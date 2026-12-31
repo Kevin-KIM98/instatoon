@@ -1712,10 +1712,12 @@
   ],
   "kind": "reel",
   "no_fixed_tags": true,
-  "status": "승인",
-  "url": "",
+  "status": "게시완료",
+  "url": "https://www.instagram.com/reel/DhoWYEIzY55/",
   "approved_at": "2026-12-29 22:58",
-  "approved_note": "2026-11-02 영주 자동 게시 지시 — B안, 18.6초, 첫 화면 두 줄·카운트다운·무음 없음·음량 -15.7dB·받아쓰기 대본과 일치 확인"
+  "approved_note": "2026-11-02 영주 자동 게시 지시 — B안, 18.6초, 첫 화면 두 줄·카운트다운·무음 없음·음량 -15.7dB·받아쓰기 대본과 일치 확인",
+  "posted_at": "2027-01-01 07:56",
+  "memo": "API 게시 2027-01-01 07:56 media_id 18140273920762748"
  },
  {
   "id": "q033",
