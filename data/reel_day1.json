@@ -261,5 +261,18 @@
   "comments": 0,
   "flag": "노출 없음",
   "opening": "B"
+ },
+ "q032-reel": {
+  "measured_at": "2027-01-02 07:57",
+  "age_h": 24,
+  "views": 112,
+  "reach": 103,
+  "avg_watch_s": 4.4,
+  "saved": 0,
+  "shares": 0,
+  "likes": 0,
+  "comments": 0,
+  "flag": "",
+  "opening": "B"
  }
 }
