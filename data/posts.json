@@ -1790,5 +1790,40 @@
   "url": "",
   "approved_at": "2026-12-30 23:13",
   "approved_note": "2026-11-02 영주 자동 게시 지시 — B안, 18.8초, 첫 화면 두 줄·카운트다운·무음 없음·음량 -15.5dB·줄별 받아쓰기 대본과 일치"
+ },
+ {
+  "id": "q035",
+  "title": "추운 날 술 한잔",
+  "caption": "추운 날 술 한잔하면 몸이 훈훈해지는 느낌… 정말 따뜻해지는 걸까요? 🥶 정답과 한파 수칙은 넘겨서 확인!\n\n맞히셨다면 O, 틀리셨다면 X — 댓글로 알려 주세요!",
+  "hashtags": "#한파 #한랭질환 #새해모임 #겨울건강",
+  "files": [
+   "episodes/q035/out/01.jpg",
+   "episodes/q035/out/02.jpg",
+   "episodes/q035/out/03.jpg",
+   "episodes/q035/out/04.jpg",
+   "episodes/q035/out/05.jpg",
+   "episodes/q035/out/06.jpg"
+  ],
+  "kind": "carousel",
+  "no_fixed_tags": true,
+  "status": "승인",
+  "url": "",
+  "approved_at": "2027-01-01 22:58",
+  "approved_note": "2026-11-02 영주 자동 게시 지시 — 6장 직접 확인(넘침·줄바꿈 없음). 캐러셀은 중지 중이라 올리지 않음"
+ },
+ {
+  "id": "q035-reel",
+  "title": "추운 날 술 한잔 (릴스)",
+  "caption": "추운 날 술 마시면 몸이 따뜻해질까? 🔊 3초 안에 맞혀 보세요!\n\n새해 모임 가는 친구에게도 보내 주세요. 맞히셨다면 O, 틀리셨다면 X — 댓글로!",
+  "hashtags": "#한파 #한랭질환 #새해모임 #겨울건강",
+  "files": [
+   "episodes/q035/reel/reel.mp4"
+  ],
+  "kind": "reel",
+  "no_fixed_tags": true,
+  "status": "승인",
+  "url": "",
+  "approved_at": "2027-01-01 23:00",
+  "approved_note": "2026-11-02 영주 자동 게시 지시 — B안, 19.2초, 첫 화면 두 줄·카운트다운·무음 없음·음량 -15.5dB·줄별 받아쓰기 대본과 일치"
  }
 ]
